@@ -25579,5 +25579,383 @@
     ],
     "summary_origin": "rules",
     "summary_source": "https://openaccess.thecvf.com/content/ICCV2025/html/Tang_HiP-AD_Hierarchical_and_Multi-Granularity_Planning_with_Deformable_Attention_for_Autonomous_ICCV_2025_paper.html"
+  },
+  {
+    "id": "arxiv-2604-01259",
+    "title": "Bench2Drive-VL: Benchmarks for Closed-Loop Autonomous Driving with Vision-Language Models",
+    "authors": [
+      "Jia, Xiaosong",
+      "Shao, Yuqian",
+      "Yang, Zhenjie",
+      "Li, Qifeng",
+      "Zhang, Zhiyuan",
+      "Yan, Junchi"
+    ],
+    "year": 2026,
+    "venue": "arXiv",
+    "category": "driving-paradigms",
+    "tags": [
+      "Reasoning",
+      "Scene Understanding",
+      "VLM",
+      "Simulation"
+    ],
+    "summary_zh": "论文研究驾驶场景理解与决策中的语义推理，主要方法是用语言或视觉语言模型处理驾驶相关信息。其主要工作是把语言理解或推理能力引入驾驶任务。",
+    "arxiv_id": "2604.01259",
+    "doi": null,
+    "arxiv_aliases": [],
+    "title_aliases": [],
+    "added_at": "2026-12-13",
+    "verified_at": "2026-12-13",
+    "links": {
+      "paper": "https://arxiv.org/abs/2604.01259",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "arXiv 原始论文",
+        "url": "https://arxiv.org/abs/2604.01259"
+      },
+      {
+        "label": "OpenAlex 元数据",
+        "url": "https://openalex.org/W7148954046"
+      },
+      {
+        "label": "DOI 原文",
+        "url": "https://doi.org/10.1109/tpami.2026.3761762"
+      }
+    ],
+    "verification_notes": [
+      "自动收录：已核实公开原文及摘要。",
+      "按 arXiv 预印本收录，正式发表信息可另行补核。",
+      "中文简介经摘要规则生成。"
+    ],
+    "summary_origin": "rules",
+    "summary_source": "https://arxiv.org/abs/2604.01259"
+  },
+  {
+    "id": "arxiv-2603-01063",
+    "title": "Unleashing VLA Potentials in Autonomous Driving via Explicit Learning from Failures",
+    "authors": [
+      "Luo, Yuechen",
+      "Li, Fang",
+      "Chen, Qimao",
+      "Xu, Shaoqing",
+      "Liu, Jiaxin",
+      "Song, Ziying",
+      "Yang, Zhi-xin",
+      "Wen, Fuxi"
+    ],
+    "year": 2026,
+    "venue": "CVPR",
+    "category": "driving-paradigms",
+    "tags": [
+      "VLA",
+      "Planning",
+      "Long Tail"
+    ],
+    "summary_zh": "论文研究驾驶场景理解如何转化为规划或控制，主要方法是通过视觉语言动作模型连接观测与驾驶动作。其主要工作是在驾驶任务中联合处理多模态信息与动作输出。",
+    "arxiv_id": "2603.01063",
+    "doi": null,
+    "arxiv_aliases": [],
+    "title_aliases": [],
+    "added_at": "2026-12-13",
+    "verified_at": "2026-12-13",
+    "links": {
+      "paper": "https://openaccess.thecvf.com/content/CVPR2026/html/Luo_Unleashing_VLA_Potentials_in_Autonomous_Driving_via_Explicit_Learning_from_CVPR_2026_paper.html",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "CVF 元数据",
+        "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Luo_Unleashing_VLA_Potentials_in_Autonomous_Driving_via_Explicit_Learning_from_CVPR_2026_paper.html"
+      }
+    ],
+    "verification_notes": [
+      "自动收录：已核实公开原文及摘要。",
+      "中文简介经摘要规则生成。"
+    ],
+    "summary_origin": "rules",
+    "summary_source": "https://openaccess.thecvf.com/content/CVPR2026/html/Luo_Unleashing_VLA_Potentials_in_Autonomous_Driving_via_Explicit_Learning_from_CVPR_2026_paper.html"
+  },
+  {
+    "id": "arxiv-2603-01637",
+    "title": "DriveCombo: Benchmarking Compositional Traffic Rule Reasoning in Autonomous Driving",
+    "authors": [
+      "Ma, Enhui",
+      "Zhang, Jiahuan",
+      "Zheng, Guantian",
+      "Tang, Tao",
+      "Li, Shengbo Eben",
+      "Lu, Yuhang",
+      "Zhou, Xia",
+      "Zhang, Xueyang",
+      "Zhan, Yifei",
+      "Zhan, Kun",
+      "Hao, Zhihui",
+      "Lang, Xianpeng",
+      "Yu, Kaicheng"
+    ],
+    "year": 2026,
+    "venue": "CVPR",
+    "category": "datasets-simulation",
+    "tags": [
+      "Dataset",
+      "Benchmark",
+      "End-to-End",
+      "Planning",
+      "LLM",
+      "Traffic Rules"
+    ],
+    "summary_zh": "论文研究驾驶数据、仿真或评测条件，主要方法是构建数据资源、仿真环境或评测协议。其主要工作是为驾驶研究提供可复用的验证条件。",
+    "arxiv_id": "2603.01637",
+    "doi": null,
+    "arxiv_aliases": [],
+    "title_aliases": [],
+    "added_at": "2026-12-13",
+    "verified_at": "2026-12-13",
+    "links": {
+      "paper": "https://openaccess.thecvf.com/content/CVPR2026/html/Ma_DriveCombo_Benchmarking_Compositional_Traffic_Rule_Reasoning_in_Autonomous_Driving_CVPR_2026_paper.html",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "CVF 元数据",
+        "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Ma_DriveCombo_Benchmarking_Compositional_Traffic_Rule_Reasoning_in_Autonomous_Driving_CVPR_2026_paper.html"
+      }
+    ],
+    "verification_notes": [
+      "自动收录：已核实公开原文及摘要。",
+      "中文简介经摘要规则生成。"
+    ],
+    "summary_origin": "rules",
+    "summary_source": "https://openaccess.thecvf.com/content/CVPR2026/html/Ma_DriveCombo_Benchmarking_Compositional_Traffic_Rule_Reasoning_in_Autonomous_Driving_CVPR_2026_paper.html"
+  },
+  {
+    "id": "arxiv-2604-04857",
+    "title": "The Blind Spot of Adaptation: Quantifying and Mitigating Forgetting in Fine-tuned Driving Models",
+    "authors": [
+      "Mao, Runhao",
+      "Wang, Hanshi",
+      "Yang, Yixiang",
+      "Ma, Qianli",
+      "Zhou, Jingmeng",
+      "Zhang, Zhipeng"
+    ],
+    "year": 2026,
+    "venue": "CVPR",
+    "category": "datasets-simulation",
+    "tags": [
+      "Dataset",
+      "Benchmark",
+      "VLM",
+      "Long Tail"
+    ],
+    "summary_zh": "论文研究驾驶数据、仿真或评测条件，主要方法是构建数据资源、仿真环境或评测协议。其主要工作是为驾驶研究提供可复用的验证条件。",
+    "arxiv_id": "2604.04857",
+    "doi": null,
+    "arxiv_aliases": [],
+    "title_aliases": [],
+    "added_at": "2026-12-13",
+    "verified_at": "2026-12-13",
+    "links": {
+      "paper": "https://openaccess.thecvf.com/content/CVPR2026/html/Mao_The_Blind_Spot_of_Adaptation_Quantifying_and_Mitigating_Forgetting_in_CVPR_2026_paper.html",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "CVF 元数据",
+        "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Mao_The_Blind_Spot_of_Adaptation_Quantifying_and_Mitigating_Forgetting_in_CVPR_2026_paper.html"
+      }
+    ],
+    "verification_notes": [
+      "自动收录：已核实公开原文及摘要。",
+      "中文简介经摘要规则生成。"
+    ],
+    "summary_origin": "rules",
+    "summary_source": "https://openaccess.thecvf.com/content/CVPR2026/html/Mao_The_Blind_Spot_of_Adaptation_Quantifying_and_Mitigating_Forgetting_in_CVPR_2026_paper.html"
+  },
+  {
+    "id": "arxiv-2512-22939",
+    "title": "ColaVLA: Leveraging Cognitive Latent Reasoning for Hierarchical Parallel Trajectory Planning in Autonomous Driving",
+    "authors": [
+      "Peng, Qihang",
+      "Chen, Xuesong",
+      "Yang, Chenye",
+      "Shi, Shaoshuai",
+      "Li, Hongsheng"
+    ],
+    "year": 2026,
+    "venue": "CVPR",
+    "category": "driving-paradigms",
+    "tags": [
+      "VLA",
+      "Planning",
+      "End-to-End",
+      "VLM"
+    ],
+    "summary_zh": "论文研究驾驶场景理解如何转化为规划或控制，主要方法是通过视觉语言动作模型连接观测与驾驶动作。其主要工作是在驾驶任务中联合处理多模态信息与动作输出。",
+    "arxiv_id": "2512.22939",
+    "doi": null,
+    "arxiv_aliases": [],
+    "title_aliases": [],
+    "added_at": "2026-12-13",
+    "verified_at": "2026-12-13",
+    "links": {
+      "paper": "https://openaccess.thecvf.com/content/CVPR2026/html/Peng_ColaVLA_Leveraging_Cognitive_Latent_Reasoning_for_Hierarchical_Parallel_Trajectory_Planning_CVPR_2026_paper.html",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "CVF 元数据",
+        "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Peng_ColaVLA_Leveraging_Cognitive_Latent_Reasoning_for_Hierarchical_Parallel_Trajectory_Planning_CVPR_2026_paper.html"
+      }
+    ],
+    "verification_notes": [
+      "自动收录：已核实公开原文及摘要。",
+      "中文简介经摘要规则生成。"
+    ],
+    "summary_origin": "rules",
+    "summary_source": "https://openaccess.thecvf.com/content/CVPR2026/html/Peng_ColaVLA_Leveraging_Cognitive_Latent_Reasoning_for_Hierarchical_Parallel_Trajectory_Planning_CVPR_2026_paper.html"
+  },
+  {
+    "id": "paper-6374cf56e8f5",
+    "title": "V2XScenes: A Multiple Challenging Traffic Conditions Dataset for Large-Range Vehicle-Infrastructure Collaborative Perception",
+    "authors": [
+      "Wang, Bowen",
+      "Wang, Yafei",
+      "Gong, Wei",
+      "Chen, Siheng",
+      "Liu, Genjia",
+      "Xiong, Minhao",
+      "Ng, Chin Long"
+    ],
+    "year": 2025,
+    "venue": "ICCV",
+    "category": "datasets-simulation",
+    "tags": [
+      "Dataset",
+      "Benchmark"
+    ],
+    "summary_zh": "论文研究驾驶数据、仿真或评测条件，主要方法是构建数据资源、仿真环境或评测协议。其主要工作是为驾驶研究提供可复用的验证条件。",
+    "arxiv_id": null,
+    "doi": null,
+    "arxiv_aliases": [],
+    "title_aliases": [],
+    "added_at": "2026-12-13",
+    "verified_at": "2026-12-13",
+    "links": {
+      "paper": "https://openaccess.thecvf.com/content/ICCV2025/html/Wang_V2XScenes_A_Multiple_Challenging_Traffic_Conditions_Dataset_for_Large-Range_Vehicle-Infrastructure_ICCV_2025_paper.html",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "CVF 元数据",
+        "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Wang_V2XScenes_A_Multiple_Challenging_Traffic_Conditions_Dataset_for_Large-Range_Vehicle-Infrastructure_ICCV_2025_paper.html"
+      }
+    ],
+    "verification_notes": [
+      "自动收录：已核实公开原文及摘要。",
+      "中文简介经摘要规则生成。"
+    ],
+    "summary_origin": "rules",
+    "summary_source": "https://openaccess.thecvf.com/content/ICCV2025/html/Wang_V2XScenes_A_Multiple_Challenging_Traffic_Conditions_Dataset_for_Large-Range_Vehicle-Infrastructure_ICCV_2025_paper.html"
+  },
+  {
+    "id": "arxiv-2508-21824",
+    "title": "Passing the Driving Knowledge Test",
+    "authors": [
+      "Wei, Maolin",
+      "Liu, Wanzhou",
+      "Ohn-Bar, Eshed"
+    ],
+    "year": 2025,
+    "venue": "ICCV",
+    "category": "datasets-simulation",
+    "tags": [
+      "Dataset",
+      "Benchmark",
+      "Decision Making",
+      "LLM",
+      "Traffic Rules"
+    ],
+    "summary_zh": "论文研究驾驶数据、仿真或评测条件，主要方法是构建数据资源、仿真环境或评测协议。其主要工作是为驾驶研究提供可复用的验证条件。",
+    "arxiv_id": "2508.21824",
+    "doi": null,
+    "arxiv_aliases": [],
+    "title_aliases": [],
+    "added_at": "2026-12-13",
+    "verified_at": "2026-12-13",
+    "links": {
+      "paper": "https://openaccess.thecvf.com/content/ICCV2025/html/Wei_Passing_the_Driving_Knowledge_Test_ICCV_2025_paper.html",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "CVF 元数据",
+        "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Wei_Passing_the_Driving_Knowledge_Test_ICCV_2025_paper.html"
+      }
+    ],
+    "verification_notes": [
+      "自动收录：已核实公开原文及摘要。",
+      "中文简介经摘要规则生成。"
+    ],
+    "summary_origin": "rules",
+    "summary_source": "https://openaccess.thecvf.com/content/ICCV2025/html/Wei_Passing_the_Driving_Knowledge_Test_ICCV_2025_paper.html"
+  },
+  {
+    "id": "arxiv-2501-04003",
+    "title": "Are VLMs Ready for Autonomous Driving? An Empirical Study from the Reliability, Data and Metric Perspectives",
+    "authors": [
+      "Xie, Shaoyuan",
+      "Kong, Lingdong",
+      "Dong, Yuhao",
+      "Sima, Chonghao",
+      "Zhang, Wenwei",
+      "Chen, Qi Alfred",
+      "Liu, Ziwei",
+      "Pan, Liang"
+    ],
+    "year": 2025,
+    "venue": "ICCV",
+    "category": "datasets-simulation",
+    "tags": [
+      "Dataset",
+      "Benchmark",
+      "Planning",
+      "Decision Making",
+      "VLM"
+    ],
+    "summary_zh": "论文研究驾驶数据、仿真或评测条件，主要方法是构建数据资源、仿真环境或评测协议。其主要工作是为驾驶研究提供可复用的验证条件。",
+    "arxiv_id": "2501.04003",
+    "doi": null,
+    "arxiv_aliases": [],
+    "title_aliases": [],
+    "added_at": "2026-12-13",
+    "verified_at": "2026-12-13",
+    "links": {
+      "paper": "https://openaccess.thecvf.com/content/ICCV2025/html/Xie_Are_VLMs_Ready_for_Autonomous_Driving_An_Empirical_Study_from_ICCV_2025_paper.html",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "CVF 元数据",
+        "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Xie_Are_VLMs_Ready_for_Autonomous_Driving_An_Empirical_Study_from_ICCV_2025_paper.html"
+      }
+    ],
+    "verification_notes": [
+      "自动收录：已核实公开原文及摘要。",
+      "中文简介经摘要规则生成。"
+    ],
+    "summary_origin": "rules",
+    "summary_source": "https://openaccess.thecvf.com/content/ICCV2025/html/Xie_Are_VLMs_Ready_for_Autonomous_Driving_An_Empirical_Study_from_ICCV_2025_paper.html"
   }
 ]

@@ -6630,6 +6630,407 @@
         "possible_project_links": []
       },
       "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "driving_context_uncertain",
+      "first_seen": "2026-12-13",
+      "paper": {
+        "id": "paper-f84e6b1f5cbd",
+        "title": "Physics informed learning for battery constrained regenerative braking in electric vehicles",
+        "authors": [
+          "Shufang Wang",
+          "Na Wang",
+          "Xinru Li"
+        ],
+        "year": 2026,
+        "venue": "Frontiers in Mechanical Engineering",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": "10.3389/fmech.2026.2029904",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://doi.org/10.3389/fmech.2026.2029904",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "OpenAlex 元数据",
+            "url": "https://openalex.org/W7250398719"
+          },
+          {
+            "label": "DOI 原文",
+            "url": "https://doi.org/10.3389/fmech.2026.2029904"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://openalex.org/W7250398719",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2026-12-13",
+      "paper": {
+        "id": "paper-1d35f37b694e",
+        "title": "AS-CPWM: Action-Shift-Aware Conformal Physics-Informed World Models for Recursively Feasible Closed-Loop Autonomous Driving (Code & Benchmark Results)",
+        "authors": [
+          "Jianxun Cui",
+          "Tianhao Yang",
+          "Shen Zhang"
+        ],
+        "year": 2026,
+        "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": "10.5281/zenodo.24737957",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://doi.org/10.5281/zenodo.24737957",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "OpenAlex 元数据",
+            "url": "https://openalex.org/W7242175099"
+          },
+          {
+            "label": "DOI 原文",
+            "url": "https://doi.org/10.5281/zenodo.24737957"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://openalex.org/W7242175099",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "driving_context_uncertain",
+      "first_seen": "2026-12-13",
+      "paper": {
+        "id": "paper-204c1aedd198",
+        "title": "LEAD: Minimizing Learner-Expert Asymmetry in End-to-End Driving",
+        "authors": [
+          "Nguyen, Long",
+          "Fauth, Micha",
+          "Jaeger, Bernhard",
+          "Dauner, Daniel",
+          "Igl, Maximilian",
+          "Geiger, Andreas",
+          "Chitta, Kashyap"
+        ],
+        "year": 2026,
+        "venue": "CVPR",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": "2512.20563",
+        "doi": null,
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://openaccess.thecvf.com/content/CVPR2026/html/Nguyen_LEAD_Minimizing_Learner-Expert_Asymmetry_in_End-to-End_Driving_CVPR_2026_paper.html",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "CVF 元数据",
+            "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Nguyen_LEAD_Minimizing_Learner-Expert_Asymmetry_in_End-to-End_Driving_CVPR_2026_paper.html"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://openaccess.thecvf.com/content/CVPR2026/html/Nguyen_LEAD_Minimizing_Learner-Expert_Asymmetry_in_End-to-End_Driving_CVPR_2026_paper.html",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [
+          "https://github.com/kesai-labs/lead"
+        ],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2026-12-13",
+      "paper": {
+        "id": "paper-d7e87c7c43af",
+        "title": "PanDA: Unsupervised Domain Adaptation for Multimodal 3D Panoptic Segmentation in Autonomous Driving",
+        "authors": [
+          "Pan, Yining",
+          "Li, Shijie",
+          "Wu, Yuchen",
+          "Yang, Xulei",
+          "Zhao, Na"
+        ],
+        "year": 2026,
+        "venue": "CVPR",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": "2604.19379",
+        "doi": null,
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://openaccess.thecvf.com/content/CVPR2026/html/Pan_PanDA_Unsupervised_Domain_Adaptation_for_Multimodal_3D_Panoptic_Segmentation_in_CVPR_2026_paper.html",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "CVF 元数据",
+            "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Pan_PanDA_Unsupervised_Domain_Adaptation_for_Multimodal_3D_Panoptic_Segmentation_in_CVPR_2026_paper.html"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://openaccess.thecvf.com/content/CVPR2026/html/Pan_PanDA_Unsupervised_Domain_Adaptation_for_Multimodal_3D_Panoptic_Segmentation_in_CVPR_2026_paper.html",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2026-12-13",
+      "paper": {
+        "id": "paper-93b35d112f3b",
+        "title": "LiDAR Prompted Spatio-Temporal Multi-View Stereo for Autonomous Driving",
+        "authors": [
+          "Sun, Qihao",
+          "Liu, Jiarun",
+          "Ni, Ziqian",
+          "Xu, Jianyun",
+          "Yang, Sheng",
+          "Xie, Tao",
+          "Zhao, Lijun",
+          "Li, Ruifeng"
+        ],
+        "year": 2026,
+        "venue": "CVPR",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": "2603.03765",
+        "doi": null,
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://openaccess.thecvf.com/content/CVPR2026/html/Sun_LiDAR_Prompted_Spatio-Temporal_Multi-View_Stereo_for_Autonomous_Driving_CVPR_2026_paper.html",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "CVF 元数据",
+            "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Sun_LiDAR_Prompted_Spatio-Temporal_Multi-View_Stereo_for_Autonomous_Driving_CVPR_2026_paper.html"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://openaccess.thecvf.com/content/CVPR2026/html/Sun_LiDAR_Prompted_Spatio-Temporal_Multi-View_Stereo_for_Autonomous_Driving_CVPR_2026_paper.html",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [
+          "https://github.com/Akina2001/DriveMVS.git"
+        ],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2026-12-13",
+      "paper": {
+        "id": "paper-51ab2d9f0ab1",
+        "title": "Authentic 4D Driving Simulation with a Video Generation Model",
+        "authors": [
+          "Wang, Lening",
+          "Zheng, Wenzhao",
+          "Du, Dalong",
+          "Zhang, Yunpeng",
+          "Ren, Yilong",
+          "Jiang, Han",
+          "Cui, Zhiyong",
+          "Yu, Haiyang",
+          "Zhou, Jie",
+          "Zhang, Shanghang"
+        ],
+        "year": 2025,
+        "venue": "ICCV",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": null,
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://openaccess.thecvf.com/content/ICCV2025/html/Wang_Authentic_4D_Driving_Simulation_with_a_Video_Generation_Model_ICCV_2025_paper.html",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "CVF 元数据",
+            "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Wang_Authentic_4D_Driving_Simulation_with_a_Video_Generation_Model_ICCV_2025_paper.html"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://openaccess.thecvf.com/content/ICCV2025/html/Wang_Authentic_4D_Driving_Simulation_with_a_Video_Generation_Model_ICCV_2025_paper.html",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "insufficient_abstract",
+      "first_seen": "2026-12-13",
+      "paper": {
+        "id": "paper-cf521fb45b2b",
+        "title": "PhysDrive: A Multimodal Remote Physiological Measurement Dataset for In-vehicle Driver Monitoring",
+        "authors": [
+          "Wang, Jiyao",
+          "Yang, Xiao",
+          "Hu, Qingyong",
+          "Tang, Jack",
+          "Liu, Can",
+          "He, Dengbo",
+          "Wang, Yuntao",
+          "Chen, Yingcong",
+          "Wu, Kaishun"
+        ],
+        "year": 2025,
+        "venue": "NeurIPS",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": "10.52202/085713-1230",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/3446e07569081f0f8a144e68bfa7afdf-Abstract-Datasets_and_Benchmarks_Track.html",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "Proceedings 元数据",
+            "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/3446e07569081f0f8a144e68bfa7afdf-Abstract-Datasets_and_Benchmarks_Track.html"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": null,
+      "abstract_available": false,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "insufficient_abstract",
+      "first_seen": "2026-12-13",
+      "paper": {
+        "id": "paper-7160fd233ef5",
+        "title": "PSI: A Benchmark for Human Interpretation and Response in Traffic Interactions",
+        "authors": [
+          "JING, TAOTAO",
+          "Chen, Tina",
+          "Tian, Renran",
+          "Chen, Yaobin",
+          "Domeyer, Joshua",
+          "Toyoda, Heishiro",
+          "Sherony, Rini",
+          "Ding, Zhengming"
+        ],
+        "year": 2025,
+        "venue": "NeurIPS",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": "10.52202/085713-1574",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/436fb0fa57c75e0d2063b5bc19a21da1-Abstract-Datasets_and_Benchmarks_Track.html",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "Proceedings 元数据",
+            "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/436fb0fa57c75e0d2063b5bc19a21da1-Abstract-Datasets_and_Benchmarks_Track.html"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": null,
+      "abstract_available": false,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
     }
   ]
 }
