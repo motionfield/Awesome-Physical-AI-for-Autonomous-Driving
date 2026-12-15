@@ -25957,5 +25957,101 @@
     ],
     "summary_origin": "rules",
     "summary_source": "https://openaccess.thecvf.com/content/ICCV2025/html/Xie_Are_VLMs_Ready_for_Autonomous_Driving_An_Empirical_Study_from_ICCV_2025_paper.html"
+  },
+  {
+    "id": "arxiv-2512-04733",
+    "title": "E3AD: An Emotion-Aware Vision-Language-Action Model for Human-Centric End-to-End Autonomous Driving",
+    "authors": [
+      "Tang, Yihong",
+      "Liao, Haicheng",
+      "Nie, Tong",
+      "He, Junlin",
+      "Qu, Ao",
+      "Chen, Kehua",
+      "Ma, Wei",
+      "Li, Zhenning",
+      "Sun, Lijun",
+      "Xu, Chengzhong"
+    ],
+    "year": 2026,
+    "venue": "CVPR",
+    "category": "driving-paradigms",
+    "tags": [
+      "VLA",
+      "Planning",
+      "End-to-End"
+    ],
+    "summary_zh": "论文研究驾驶场景理解如何转化为规划或控制，主要方法是通过视觉语言动作模型连接观测与驾驶动作。其主要工作是在驾驶任务中联合处理多模态信息与动作输出。",
+    "arxiv_id": "2512.04733",
+    "doi": null,
+    "arxiv_aliases": [],
+    "title_aliases": [],
+    "added_at": "2026-12-15",
+    "verified_at": "2026-12-15",
+    "links": {
+      "paper": "https://openaccess.thecvf.com/content/CVPR2026/html/Tang_E3AD_An_Emotion-Aware_Vision-Language-Action_Model_for_Human-Centric_End-to-End_Autonomous_Driving_CVPR_2026_paper.html",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "CVF 元数据",
+        "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Tang_E3AD_An_Emotion-Aware_Vision-Language-Action_Model_for_Human-Centric_End-to-End_Autonomous_Driving_CVPR_2026_paper.html"
+      }
+    ],
+    "verification_notes": [
+      "自动收录：已核实公开原文及摘要。",
+      "中文简介经摘要规则生成。"
+    ],
+    "summary_origin": "rules",
+    "summary_source": "https://openaccess.thecvf.com/content/CVPR2026/html/Tang_E3AD_An_Emotion-Aware_Vision-Language-Action_Model_for_Human-Centric_End-to-End_Autonomous_Driving_CVPR_2026_paper.html"
+  },
+  {
+    "id": "arxiv-2506-23088",
+    "title": "Where, What, Why: Towards Explainable Driver Attention Prediction",
+    "authors": [
+      "Zhou, Yuchen",
+      "Tang, Jiayu",
+      "Xiao, Xiaoyan",
+      "Lin, Yueyao",
+      "Liu, Linkai",
+      "Guo, Zipeng",
+      "Fei, Hao",
+      "Xia, Xiaobo",
+      "Gou, Chao"
+    ],
+    "year": 2025,
+    "venue": "ICCV",
+    "category": "datasets-simulation",
+    "tags": [
+      "Dataset",
+      "Benchmark",
+      "End-to-End",
+      "LLM"
+    ],
+    "summary_zh": "论文研究驾驶数据、仿真或评测条件，主要方法是构建数据资源、仿真环境或评测协议。其主要工作是为驾驶研究提供可复用的验证条件。",
+    "arxiv_id": "2506.23088",
+    "doi": null,
+    "arxiv_aliases": [],
+    "title_aliases": [],
+    "added_at": "2026-12-15",
+    "verified_at": "2026-12-15",
+    "links": {
+      "paper": "https://openaccess.thecvf.com/content/ICCV2025/html/Zhou_Where_What_Why_Towards_Explainable_Driver_Attention_Prediction_ICCV_2025_paper.html",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "CVF 元数据",
+        "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Zhou_Where_What_Why_Towards_Explainable_Driver_Attention_Prediction_ICCV_2025_paper.html"
+      }
+    ],
+    "verification_notes": [
+      "自动收录：已核实公开原文及摘要。",
+      "中文简介经摘要规则生成。"
+    ],
+    "summary_origin": "rules",
+    "summary_source": "https://openaccess.thecvf.com/content/ICCV2025/html/Zhou_Where_What_Why_Towards_Explainable_Driver_Attention_Prediction_ICCV_2025_paper.html"
   }
 ]
