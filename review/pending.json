@@ -7972,6 +7972,661 @@
         "possible_project_links": []
       },
       "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2026-12-17",
+      "paper": {
+        "id": "paper-ac33013e7426",
+        "title": "Sampling-Based Motion Replanning for End-to-End Autonomous Driving",
+        "authors": [
+          "Yuhong Jiang",
+          "Junzhi Zhang",
+          "Shijie Zhao",
+          "Xinhan Li",
+          "Chengkun He",
+          "Ruihai Ma"
+        ],
+        "year": 2026,
+        "venue": "arXiv",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": "2612.26754",
+        "doi": null,
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://arxiv.org/abs/2612.26754",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "arXiv 元数据",
+            "url": "https://arxiv.org/abs/2612.26754"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://arxiv.org/abs/2612.26754",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2026-12-17",
+      "paper": {
+        "id": "paper-a678a0f1ce91",
+        "title": "Multimodal Large Language Models for Autonomous Driving: A Survey of Fusion Mechanisms, System Coupling, and Closed-Loop Execution",
+        "authors": [
+          "Ning Yu",
+          "Jincheng Peng",
+          "Hanguang Xiao",
+          "Ziming Yan",
+          "Xingyue Liu",
+          "Ningzhi Hui"
+        ],
+        "year": 2026,
+        "venue": null,
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": "10.21203/rs.3.rs-11993302/v1",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://doi.org/10.21203/rs.3.rs-11993302/v1",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "Crossref 元数据",
+            "url": "https://api.crossref.org/works/10.21203/rs.3.rs-11993302/v1"
+          },
+          {
+            "label": "DOI 原文",
+            "url": "https://doi.org/10.21203/rs.3.rs-11993302/v1"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://api.crossref.org/works/10.21203/rs.3.rs-11993302/v1",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2026-12-17",
+      "paper": {
+        "id": "paper-9a7311ddabdb",
+        "title": "Agent-Guided Ensemble Planning: nuReasoning Challenge 2026 1st Place Solution",
+        "authors": [
+          "Weicheng Zheng",
+          "Qiao Sun",
+          "Bin Zhang",
+          "Baoyun Wang",
+          "Wenbo Wang",
+          "Fei Su",
+          "Yin Zhou",
+          "Hang Zhao"
+        ],
+        "year": 2026,
+        "venue": "arXiv",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": "2612.24279",
+        "doi": null,
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://arxiv.org/abs/2612.24279",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "arXiv 元数据",
+            "url": "https://arxiv.org/abs/2612.24279"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://arxiv.org/abs/2612.24279",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [
+          "https://github.com/Tsinghua-MARS-Lab/AgenticDrive"
+        ],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2026-12-17",
+      "paper": {
+        "id": "paper-ac13b67211ba",
+        "title": "Scene2Flow: Evaluating End-to-End Autonomous Driving Beyond the Ego Vehicle",
+        "authors": [
+          "Yuanbiao Cao",
+          "Siying Li",
+          "Yujia Zhao",
+          "Tong Nie",
+          "Xiaocong Zhao",
+          "Jie Sun",
+          "Peng Hang",
+          "Jian Sun",
+          "Haotian Shi"
+        ],
+        "year": 2026,
+        "venue": "arXiv",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": "2612.24753",
+        "doi": null,
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://arxiv.org/abs/2612.24753",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "arXiv 元数据",
+            "url": "https://arxiv.org/abs/2612.24753"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://arxiv.org/abs/2612.24753",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "driving_context_uncertain",
+      "first_seen": "2026-12-17",
+      "paper": {
+        "id": "paper-11a09548a51e",
+        "title": "DriveRSI: Recursive Self-Improvement of World Action Models for End-to-end Autonomous Driving",
+        "authors": [
+          "Zhenjie Yang",
+          "Xinqi Wang",
+          "Haochen Tian",
+          "Caojun Wang",
+          "Shaofeng Zhang",
+          "Xiaosong Jia"
+        ],
+        "year": 2026,
+        "venue": "arXiv",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": "2612.22613",
+        "doi": "10.48550/arxiv.2612.22613",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://arxiv.org/abs/2612.22613",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "OpenAlex 元数据",
+            "url": "https://openalex.org/W7252387633"
+          },
+          {
+            "label": "Semantic Scholar 元数据",
+            "url": "https://www.semanticscholar.org/paper/f04b9dedc74690c87395af0c61255322986087e9"
+          },
+          {
+            "label": "DOI 原文",
+            "url": "https://arxiv.org/abs/2612.22613"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://openalex.org/W7252387633",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2026-12-17",
+      "paper": {
+        "id": "paper-63f4484e0096",
+        "title": "<<An>> integrated testing methodology for automated vehicles: from component-level development to system-level assessment",
+        "authors": [
+          "Duc Tien Bui"
+        ],
+        "year": 2026,
+        "venue": "TUGraz OPEN Library (Graz University of Technology)",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": "10.3217/49zar-qsp75",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://doi.org/10.3217/49zar-qsp75",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "OpenAlex 元数据",
+            "url": "https://openalex.org/W7250355897"
+          },
+          {
+            "label": "DOI 原文",
+            "url": "https://doi.org/10.3217/49zar-qsp75"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://openalex.org/W7250355897",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "driving_context_uncertain",
+      "first_seen": "2026-12-17",
+      "paper": {
+        "id": "paper-7fafca1b4bd6",
+        "title": "Autonomous Driving in a Simulated World",
+        "authors": [],
+        "year": 2026,
+        "venue": "Deep Learning in the Visual Domain",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": "10.1002/9781394427956.ch06",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://doi.org/10.1002/9781394427956.ch06",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "Crossref 元数据",
+            "url": "https://api.crossref.org/works/10.1002/9781394427956.ch06"
+          },
+          {
+            "label": "OpenAlex 元数据",
+            "url": "https://openalex.org/W7250737424"
+          },
+          {
+            "label": "DOI 原文",
+            "url": "https://doi.org/10.1002/9781394427956.ch06"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://openalex.org/W7250737424",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2026-12-17",
+      "paper": {
+        "id": "paper-3ebc74b6ce38",
+        "title": "Integrated Sensing and Communication for Connected Autonomous Vehicles: From Theory to Practice",
+        "authors": [
+          "Mohamed Ababsa",
+          "Soheyb Ribouh",
+          "Yassin El Hillali",
+          "Atika Rivenq"
+        ],
+        "year": 2026,
+        "venue": "arXiv",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": "2612.03602",
+        "doi": "10.48550/arxiv.2612.03602",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://arxiv.org/abs/2612.03602",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "OpenAlex 元数据",
+            "url": "https://openalex.org/W7242370616"
+          },
+          {
+            "label": "DOI 原文",
+            "url": "https://arxiv.org/abs/2612.03602"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://openalex.org/W7242370616",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "driving_context_uncertain",
+      "first_seen": "2026-12-17",
+      "paper": {
+        "id": "paper-2ad987f954cd",
+        "title": "Physics-Informed Energy and Range Modelling for an L5-Class Electric Cargo Vehicle: Load and Speed Effects Under Condition-Wise Validation",
+        "authors": [
+          "Özgür Yurtsever"
+        ],
+        "year": 2026,
+        "venue": "International Journal of Automotive Science And Technology",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": "10.30939/ijastech..2023968",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://doi.org/10.30939/ijastech..2023968",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "OpenAlex 元数据",
+            "url": "https://openalex.org/W7241664146"
+          },
+          {
+            "label": "DOI 原文",
+            "url": "https://doi.org/10.30939/ijastech..2023968"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://openalex.org/W7241664146",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "driving_context_uncertain",
+      "first_seen": "2026-12-17",
+      "paper": {
+        "id": "paper-dc43a7db70a3",
+        "title": "WOD-E2E: Waymo Open Dataset for End-to-End Driving in Challenging Long-tail Scenarios",
+        "authors": [
+          "Xu, Runsheng",
+          "Lin, Hubert",
+          "Jeon, Wonseok",
+          "Feng, Hao",
+          "Zou, Yuliang",
+          "Sun, Liting",
+          "Gorman, John",
+          "Tolstaya, Kate",
+          "Tang, Sarah",
+          "White, Brandyn",
+          "Sapp, Ben",
+          "Tan, Mingxing",
+          "Hwang, Jyh-Jing",
+          "Anguelov, Dragomir"
+        ],
+        "year": 2026,
+        "venue": "CVPR",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": "2510.26125",
+        "doi": null,
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://openaccess.thecvf.com/content/CVPR2026/html/Xu_WOD-E2E_Waymo_Open_Dataset_for_End-to-End_Driving_in_Challenging_Long-tail_CVPR_2026_paper.html",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "CVF 元数据",
+            "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Xu_WOD-E2E_Waymo_Open_Dataset_for_End-to-End_Driving_in_Challenging_Long-tail_CVPR_2026_paper.html"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://openaccess.thecvf.com/content/CVPR2026/html/Xu_WOD-E2E_Waymo_Open_Dataset_for_End-to-End_Driving_in_Challenging_Long-tail_CVPR_2026_paper.html",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "driving_context_uncertain",
+      "first_seen": "2026-12-17",
+      "paper": {
+        "id": "paper-a48067331dd6",
+        "title": "Diffusion Forcing Planner: History-Annealed Planning with Time-Dependent Guidance for Autonomous Driving",
+        "authors": [
+          "Zhang, Zehan",
+          "Li, Yaoyi",
+          "Zhang, Neng",
+          "Cai, Jia"
+        ],
+        "year": 2026,
+        "venue": "CVPR",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": null,
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Diffusion_Forcing_Planner_History-Annealed_Planning_with_Time-Dependent_Guidance_for_Autonomous_CVPR_2026_paper.html",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "CVF 元数据",
+            "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Diffusion_Forcing_Planner_History-Annealed_Planning_with_Time-Dependent_Guidance_for_Autonomous_CVPR_2026_paper.html"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Diffusion_Forcing_Planner_History-Annealed_Planning_with_Time-Dependent_Guidance_for_Autonomous_CVPR_2026_paper.html",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "insufficient_abstract",
+      "first_seen": "2026-12-17",
+      "paper": {
+        "id": "paper-4787d0e7b70e",
+        "title": "URB - Urban Routing Benchmark for RL-equipped Connected Autonomous Vehicles",
+        "authors": [
+          "Akman, Ahmet Onur",
+          "Psarou, Anastasia",
+          "Hoffmann, Michał",
+          "Gorczyca, Łukasz",
+          "Kowalski, Lukasz",
+          "Gora, Paweł",
+          "Jamróz, Grzegorz",
+          "Kucharski, Rafal"
+        ],
+        "year": 2025,
+        "venue": "NeurIPS",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": "10.52202/085713-2787",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/77e5b98de7d7060bc7c57d7943b53d8f-Abstract-Datasets_and_Benchmarks_Track.html",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "Proceedings 元数据",
+            "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/77e5b98de7d7060bc7c57d7943b53d8f-Abstract-Datasets_and_Benchmarks_Track.html"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": null,
+      "abstract_available": false,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "insufficient_abstract",
+      "first_seen": "2026-12-17",
+      "paper": {
+        "id": "paper-499356849cee",
+        "title": "TraffiDent: A Dataset for Understanding the Interplay Between Traffic Dynamics and Incidents",
+        "authors": [
+          "Gou, Xiaochuan",
+          "Li, Ziyue",
+          "Lan, Tian",
+          "Lin, Junpeng",
+          "Li, zhishuai",
+          "Zhao, Bingyu",
+          "Zhang, Chen",
+          "Wang, Di",
+          "Zhang, Xiangliang"
+        ],
+        "year": 2025,
+        "venue": "NeurIPS",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": "10.52202/085713-2796",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/7813e19a86fd73d40f7e811ab15f6d5f-Abstract-Datasets_and_Benchmarks_Track.html",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "Proceedings 元数据",
+            "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/7813e19a86fd73d40f7e811ab15f6d5f-Abstract-Datasets_and_Benchmarks_Track.html"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": null,
+      "abstract_available": false,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
     }
   ]
 }

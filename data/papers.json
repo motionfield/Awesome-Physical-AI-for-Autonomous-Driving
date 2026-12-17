@@ -26053,5 +26053,197 @@
     ],
     "summary_origin": "rules",
     "summary_source": "https://openaccess.thecvf.com/content/ICCV2025/html/Zhou_Where_What_Why_Towards_Explainable_Driver_Attention_Prediction_ICCV_2025_paper.html"
+  },
+  {
+    "id": "arxiv-2612-10382",
+    "title": "Counterfactual Reward Learning for Autonomous Driving",
+    "authors": [
+      "Çakar, Eray",
+      "Hamdan, Shadi",
+      "Yang, Jiazhi",
+      "Li, Tianyu",
+      "Li, Hongyang",
+      "Güney, Fatma"
+    ],
+    "year": 2026,
+    "venue": "arXiv",
+    "category": "datasets-simulation",
+    "tags": [
+      "Dataset",
+      "Benchmark",
+      "Simulation"
+    ],
+    "summary_zh": "论文研究驾驶数据、仿真或评测条件，主要方法是构建数据资源、仿真环境或评测协议。其主要工作是为驾驶研究提供可复用的验证条件。",
+    "arxiv_id": "2612.10382",
+    "doi": "10.48550/arxiv.2612.10382",
+    "arxiv_aliases": [],
+    "title_aliases": [],
+    "added_at": "2026-12-17",
+    "verified_at": "2026-12-17",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.10382",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "OpenAlex 元数据",
+        "url": "https://openalex.org/W7248864297"
+      },
+      {
+        "label": "Semantic Scholar 元数据",
+        "url": "https://www.semanticscholar.org/paper/5b54fcb6cb0929ea174ea5486edd3e2dbb7633d4"
+      },
+      {
+        "label": "DOI 原文",
+        "url": "https://arxiv.org/abs/2612.10382"
+      }
+    ],
+    "verification_notes": [
+      "自动收录：已核实公开原文及摘要。",
+      "按 arXiv 预印本收录，正式发表信息可另行补核。",
+      "中文简介经摘要规则生成。"
+    ],
+    "summary_origin": "rules",
+    "summary_source": "https://arxiv.org/abs/2612.10382"
+  },
+  {
+    "id": "arxiv-2612-00716",
+    "title": "EvoGauss: A Multimodal Structured Gaussian Evolution World Model For Occupancy Forecasting and Planning",
+    "authors": [
+      "Ning, Kanglin",
+      "Wang, Xingtao",
+      "Li, Wenrui",
+      "Dong, Kaiyuan",
+      "Gong, Yu",
+      "Fan, Xiaopeng"
+    ],
+    "year": 2026,
+    "venue": "arXiv",
+    "category": "world-model",
+    "tags": [
+      "Latent Dynamics",
+      "Predictive World Model",
+      "Planning"
+    ],
+    "summary_zh": "论文研究驾驶环境演化对预测与决策的影响，主要方法是对驾驶场景及其演化建立世界模型。其主要工作是将行驶场景的动态变化纳入建模过程。",
+    "arxiv_id": "2612.00716",
+    "doi": null,
+    "arxiv_aliases": [],
+    "title_aliases": [],
+    "added_at": "2026-12-17",
+    "verified_at": "2026-12-17",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.00716",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "Semantic Scholar 元数据",
+        "url": "https://www.semanticscholar.org/paper/c56383dd07f45ff9fb3bf83bd0a00065c2b9d345"
+      },
+      {
+        "label": "DOI 原文",
+        "url": "https://arxiv.org/abs/2612.00716"
+      }
+    ],
+    "verification_notes": [
+      "自动收录：已核实公开原文及摘要。",
+      "按 arXiv 预印本收录，正式发表信息可另行补核。",
+      "中文简介经摘要规则生成。"
+    ],
+    "summary_origin": "rules",
+    "summary_source": "https://arxiv.org/abs/2612.00716"
+  },
+  {
+    "id": "arxiv-2505-16278",
+    "title": "DriveMoE: Mixture-of-Experts for Vision-Language-Action Model in End-to-End Autonomous Driving",
+    "authors": [
+      "Yang, Zhenjie",
+      "Chai, Yilin",
+      "Jia, Xiaosong",
+      "Li, Qifeng",
+      "Shao, Yuqian",
+      "Zhu, Xuekai",
+      "Su, Haisheng",
+      "Yan, Junchi"
+    ],
+    "year": 2026,
+    "venue": "CVPR",
+    "category": "driving-paradigms",
+    "tags": [
+      "VLA",
+      "Planning",
+      "Embodied Intelligence",
+      "End-to-End",
+      "LLM",
+      "Multi-View"
+    ],
+    "summary_zh": "论文研究驾驶场景理解如何转化为规划或控制，主要方法是通过视觉语言动作模型连接观测与驾驶动作。其主要工作是在驾驶任务中联合处理多模态信息与动作输出。",
+    "arxiv_id": "2505.16278",
+    "doi": null,
+    "arxiv_aliases": [],
+    "title_aliases": [],
+    "added_at": "2026-12-17",
+    "verified_at": "2026-12-17",
+    "links": {
+      "paper": "https://openaccess.thecvf.com/content/CVPR2026/html/Yang_DriveMoE_Mixture-of-Experts_for_Vision-Language-Action_Model_in_End-to-End_Autonomous_Driving_CVPR_2026_paper.html",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "CVF 元数据",
+        "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Yang_DriveMoE_Mixture-of-Experts_for_Vision-Language-Action_Model_in_End-to-End_Autonomous_Driving_CVPR_2026_paper.html"
+      }
+    ],
+    "verification_notes": [
+      "自动收录：已核实公开原文及摘要。",
+      "中文简介经摘要规则生成。"
+    ],
+    "summary_origin": "rules",
+    "summary_source": "https://openaccess.thecvf.com/content/CVPR2026/html/Yang_DriveMoE_Mixture-of-Experts_for_Vision-Language-Action_Model_in_End-to-End_Autonomous_Driving_CVPR_2026_paper.html"
+  },
+  {
+    "id": "paper-76abf5ad467b",
+    "title": "ConsistentCity: Semantic Flow-guided Occupancy DiT for Temporally Consistent Driving Scene Synthesis",
+    "authors": [
+      "Zhu, Benjin",
+      "Wang, Xiaogang",
+      "Li, Hongsheng"
+    ],
+    "year": 2025,
+    "venue": "ICCV",
+    "category": "world-model",
+    "tags": [
+      "Generative World Model",
+      "Video Generation",
+      "Diffusion"
+    ],
+    "summary_zh": "论文研究驾驶视频生成与场景演化建模，主要方法是面向驾驶视频的生成式模型。其主要工作是将道路场景的变化表示为可生成或预测的视频。",
+    "arxiv_id": null,
+    "doi": null,
+    "arxiv_aliases": [],
+    "title_aliases": [],
+    "added_at": "2026-12-17",
+    "verified_at": "2026-12-17",
+    "links": {
+      "paper": "https://openaccess.thecvf.com/content/ICCV2025/html/Zhu_ConsistentCity_Semantic_Flow-guided_Occupancy_DiT_for_Temporally_Consistent_Driving_Scene_ICCV_2025_paper.html",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "CVF 元数据",
+        "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Zhu_ConsistentCity_Semantic_Flow-guided_Occupancy_DiT_for_Temporally_Consistent_Driving_Scene_ICCV_2025_paper.html"
+      }
+    ],
+    "verification_notes": [
+      "自动收录：已核实公开原文及摘要。",
+      "中文简介经摘要规则生成。"
+    ],
+    "summary_origin": "rules",
+    "summary_source": "https://openaccess.thecvf.com/content/ICCV2025/html/Zhu_ConsistentCity_Semantic_Flow-guided_Occupancy_DiT_for_Temporally_Consistent_Driving_Scene_ICCV_2025_paper.html"
   }
 ]
