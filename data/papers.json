@@ -26245,5 +26245,260 @@
     ],
     "summary_origin": "rules",
     "summary_source": "https://openaccess.thecvf.com/content/ICCV2025/html/Zhu_ConsistentCity_Semantic_Flow-guided_Occupancy_DiT_for_Temporally_Consistent_Driving_Scene_ICCV_2025_paper.html"
+  },
+  {
+    "id": "arxiv-2612-29367",
+    "title": "DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies",
+    "authors": [
+      "Zheng, Shuhong",
+      "Veer, Sushant",
+      "Tian, Thomas",
+      "Qi, Han",
+      "Cao, Yulong",
+      "Xiao, Chaowei",
+      "Wang, Yan",
+      "Gilitschenski, Igor",
+      "Ivanovic, Boris",
+      "Pavone, Marco",
+      "Weng, Xinshuo"
+    ],
+    "year": 2026,
+    "venue": "arXiv",
+    "category": "world-model",
+    "tags": [
+      "Generative World Model",
+      "Video Generation",
+      "Simulation"
+    ],
+    "summary_zh": "论文研究驾驶视频生成与场景演化建模，主要方法是面向驾驶视频的生成式模型。其主要工作是将道路场景的变化表示为可生成或预测的视频。",
+    "arxiv_id": "2612.29367",
+    "doi": null,
+    "arxiv_aliases": [],
+    "title_aliases": [],
+    "added_at": "2026-12-19",
+    "verified_at": "2026-12-19",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.29367",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "arXiv 元数据",
+        "url": "https://arxiv.org/abs/2612.29367"
+      }
+    ],
+    "verification_notes": [
+      "自动收录：已核实公开原文及摘要。",
+      "按 arXiv 预印本收录，正式发表信息可另行补核。",
+      "来源提供了配套链接线索，代码与项目入口待核验。",
+      "中文简介经摘要规则生成。"
+    ],
+    "summary_origin": "rules",
+    "summary_source": "https://arxiv.org/abs/2612.29367",
+    "resource_hints": {
+      "github_repositories": [],
+      "possible_project_links": [
+        "https://zsh2000.github.io/dangerworld/"
+      ]
+    }
+  },
+  {
+    "id": "arxiv-2612-28983",
+    "title": "Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction",
+    "authors": [
+      "Zou, Shilong",
+      "Xing, Qinghua",
+      "Sun, Guoze",
+      "Zhang, Shilin",
+      "Ding, Zeyuan",
+      "Zhang, Yi",
+      "Huang, Yuhang",
+      "Tan, Lingfeng",
+      "Liao, Junwei",
+      "Huang, Zebin",
+      "Li, Wei",
+      "Cheng, Ke",
+      "Dong, Han",
+      "Tang, Yijie",
+      "Dai, Yong",
+      "Tang, Jian",
+      "Ju, Xiaozhu"
+    ],
+    "year": 2026,
+    "venue": "arXiv",
+    "category": "world-model",
+    "tags": [
+      "Latent Dynamics",
+      "Predictive World Model",
+      "Embodied Intelligence",
+      "Simulation",
+      "Diffusion"
+    ],
+    "summary_zh": "论文研究驾驶环境演化对预测与决策的影响，主要方法是对驾驶场景及其演化建立世界模型。其主要工作是将行驶场景的动态变化纳入建模过程。其中，作者使用扩散 Transformer。",
+    "arxiv_id": "2612.28983",
+    "doi": null,
+    "arxiv_aliases": [],
+    "title_aliases": [],
+    "added_at": "2026-12-19",
+    "verified_at": "2026-12-19",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.28983",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "arXiv 元数据",
+        "url": "https://arxiv.org/abs/2612.28983"
+      }
+    ],
+    "verification_notes": [
+      "自动收录：已核实公开原文及摘要。",
+      "按 arXiv 预印本收录，正式发表信息可另行补核。",
+      "来源提供了配套链接线索，代码与项目入口待核验。",
+      "中文简介经摘要规则生成。"
+    ],
+    "summary_origin": "rules",
+    "summary_source": "https://arxiv.org/abs/2612.28983",
+    "resource_hints": {
+      "github_repositories": [],
+      "possible_project_links": [
+        "https://zoushilong1024.github.io/Pelican-Sim2.0/"
+      ]
+    }
+  },
+  {
+    "id": "arxiv-2612-27577",
+    "title": "FlowGuide: Future Motion-Aware Attention with Hazard Anticipation for Monocular End-to-End Driving",
+    "authors": [
+      "Mirzaie, Mona",
+      "Berrio-Perez, Julie Stephany",
+      "Rosenhahn, Bodo"
+    ],
+    "year": 2026,
+    "venue": "arXiv",
+    "category": "driving-paradigms",
+    "tags": [
+      "Driving Architecture",
+      "End-to-End",
+      "Multi-View"
+    ],
+    "summary_zh": "论文研究自动驾驶系统如何组织感知、预测与决策，主要方法是设计驾驶系统架构，定义驾驶任务之间的连接方式。其主要工作是在同一驾驶系统中组织并评估多个任务。",
+    "arxiv_id": "2612.27577",
+    "doi": null,
+    "arxiv_aliases": [],
+    "title_aliases": [],
+    "added_at": "2026-12-19",
+    "verified_at": "2026-12-19",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.27577",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "arXiv 元数据",
+        "url": "https://arxiv.org/abs/2612.27577"
+      }
+    ],
+    "verification_notes": [
+      "自动收录：已核实公开原文及摘要。",
+      "按 arXiv 预印本收录，正式发表信息可另行补核。",
+      "中文简介经摘要规则生成。"
+    ],
+    "summary_origin": "rules",
+    "summary_source": "https://arxiv.org/abs/2612.27577"
+  },
+  {
+    "id": "arxiv-2604-00969",
+    "title": "DLWM: Dual Latent World Models enable Holistic Gaussian-centric Pre-training in Autonomous Driving",
+    "authors": [
+      "Zhu, Yiyao",
+      "Xue, Ying",
+      "Zhang, Haiming",
+      "Jiang, Guangfeng",
+      "Zhou, Wending",
+      "Yan, Xu",
+      "Gao, Jiantao",
+      "Cai, Yingjie",
+      "Liu, Bingbing",
+      "Li, Zhen",
+      "Shen, Shaojie"
+    ],
+    "year": 2026,
+    "venue": "CVPR",
+    "category": "world-model",
+    "tags": [
+      "Latent Dynamics",
+      "Predictive World Model",
+      "Planning",
+      "Multi-View"
+    ],
+    "summary_zh": "论文研究驾驶环境演化对预测与决策的影响，主要方法是对驾驶场景及其演化建立世界模型。其主要工作是将行驶场景的动态变化纳入建模过程。",
+    "arxiv_id": "2604.00969",
+    "doi": null,
+    "arxiv_aliases": [],
+    "title_aliases": [],
+    "added_at": "2026-12-19",
+    "verified_at": "2026-12-19",
+    "links": {
+      "paper": "https://openaccess.thecvf.com/content/CVPR2026/html/Zhu_DLWM_Dual_Latent_World_Models_enable_Holistic_Gaussian-centric_Pre-training_in_CVPR_2026_paper.html",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "CVF 元数据",
+        "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Zhu_DLWM_Dual_Latent_World_Models_enable_Holistic_Gaussian-centric_Pre-training_in_CVPR_2026_paper.html"
+      }
+    ],
+    "verification_notes": [
+      "自动收录：已核实公开原文及摘要。",
+      "中文简介经摘要规则生成。"
+    ],
+    "summary_origin": "rules",
+    "summary_source": "https://openaccess.thecvf.com/content/CVPR2026/html/Zhu_DLWM_Dual_Latent_World_Models_enable_Holistic_Gaussian-centric_Pre-training_in_CVPR_2026_paper.html"
+  },
+  {
+    "id": "paper-0692bbac3192",
+    "title": "HybridDriveVLA: Vision-Language-Action Model with Visual CoT reasoning and ToT Evaluation for Autonomous Driving",
+    "authors": [
+      "Bassole, Yipene Cedric Francois",
+      "Kim, Sungwoo",
+      "Jung, Jiwoo",
+      "Sung, Yunsick"
+    ],
+    "year": 2026,
+    "venue": "CVPR",
+    "category": "driving-paradigms",
+    "tags": [
+      "VLA",
+      "Planning"
+    ],
+    "summary_zh": "论文研究驾驶场景理解如何转化为规划或控制，主要方法是通过视觉语言动作模型连接观测与驾驶动作。其主要工作是在驾驶任务中联合处理多模态信息与动作输出。",
+    "arxiv_id": null,
+    "doi": null,
+    "arxiv_aliases": [],
+    "title_aliases": [],
+    "added_at": "2026-12-19",
+    "verified_at": "2026-12-19",
+    "links": {
+      "paper": "https://openaccess.thecvf.com/content/CVPR2026/html/Bassole_HybridDriveVLA_Vision-Language-Action_Model_with_Visual_CoT_reasoning_and_ToT_Evaluation_CVPR_2026_paper.html",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "CVF 元数据",
+        "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Bassole_HybridDriveVLA_Vision-Language-Action_Model_with_Visual_CoT_reasoning_and_ToT_Evaluation_CVPR_2026_paper.html"
+      }
+    ],
+    "verification_notes": [
+      "自动收录：已核实公开原文及摘要。",
+      "中文简介经摘要规则生成。"
+    ],
+    "summary_origin": "rules",
+    "summary_source": "https://openaccess.thecvf.com/content/CVPR2026/html/Bassole_HybridDriveVLA_Vision-Language-Action_Model_with_Visual_CoT_reasoning_and_ToT_Evaluation_CVPR_2026_paper.html"
   }
 ]

@@ -8627,6 +8627,663 @@
         "possible_project_links": []
       },
       "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "insufficient_abstract",
+      "first_seen": "2026-12-19",
+      "paper": {
+        "id": "paper-8113d93e6a54",
+        "title": "&amp;lt;p&amp;gt;Replication package for \"Conform-Occ: a plug-and-play conformal adapter for faster occupancy-based autonomous driving at controlled corridor risk\"&amp;lt;/p&amp;gt;",
+        "authors": [
+          "Haohua Que",
+          "Tianle Zhu",
+          "Handong Yao"
+        ],
+        "year": 2026,
+        "venue": "ETS-Data",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": "10.26599/etsd.2026.9190139",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://doi.org/10.26599/etsd.2026.9190139",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "Crossref 元数据",
+            "url": "https://api.crossref.org/works/10.26599/etsd.2026.9190139"
+          },
+          {
+            "label": "DOI 原文",
+            "url": "https://doi.org/10.26599/etsd.2026.9190139"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": null,
+      "abstract_available": false,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "cross_category_uncertain",
+      "first_seen": "2026-12-19",
+      "paper": {
+        "id": "paper-cf88369eae5e",
+        "title": "UniPLM: Unified Physical Language Model for Autonomous Driving",
+        "authors": [
+          "Weixuan Qiao",
+          "Zichao Dong",
+          "Xiaolu Liu",
+          "Xin Zhan",
+          "Junbo Chen",
+          "Jianke Zhu"
+        ],
+        "year": 2026,
+        "venue": "arXiv",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": "2612.28074",
+        "doi": null,
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://arxiv.org/abs/2612.28074",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "arXiv 元数据",
+            "url": "https://arxiv.org/abs/2612.28074"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://arxiv.org/abs/2612.28074",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2026-12-19",
+      "paper": {
+        "id": "paper-3ae40a9e1b71",
+        "title": "Generative AI for Testing of Autonomous Driving Systems: A Survey",
+        "authors": [
+          "Qunying Song",
+          "He Ye",
+          "Mark Harman",
+          "Federica Sarro"
+        ],
+        "year": 2026,
+        "venue": "ACM Transactions on Software Engineering and Methodology",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": "2508.19882",
+        "doi": "10.1145/3806653",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://doi.org/10.1145/3806653",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "OpenAlex 元数据",
+            "url": "https://openalex.org/W7149544452"
+          },
+          {
+            "label": "DOI 原文",
+            "url": "https://doi.org/10.1145/3806653"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://openalex.org/W7149544452",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "possible_duplicate_or_related_version",
+      "first_seen": "2026-12-19",
+      "paper": {
+        "id": "paper-f63a2f2b519f",
+        "title": "JoLI: Boosting Driving World Models with LiDAR Supervision",
+        "authors": [
+          "Stéphane Eilles-Chan Way",
+          "Nicolas Sereyjol-Garros",
+          "Renaud Marlet",
+          "Nermin Samet",
+          "Victor Besnier"
+        ],
+        "year": 2026,
+        "venue": "arXiv",
+        "category": "world-model",
+        "tags": [
+          "Generative World Model",
+          "Video Generation"
+        ],
+        "summary_zh": "论文研究驾驶视频生成与场景演化建模，主要方法是面向驾驶视频的生成式模型。其主要工作是将道路场景的变化表示为可生成或预测的视频。",
+        "arxiv_id": "2612.17126",
+        "doi": "10.48550/arxiv.2612.17126",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://arxiv.org/abs/2612.17126",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "OpenAlex 元数据",
+            "url": "https://openalex.org/W7250399989"
+          },
+          {
+            "label": "arXiv 元数据",
+            "url": "https://arxiv.org/abs/2612.17126"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://openalex.org/W7250399989",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [
+          "https://github.com/stephecw/JoLI"
+        ],
+        "possible_project_links": []
+      },
+      "duplicate_matches": [
+        {
+          "id": "arxiv-2612-17126",
+          "reason": "arxiv_id",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "insufficient_abstract",
+      "first_seen": "2026-12-19",
+      "paper": {
+        "id": "paper-12fd97439ce5",
+        "title": "Occlusion-uncertainty guided progressive cross-modal 3D occupancy prediction for AI-empowered autonomous driving",
+        "authors": [
+          "GuangMing MI",
+          "Jing ZHANG",
+          "Li ZHUO",
+          "JiaFeng LI"
+        ],
+        "year": 2026,
+        "venue": "SCIENTIA SINICA Technologica",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": "10.1360/sst-2026-0232",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://doi.org/10.1360/sst-2026-0232",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "Crossref 元数据",
+            "url": "https://api.crossref.org/works/10.1360/sst-2026-0232"
+          },
+          {
+            "label": "DOI 原文",
+            "url": "https://doi.org/10.1360/sst-2026-0232"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": null,
+      "abstract_available": false,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2026-12-19",
+      "paper": {
+        "id": "paper-6766a2a952ba",
+        "title": "AdROD: HyperNetwork-Based Adversarially Robust Object Detection for Autonomous Driving",
+        "authors": [
+          "Yuting Wu",
+          "Dongfang Guo",
+          "Xiangzhong Luo",
+          "Qun Song",
+          "Rui Tan"
+        ],
+        "year": 2026,
+        "venue": "IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": "2608.16031",
+        "doi": "10.1109/tcad.2026.3725520",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://doi.org/10.1109/tcad.2026.3725520",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "OpenAlex 元数据",
+            "url": "https://openalex.org/W7203713022"
+          },
+          {
+            "label": "DOI 原文",
+            "url": "https://doi.org/10.1109/tcad.2026.3725520"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://openalex.org/W7203713022",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2026-12-19",
+      "paper": {
+        "id": "paper-c83d1e6e6e20",
+        "title": "Detection and Slipperiness Estimation of Road Using Multi-Sensor and Vision Data in Arctic Conditions",
+        "authors": [
+          "Aqsa Rahim"
+        ],
+        "year": 2026,
+        "venue": "NVA (Nasjonalt vitenarkiv)",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": null,
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://nva.sikt.no/registration/01a1e4a3f7fd-e741a33d-4276-4fcd-addd-8206cd5816dd",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "OpenAlex 元数据",
+            "url": "https://openalex.org/W7236938441"
+          },
+          {
+            "label": "DOI 原文",
+            "url": "https://nva.sikt.no/registration/01a1e4a3f7fd-e741a33d-4276-4fcd-addd-8206cd5816dd"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://openalex.org/W7236938441",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2026-12-19",
+      "paper": {
+        "id": "paper-910076691d2b",
+        "title": "MindDriver: Introducing Progressive Multimodal Reasoning for Autonomous Driving",
+        "authors": [
+          "Zhang, Lingjun",
+          "Yuan, Yujian",
+          "Wu, Changjie",
+          "Chang, Xinyuan",
+          "Cai, Xin",
+          "Zeng, Shuang",
+          "Shi, Linzhe",
+          "Wang, Sijin",
+          "Zhang, Hang",
+          "Xu, Mu"
+        ],
+        "year": 2026,
+        "venue": "CVPR",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": "2602.21952",
+        "doi": null,
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_MindDriver_Introducing_Progressive_Multimodal_Reasoning_for_Autonomous_Driving_CVPR_2026_paper.html",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "CVF 元数据",
+            "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_MindDriver_Introducing_Progressive_Multimodal_Reasoning_for_Autonomous_Driving_CVPR_2026_paper.html"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_MindDriver_Introducing_Progressive_Multimodal_Reasoning_for_Autonomous_Driving_CVPR_2026_paper.html",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [
+          "https://github.com/hotdogcheesewhite/MindDriver"
+        ],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2026-12-19",
+      "paper": {
+        "id": "paper-d6dec670e6b1",
+        "title": "ResAD: Normalized Residual Trajectory Modeling for End-to-End Autonomous Driving",
+        "authors": [
+          "Zheng, Zhiyu",
+          "Chen, Shaoyu",
+          "Yin, Haoran",
+          "Zhang, Xinbang",
+          "Zou, Jialv",
+          "Wang, Xinggang",
+          "Zhang, Qian",
+          "Zhang, Lefei"
+        ],
+        "year": 2026,
+        "venue": "CVPR",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": "2510.08562",
+        "doi": null,
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://openaccess.thecvf.com/content/CVPR2026/html/Zheng_ResAD_Normalized_Residual_Trajectory_Modeling_for_End-to-End_Autonomous_Driving_CVPR_2026_paper.html",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "CVF 元数据",
+            "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Zheng_ResAD_Normalized_Residual_Trajectory_Modeling_for_End-to-End_Autonomous_Driving_CVPR_2026_paper.html"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://openaccess.thecvf.com/content/CVPR2026/html/Zheng_ResAD_Normalized_Residual_Trajectory_Modeling_for_End-to-End_Autonomous_Driving_CVPR_2026_paper.html",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2026-12-19",
+      "paper": {
+        "id": "paper-036d9e322f31",
+        "title": "Dr.Occ: Depth- and Region-Guided 3D Occupancy from Surround-View Cameras for Autonomous Driving",
+        "authors": [
+          "Zhu, Xubo",
+          "Zhang, Haoyang",
+          "He, Fei",
+          "Wu, Rui",
+          "Shan, Yanhu",
+          "Yang, Wen",
+          "Yu, Huai"
+        ],
+        "year": 2026,
+        "venue": "CVPR",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": null,
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://openaccess.thecvf.com/content/CVPR2026/html/Zhu_Dr.Occ_Depth-_and_Region-Guided_3D_Occupancy_from_Surround-View_Cameras_for_CVPR_2026_paper.html",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "CVF 元数据",
+            "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Zhu_Dr.Occ_Depth-_and_Region-Guided_3D_Occupancy_from_Surround-View_Cameras_for_CVPR_2026_paper.html"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://openaccess.thecvf.com/content/CVPR2026/html/Zhu_Dr.Occ_Depth-_and_Region-Guided_3D_Occupancy_from_Surround-View_Cameras_for_CVPR_2026_paper.html",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "driving_context_uncertain",
+      "first_seen": "2026-12-19",
+      "paper": {
+        "id": "paper-d93a1266658e",
+        "title": "RLFTSim: Realistic and Controllable Multi-Agent Traffic Simulation via Reinforcement Learning Fine-Tuning",
+        "authors": [
+          "Ahmadi, Ehsan",
+          "Schofield, Hunter",
+          "Khamidehi, Behzad",
+          "Arasteh, Fazel",
+          "Shan, Jinjun",
+          "Mou, Lili",
+          "Bai, Dongfeng",
+          "Rezaee, Kasra"
+        ],
+        "year": 2026,
+        "venue": "CVPR",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": "2605.19033",
+        "doi": null,
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://openaccess.thecvf.com/content/CVPR2026/html/Ahmadi_RLFTSim_Realistic_and_Controllable_Multi-Agent_Traffic_Simulation_via_Reinforcement_Learning_CVPR_2026_paper.html",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "CVF 元数据",
+            "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Ahmadi_RLFTSim_Realistic_and_Controllable_Multi-Agent_Traffic_Simulation_via_Reinforcement_Learning_CVPR_2026_paper.html"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://openaccess.thecvf.com/content/CVPR2026/html/Ahmadi_RLFTSim_Realistic_and_Controllable_Multi-Agent_Traffic_Simulation_via_Reinforcement_Learning_CVPR_2026_paper.html",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": [
+          "https://ehsan-ami.github.io/rlftsim"
+        ]
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2026-12-19",
+      "paper": {
+        "id": "paper-306f7ad8642a",
+        "title": "TopoHR: Hierarchical Centerline Representation for Cyclic Topology Reasoning in Driving Scenes with Point-to-Instance Relations",
+        "authors": [
+          "Bai, Yifeng",
+          "Chen, Zhirong",
+          "Song, Bo",
+          "Cheng, Erkang",
+          "Ling, Haibin"
+        ],
+        "year": 2026,
+        "venue": "CVPR",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": null,
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://openaccess.thecvf.com/content/CVPR2026/html/Bai_TopoHR_Hierarchical_Centerline_Representation_for_Cyclic_Topology_Reasoning_in_Driving_CVPR_2026_paper.html",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "CVF 元数据",
+            "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Bai_TopoHR_Hierarchical_Centerline_Representation_for_Cyclic_Topology_Reasoning_in_Driving_CVPR_2026_paper.html"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://openaccess.thecvf.com/content/CVPR2026/html/Bai_TopoHR_Hierarchical_Centerline_Representation_for_Cyclic_Topology_Reasoning_in_Driving_CVPR_2026_paper.html",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2026-12-19",
+      "paper": {
+        "id": "paper-ef1a477edd0d",
+        "title": "Reliable Policy Transfer for Safety-Aware End-to-End Driving with Deep Reinforcement Learning",
+        "authors": [
+          "Borhan, Uddin Md.",
+          "Raza, Arif",
+          "Lin, Zhiliang",
+          "Wang, Lu",
+          "Li, Jianqiang",
+          "Chen, Jie"
+        ],
+        "year": 2026,
+        "venue": "CVPR",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": null,
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://openaccess.thecvf.com/content/CVPR2026/html/Borhan_Reliable_Policy_Transfer_for_Safety-Aware_End-to-End_Driving_with_Deep_Reinforcement_CVPR_2026_paper.html",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "CVF 元数据",
+            "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Borhan_Reliable_Policy_Transfer_for_Safety-Aware_End-to-End_Driving_with_Deep_Reinforcement_CVPR_2026_paper.html"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://openaccess.thecvf.com/content/CVPR2026/html/Borhan_Reliable_Policy_Transfer_for_Safety-Aware_End-to-End_Driving_with_Deep_Reinforcement_CVPR_2026_paper.html",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
     }
   ]
 }

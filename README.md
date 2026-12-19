@@ -3,7 +3,7 @@
 自动驾驶与物理 AI 学术资源库
 
 <!-- stats:start -->
-[![GitHub stars](https://img.shields.io/github/stars/13823659884/Awesome-Physical-AI-for-Autonomous-Driving?style=flat-square&logo=github)](https://github.com/13823659884/Awesome-Physical-AI-for-Autonomous-Driving/stargazers) [![Papers and resources: 527](https://img.shields.io/badge/Records-527-blue?style=flat-square)](data/papers.json) ![Last updated: 2026-12-17](https://img.shields.io/badge/Updated-2026--12--17-informational?style=flat-square) [![GitHub Actions status](https://github.com/13823659884/Awesome-Physical-AI-for-Autonomous-Driving/actions/workflows/collect-papers.yml/badge.svg)](https://github.com/13823659884/Awesome-Physical-AI-for-Autonomous-Driving/actions/workflows/collect-papers.yml)
+[![GitHub stars](https://img.shields.io/github/stars/13823659884/Awesome-Physical-AI-for-Autonomous-Driving?style=flat-square&logo=github)](https://github.com/13823659884/Awesome-Physical-AI-for-Autonomous-Driving/stargazers) [![Papers and resources: 532](https://img.shields.io/badge/Records-532-blue?style=flat-square)](data/papers.json) ![Last updated: 2026-12-19](https://img.shields.io/badge/Updated-2026--12--19-informational?style=flat-square) [![GitHub Actions status](https://github.com/13823659884/Awesome-Physical-AI-for-Autonomous-Driving/actions/workflows/collect-papers.yml/badge.svg)](https://github.com/13823659884/Awesome-Physical-AI-for-Autonomous-Driving/actions/workflows/collect-papers.yml)
 <!-- stats:end -->
 
 A curated paper and resource index for vehicle dynamics, physics-informed learning, driving world models, planning, control and closed-loop evaluation. The [structured catalog](data/papers.json) includes authors, Chinese summaries and verification sources.
@@ -25,12 +25,13 @@ A curated paper and resource index for vehicle dynamics, physics-informed learni
 ## 🔥 Latest Updates
 
 <!-- latest:start -->
-**2026-12-17** · 4 entries added.
+**2026-12-19** · 5 entries added.
 
-- [ConsistentCity: Semantic Flow-guided Occupancy DiT for Temporally Consistent Driving Scene Synthesis](https://openaccess.thecvf.com/content/ICCV2025/html/Zhu_ConsistentCity_Semantic_Flow-guided_Occupancy_DiT_for_Temporally_Consistent_Driving_Scene_ICCV_2025_paper.html) · [World Models for Autonomous Driving](#category-world-model)
-- [DriveMoE: Mixture-of-Experts for Vision-Language-Action Model in End-to-End Autonomous Driving](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_DriveMoE_Mixture-of-Experts_for_Vision-Language-Action_Model_in_End-to-End_Autonomous_Driving_CVPR_2026_paper.html) · [Autonomous Driving Paradigms](#category-driving-paradigms)
-- [Counterfactual Reward Learning for Autonomous Driving](https://arxiv.org/abs/2612.10382) · [Datasets, Simulation and Benchmarks](#category-datasets-simulation)
-- [EvoGauss: A Multimodal Structured Gaussian Evolution World Model For Occupancy Forecasting and Planning](https://arxiv.org/abs/2612.00716) · [World Models for Autonomous Driving](#category-world-model)
+- [HybridDriveVLA: Vision-Language-Action Model with Visual CoT reasoning and ToT Evaluation for Autonomous Driving](https://openaccess.thecvf.com/content/CVPR2026/html/Bassole_HybridDriveVLA_Vision-Language-Action_Model_with_Visual_CoT_reasoning_and_ToT_Evaluation_CVPR_2026_paper.html) · [Autonomous Driving Paradigms](#category-driving-paradigms)
+- [DLWM: Dual Latent World Models enable Holistic Gaussian-centric Pre-training in Autonomous Driving](https://openaccess.thecvf.com/content/CVPR2026/html/Zhu_DLWM_Dual_Latent_World_Models_enable_Holistic_Gaussian-centric_Pre-training_in_CVPR_2026_paper.html) · [World Models for Autonomous Driving](#category-world-model)
+- [FlowGuide: Future Motion-Aware Attention with Hazard Anticipation for Monocular End-to-End Driving](https://arxiv.org/abs/2612.27577) · [Autonomous Driving Paradigms](#category-driving-paradigms)
+- [Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction](https://arxiv.org/abs/2612.28983) · [World Models for Autonomous Driving](#category-world-model)
+- [DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies](https://arxiv.org/abs/2612.29367) · [World Models for Autonomous Driving](#category-world-model)
 <!-- latest:end -->
 
 [Catalog history](https://github.com/13823659884/Awesome-Physical-AI-for-Autonomous-Driving/commits/main/) · [Update runs](https://github.com/13823659884/Awesome-Physical-AI-for-Autonomous-Driving/actions/workflows/collect-papers.yml)
@@ -45,7 +46,7 @@ A curated paper and resource index for vehicle dynamics, physics-informed learni
 - [📚 Surveys and Foundations](#category-surveys-foundations) (30)
   - [World Models, Physical AI and Embodied AI](#topic-surveys-foundations-world-models-and-physical-ai)
   - [Driving Surveys and Foundations](#topic-surveys-foundations-driving-surveys-and-foundations)
-- [🚗 Autonomous Driving Paradigms](#category-driving-paradigms) (110)
+- [🚗 Autonomous Driving Paradigms](#category-driving-paradigms) (112)
   - [Vision–Language–Action Models](#topic-driving-paradigms-vision-language-action)
   - [Language, Knowledge and Reasoning](#topic-driving-paradigms-language-and-knowledge)
   - [Modular, End-to-End and Hybrid Systems](#topic-driving-paradigms-modular-and-end-to-end)
@@ -55,7 +56,7 @@ A curated paper and resource index for vehicle dynamics, physics-informed learni
 - [🧠 Physics-Informed and Hybrid Learning](#category-physics-informed) (8)
   - [Physics-Informed Networks and Neural Dynamics](#topic-physics-informed-physics-informed-models)
   - [Physics–Data Hybrid and Residual Learning](#topic-physics-informed-hybrid-and-residual)
-- [🌍 World Models for Autonomous Driving](#category-world-model) (274)
+- [🌍 World Models for Autonomous Driving](#category-world-model) (277)
   - [Physics-Aware World Models](#topic-world-model-physics-aware)
   - [Model-Based Reinforcement Learning](#topic-world-model-model-based-rl)
   - [World Models for Planning](#topic-world-model-planning-with-world-models)
@@ -151,7 +152,7 @@ Driving systems, embodied and physical AI, world-model surveys and foundational 
 <a name="category-driving-paradigms"></a>
 <a name="category-knowledge-driven"></a>
 
-## 🚗 Autonomous Driving Paradigms · 110
+## 🚗 Autonomous Driving Paradigms · 112
 
 Modular and end-to-end systems, knowledge-driven driving, vision–language–action and hybrid architectures.
 
@@ -173,6 +174,7 @@ Modular and end-to-end systems, knowledge-driven driving, vision–language–ac
 | [**DynVLA**: Learning World Dynamics for Action Reasoning in Autonomous Driving](https://proceedings.mlr.press/v306/shang26f.html) <!-- paper:arxiv-2603-11041 --> | ICML 2026 | [![Website](https://img.shields.io/badge/Website-28759b?style=flat-square)](https://yaoyao-jpg.github.io/dynvla) | 论文学习驾驶环境的状态及其演化规律，摘要涉及视觉语言动作建模。 |
 | [**E3AD**: An Emotion-Aware Vision-Language-Action Model for Human-Centric End-to-End Autonomous Driving](https://openaccess.thecvf.com/content/CVPR2026/html/Tang_E3AD_An_Emotion-Aware_Vision-Language-Action_Model_for_Human-Centric_End-to-End_Autonomous_Driving_CVPR_2026_paper.html) <!-- paper:arxiv-2512-04733 --> | CVPR 2026 | — | 论文研究驾驶场景理解如何转化为规划或控制，主要方法是通过视觉语言动作模型连接观测与驾驶动作。 |
 | [Glance to Update, One Pass to Decide: Real-Time Vision-Language-Action Models for Autonomous Driving](https://arxiv.org/abs/2612.12009) <!-- paper:arxiv-2612-12009 --> | arXiv 2026 | — | 论文研究驾驶场景理解如何转化为规划或控制，主要方法是通过视觉语言动作模型连接观测与驾驶动作。 |
+| [**HybridDriveVLA**: Vision-Language-Action Model with Visual CoT reasoning and ToT Evaluation for Autonomous Driving](https://openaccess.thecvf.com/content/CVPR2026/html/Bassole_HybridDriveVLA_Vision-Language-Action_Model_with_Visual_CoT_reasoning_and_ToT_Evaluation_CVPR_2026_paper.html) <!-- paper:paper-0692bbac3192 --> | CVPR 2026 | — | 论文研究驾驶场景理解如何转化为规划或控制，主要方法是通过视觉语言动作模型连接观测与驾驶动作。 |
 | [Learning from Failures via Privileged Self-Distillation in VLAs for Autonomous Driving](https://arxiv.org/abs/2612.02720) <!-- paper:arxiv-2612-02720 --> | arXiv 2026 | — | 论文研究驾驶场景理解如何转化为规划或控制，主要方法是通过视觉语言动作模型连接观测与驾驶动作。 |
 | [**OpenDriveVLA**: Towards End-to-end Autonomous Driving with Large Vision Language Action Model](https://arxiv.org/abs/2503.23463) <!-- paper:opendrivevla --> | AAAI 2026 | [![GitHub stars](https://img.shields.io/github/stars/DriveVLA/OpenDriveVLA?style=flat-square&logo=github&label=Stars)](https://github.com/DriveVLA/OpenDriveVLA) [![Website](https://img.shields.io/badge/Website-28759b?style=flat-square)](https://drivevla.github.io/) | 将 2D 与 3D 实例表示、自车状态和语言指令对齐，建模交通参与者、场景与自车的空间交互。 |
 | [**Percept-WAM**: Perception-Enhanced World-Awareness-Action Model for Robust End-to-End Autonomous Driving](https://openaccess.thecvf.com/content/CVPR2026/html/Han_Percept-WAM_Perception-Enhanced_World-Awareness-Action_Model_for_Robust_End-to-End_Autonomous_Driving_CVPR_2026_paper.html) <!-- paper:arxiv-2511-19221 --> | CVPR 2026 | — | 论文研究驾驶场景理解与决策中的语义推理，主要方法是用语言或视觉语言模型处理驾驶相关信息。 |
@@ -266,6 +268,7 @@ Modular and end-to-end systems, knowledge-driven driving, vision–language–ac
 | [**AD-E2E-JEPA**: A Joint-Embedding Predictive Architecture For End-to-End Autonomous Driving](https://arxiv.org/abs/2609.34085) <!-- paper:arxiv-2609-34085 --> | arXiv 2026 | [![GitHub stars](https://img.shields.io/github/stars/HaoranZhuExplorer/AD-E2E-JEPA?style=flat-square&logo=github&label=Stars)](https://github.com/HaoranZhuExplorer/AD-E2E-JEPA) | 论文学习驾驶环境的状态及其演化规律，摘要涉及自车动作或轨迹条件。 |
 | [**CodeWAM**: A Code World Action Model for End-to-End Autonomous Driving](https://arxiv.org/abs/2611.32483) <!-- paper:arxiv-2611-32483 --> | arXiv 2026 | — | 论文研究自动驾驶中的决策、轨迹规划或动作生成。 |
 | [**Drive-JEPA**: Video JEPA Meets Multimodal Trajectory Distillation for End-to-End Driving](https://arxiv.org/abs/2601.22032) <!-- paper:arxiv-2601-22032 --> | arXiv 2026 | — | 论文对道路场景的视觉演化进行生成或预测，摘要涉及自监督或无监督学习、注意力或 Transformer。 |
+| [**FlowGuide**: Future Motion-Aware Attention with Hazard Anticipation for Monocular End-to-End Driving](https://arxiv.org/abs/2612.27577) <!-- paper:arxiv-2612-27577 --> | arXiv 2026 | — | 论文研究自动驾驶系统如何组织感知、预测与决策，主要方法是设计驾驶系统架构，定义驾驶任务之间的连接方式。 |
 | [**Latent-WAM++**: Shaping World and Action Representations for End-to-End Autonomous Driving](https://arxiv.org/abs/2611.10632) <!-- paper:arxiv-2611-10632 --> | arXiv 2026 | — | 论文学习驾驶环境的状态及其演化规律。 |
 | [**Latent-WAM**: Latent World Action Modeling for End-to-End Autonomous Driving](https://arxiv.org/abs/2603.24581) <!-- paper:arxiv-2603-24581 --> | arXiv 2026 | [![GitHub stars](https://img.shields.io/github/stars/yukki555/Latent-WAM?style=flat-square&logo=github&label=Stars)](https://github.com/yukki555/Latent-WAM) | 论文学习驾驶环境的状态及其演化规律，摘要涉及注意力或 Transformer。 |
 | [**ManeuverFlow**: Maneuver Hypothesis Generation with Future Evidence for Trajectory Evaluation and Refinement in End-to-End Autonomous Driving](https://arxiv.org/abs/2610.13409) <!-- paper:arxiv-2610-13409 --> | arXiv 2026 | [![GitHub stars](https://img.shields.io/github/stars/wyh-autonomy/maneuverflow?style=flat-square&logo=github&label=Stars)](https://github.com/wyh-autonomy/maneuverflow) | 论文研究自动驾驶中的决策、轨迹规划或动作生成，摘要涉及高斯溅射。 |
@@ -385,7 +388,7 @@ Physics-informed learning, differentiable dynamics, neural differential equation
 
 <a name="category-world-model"></a>
 
-## 🌍 World Models for Autonomous Driving · 274
+## 🌍 World Models for Autonomous Driving · 277
 
 Driving-scene prediction and generation in video, occupancy, BEV, 3D/4D geometry and learned latent states.
 
@@ -579,6 +582,7 @@ Driving-scene prediction and generation in video, occupancy, BEV, 3D/4D geometry
 | [Breaking survivorship bias in driving world models](https://arxiv.org/abs/2611.11516) <!-- paper:arxiv-2611-11516 --> | arXiv 2026 | [![Website](https://img.shields.io/badge/Website-28759b?style=flat-square)](https://zihaosheng.github.io/NWM/) | 论文对道路场景的视觉演化进行生成或预测。 |
 | [**CausalDrive**: Real-time Causal World Models for Autonomous Driving](https://eccv.ecva.net/virtual/2026/poster/3753) <!-- paper:arxiv-2606-15341 --> | ECCV 2026 | — | 论文对道路场景的视觉演化进行生成或预测，摘要涉及自回归预测。 |
 | [**CoDrive**: Cross-Vehicle World-Consistent Video Generation with Precise Trajectory Control for Cooperative Driving](https://arxiv.org/abs/2609.34749) <!-- paper:arxiv-2609-34749 --> | arXiv 2026 | — | 论文对道路场景的视觉演化进行生成或预测，摘要涉及多智能体交互。 |
+| [DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies](https://arxiv.org/abs/2612.29367) <!-- paper:arxiv-2612-29367 --> | arXiv 2026 | — | 论文研究驾驶视频生成与场景演化建模，主要方法是面向驾驶视频的生成式模型。 |
 | [**DeepSight**: Long-Horizon World Modeling via Latent States Prediction for End-to-End Autonomous Driving](https://proceedings.mlr.press/v306/zhang26gq.html) <!-- paper:paper-7c5e6131885b --> | ICML 2026 | — | 论文研究驾驶视频生成与场景演化建模，主要方法是面向驾驶视频的生成式模型。 |
 | [**DriveForge**: An Open Foundation for Multi-Camera Driving Video Synthesis and Real-Time Simulation](https://arxiv.org/abs/2612.03708) <!-- paper:arxiv-2612-03708 --> | arXiv 2026 | — | 论文研究驾驶视频生成与场景演化建模，主要方法是面向驾驶视频的生成式模型。 |
 | [**DriveLaW**: Unifying Planning and Video Generation in a Latent Driving World](https://openaccess.thecvf.com/content/CVPR2026/html/Xia_DriveLaW_Unifying_Planning_and_Video_Generation_in_a_Latent_Driving_CVPR_2026_paper.html) <!-- paper:paper-52c10eb0191f --> | CVPR 2026 | — | 论文研究驾驶视频生成与场景演化建模，主要方法是面向驾驶视频的生成式模型。 |
@@ -645,6 +649,7 @@ Driving-scene prediction and generation in video, occupancy, BEV, 3D/4D geometry
 | [**CoWorld-VLA**: Thinking in a Multi-Expert World Model for Autonomous Driving](https://arxiv.org/abs/2605.10426) <!-- paper:arxiv-2605-10426 --> | arXiv 2026 | [![GitHub stars](https://img.shields.io/github/stars/AFARI-Research/CoWorld-VLA?style=flat-square&logo=github&label=Stars)](https://github.com/AFARI-Research/CoWorld-VLA) | 论文学习驾驶环境的状态及其演化规律，摘要涉及分步推理、视觉语言动作建模、扩散模型。 |
 | [**DA-WAM**: Decision-Aligned Future Latents for Driving World Models](https://arxiv.org/abs/2608.19085) <!-- paper:arxiv-2608-19085 --> | arXiv 2026 | — | 论文研究自动驾驶中的决策、轨迹规划或动作生成，摘要涉及自车动作或轨迹条件。 |
 | [Diffusion Transformer World-Action Model for AV Scene Prediction](https://arxiv.org/abs/2606.12987) <!-- paper:arxiv-2606-12987 --> | arXiv 2026 | — | 论文学习驾驶环境的状态及其演化规律，摘要涉及扩散 Transformer、扩散模型、自车动作或轨迹条件。 |
+| [**DLWM**: Dual Latent World Models enable Holistic Gaussian-centric Pre-training in Autonomous Driving](https://openaccess.thecvf.com/content/CVPR2026/html/Zhu_DLWM_Dual_Latent_World_Models_enable_Holistic_Gaussian-centric_Pre-training_in_CVPR_2026_paper.html) <!-- paper:arxiv-2604-00969 --> | CVPR 2026 | — | 论文研究驾驶环境演化对预测与决策的影响，主要方法是对驾驶场景及其演化建立世界模型。 |
 | [**Dreamer-SAC**: Off-Policy Learning in Latent World Models for Sample-Efficient Autonomous Driving](https://arxiv.org/abs/2608.10386) <!-- paper:arxiv-2608-10386 --> | arXiv 2026 | — | 论文研究自动驾驶中的决策、轨迹规划或动作生成，摘要涉及潜空间表征。 |
 | [**Drive-HWM**: Hierarchical World Models for Dynamic-Latent Guided Autonomous Driving](https://arxiv.org/abs/2609.03572) <!-- paper:arxiv-2609-03572 --> | arXiv 2026 | — | 论文研究自动驾驶中的决策、轨迹规划或动作生成，摘要涉及层级或多尺度建模。 |
 | [**DriveCache**: Action-Aware Caching for Driving World Model Inference](https://arxiv.org/abs/2608.16354) <!-- paper:arxiv-2608-16354 --> | arXiv 2026 | — | 论文学习驾驶环境的状态及其演化规律，摘要涉及扩散模型。 |
@@ -665,6 +670,7 @@ Driving-scene prediction and generation in video, occupancy, BEV, 3D/4D geometry
 | [**MomWorld**: Momentum-Aware Latent World Model for Long-Horizon Autonomous Driving](https://arxiv.org/abs/2609.33737) <!-- paper:arxiv-2609-33737 --> | arXiv 2026 | — | 论文学习驾驶环境的状态及其演化规律，摘要涉及潜空间表征。 |
 | [**OmniPersist**: Persistent Dynamic World Modeling via Coupled Panoramic Evolution](https://arxiv.org/abs/2611.32473) <!-- paper:arxiv-2611-32473 --> | arXiv 2026 | [![Website](https://img.shields.io/badge/Website-28759b?style=flat-square)](https://omnipersist.github.io/) | 论文学习驾驶环境的状态及其演化规律，摘要涉及扩散模型。 |
 | [Orbis 2: A Hierarchical World Model for Driving](https://arxiv.org/abs/2607.15898) <!-- paper:arxiv-2607-15898 --> | arXiv 2026 | [![Website](https://img.shields.io/badge/Website-28759b?style=flat-square)](https://lmb-freiburg.github.io/orbis2.github.io/) | 论文学习驾驶环境的状态及其演化规律，摘要涉及反事实场景、层级或多尺度建模。 |
+| [Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction](https://arxiv.org/abs/2612.28983) <!-- paper:arxiv-2612-28983 --> | arXiv 2026 | — | 论文研究驾驶环境演化对预测与决策的影响，主要方法是对驾驶场景及其演化建立世界模型。 |
 | [**RAYNOVA**: Scale-Temporal Autoregressive World Modeling in Ray Space](https://openaccess.thecvf.com/content/CVPR2026/html/Xie_RAYNOVA_Scale-Temporal_Autoregressive_World_Modeling_in_Ray_Space_CVPR_2026_paper.html) <!-- paper:arxiv-2602-20685 --> | CVPR 2026 | [![Website](https://img.shields.io/badge/Website-28759b?style=flat-square)](https://raynova-ai.github.io/) | 论文学习驾驶环境的状态及其演化规律，摘要涉及自回归预测。 |
 | [**ReactDrive**: Self-Reactive Driving World Model](https://arxiv.org/abs/2611.27024) <!-- paper:arxiv-2611-27024 --> | arXiv 2026 | [![Website](https://img.shields.io/badge/Website-28759b?style=flat-square)](https://reactdrive.github.io/) | ReactDrive 研究驾驶世界模型如何在只给定历史和自车动作时产生其他交通参与者的反应。 |
 | [**ReDrive**: Shaping Representations with World Modeling for End-to-End Driving](https://arxiv.org/abs/2609.33854) <!-- paper:arxiv-2609-33854 --> | arXiv 2026 | — | 论文学习驾驶环境的状态及其演化规律。 |
