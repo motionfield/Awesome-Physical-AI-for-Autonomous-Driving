@@ -26500,5 +26500,285 @@
     ],
     "summary_origin": "rules",
     "summary_source": "https://openaccess.thecvf.com/content/CVPR2026/html/Bassole_HybridDriveVLA_Vision-Language-Action_Model_with_Visual_CoT_reasoning_and_ToT_Evaluation_CVPR_2026_paper.html"
+  },
+  {
+    "id": "arxiv-2612-29789",
+    "title": "DiPA-WM: Diffusion Policy Adaptation with Continual World Modeling",
+    "authors": [
+      "Adham, Imran",
+      "Wang, Hang",
+      "Zhao, Boqi",
+      "Mishra, Shatadal",
+      "Moradipari, Ahmadreza",
+      "Ammar, Nejib",
+      "Zhang, Junshan"
+    ],
+    "year": 2026,
+    "venue": "arXiv",
+    "category": "world-model",
+    "tags": [
+      "Latent Dynamics",
+      "Predictive World Model",
+      "Diffusion"
+    ],
+    "summary_zh": "论文研究驾驶环境演化对预测与决策的影响，主要方法是对驾驶场景及其演化建立世界模型。其主要工作是将行驶场景的动态变化纳入建模过程。",
+    "arxiv_id": "2612.29789",
+    "doi": null,
+    "arxiv_aliases": [],
+    "title_aliases": [],
+    "added_at": "2026-12-21",
+    "verified_at": "2026-12-21",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.29789",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "arXiv 元数据",
+        "url": "https://arxiv.org/abs/2612.29789"
+      }
+    ],
+    "verification_notes": [
+      "自动收录：已核实公开原文及摘要。",
+      "按 arXiv 预印本收录，正式发表信息可另行补核。",
+      "中文简介经摘要规则生成。"
+    ],
+    "summary_origin": "rules",
+    "summary_source": "https://arxiv.org/abs/2612.29789"
+  },
+  {
+    "id": "arxiv-2612-29683",
+    "title": "When Signs Give the Orders: A Security Analysis of Tool Hijacking by Indirect Prompt Injection in Agentic Autonomous Driving",
+    "authors": [
+      "Shafi, Fozle Rabbi",
+      "Safarzadehvahed, Mahdieh",
+      "Hossain, M. Anwar",
+      "Zulkernine, Mohammad"
+    ],
+    "year": 2026,
+    "venue": "arXiv",
+    "category": "datasets-simulation",
+    "tags": [
+      "Dataset",
+      "Benchmark",
+      "VLM",
+      "LLM"
+    ],
+    "summary_zh": "论文研究驾驶数据、仿真或评测条件，主要方法是构建数据资源、仿真环境或评测协议。其主要工作是为驾驶研究提供可复用的验证条件。",
+    "arxiv_id": "2612.29683",
+    "doi": null,
+    "arxiv_aliases": [],
+    "title_aliases": [],
+    "added_at": "2026-12-21",
+    "verified_at": "2026-12-21",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.29683",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "arXiv 元数据",
+        "url": "https://arxiv.org/abs/2612.29683"
+      }
+    ],
+    "verification_notes": [
+      "自动收录：已核实公开原文及摘要。",
+      "按 arXiv 预印本收录，正式发表信息可另行补核。",
+      "中文简介经摘要规则生成。"
+    ],
+    "summary_origin": "rules",
+    "summary_source": "https://arxiv.org/abs/2612.29683"
+  },
+  {
+    "id": "arxiv-2604-08366",
+    "title": "Scaling-Aware Data Selection for End-to-End Autonomous Driving Systems",
+    "authors": [
+      "Dimlioglu, Tolga",
+      "Chang, Nadine",
+      "Shen, Maying",
+      "Mahmood, Rafid",
+      "Alvarez, Jose M."
+    ],
+    "year": 2026,
+    "venue": "CVPR",
+    "category": "datasets-simulation",
+    "tags": [
+      "Dataset",
+      "Benchmark",
+      "Physical AI",
+      "End-to-End",
+      "Planning"
+    ],
+    "summary_zh": "论文研究驾驶数据、仿真或评测条件，主要方法是构建数据资源、仿真环境或评测协议。其主要工作是为驾驶研究提供可复用的验证条件。",
+    "arxiv_id": "2604.08366",
+    "doi": null,
+    "arxiv_aliases": [],
+    "title_aliases": [],
+    "added_at": "2026-12-21",
+    "verified_at": "2026-12-21",
+    "links": {
+      "paper": "https://openaccess.thecvf.com/content/CVPR2026/html/Dimlioglu_Scaling-Aware_Data_Selection_for_End-to-End_Autonomous_Driving_Systems_CVPR_2026_paper.html",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "CVF 元数据",
+        "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Dimlioglu_Scaling-Aware_Data_Selection_for_End-to-End_Autonomous_Driving_Systems_CVPR_2026_paper.html"
+      }
+    ],
+    "verification_notes": [
+      "自动收录：已核实公开原文及摘要。",
+      "中文简介经摘要规则生成。"
+    ],
+    "summary_origin": "rules",
+    "summary_source": "https://openaccess.thecvf.com/content/CVPR2026/html/Dimlioglu_Scaling-Aware_Data_Selection_for_End-to-End_Autonomous_Driving_Systems_CVPR_2026_paper.html"
+  },
+  {
+    "id": "arxiv-2604-08008",
+    "title": "SearchAD: Large-Scale Rare Image Retrieval Dataset for Autonomous Driving",
+    "authors": [
+      "Embacher, Felix",
+      "Uhrig, Jonas",
+      "Cordts, Marius",
+      "Enzweiler, Markus"
+    ],
+    "year": 2026,
+    "venue": "CVPR",
+    "category": "datasets-simulation",
+    "tags": [
+      "Dataset",
+      "Benchmark",
+      "Long Tail"
+    ],
+    "summary_zh": "论文研究驾驶数据、仿真或评测条件，主要方法是构建数据资源、仿真环境或评测协议。其主要工作是为驾驶研究提供可复用的验证条件。",
+    "arxiv_id": "2604.08008",
+    "doi": null,
+    "arxiv_aliases": [],
+    "title_aliases": [],
+    "added_at": "2026-12-21",
+    "verified_at": "2026-12-21",
+    "links": {
+      "paper": "https://openaccess.thecvf.com/content/CVPR2026/html/Embacher_SearchAD_Large-Scale_Rare_Image_Retrieval_Dataset_for_Autonomous_Driving_CVPR_2026_paper.html",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "CVF 元数据",
+        "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Embacher_SearchAD_Large-Scale_Rare_Image_Retrieval_Dataset_for_Autonomous_Driving_CVPR_2026_paper.html"
+      }
+    ],
+    "verification_notes": [
+      "自动收录：已核实公开原文及摘要。",
+      "来源提供了配套链接线索，代码与项目入口待核验。",
+      "中文简介经摘要规则生成。"
+    ],
+    "summary_origin": "rules",
+    "summary_source": "https://openaccess.thecvf.com/content/CVPR2026/html/Embacher_SearchAD_Large-Scale_Rare_Image_Retrieval_Dataset_for_Autonomous_Driving_CVPR_2026_paper.html",
+    "resource_hints": {
+      "github_repositories": [],
+      "possible_project_links": [
+        "https://iis-esslingen.github.io/searchad/"
+      ]
+    }
+  },
+  {
+    "id": "arxiv-2603-27238",
+    "title": "An Instance-Centric Panoptic Occupancy Prediction Benchmark for Autonomous Driving",
+    "authors": [
+      "Feng, Yi",
+      "E, Junwu",
+      "Guo, Zizhan",
+      "Ma, Yu",
+      "Wang, Hanli",
+      "Fan, Rui"
+    ],
+    "year": 2026,
+    "venue": "CVPR",
+    "category": "datasets-simulation",
+    "tags": [
+      "Dataset",
+      "Benchmark",
+      "Simulation"
+    ],
+    "summary_zh": "论文研究驾驶数据、仿真或评测条件，主要方法是构建数据资源、仿真环境或评测协议。其主要工作是为驾驶研究提供可复用的验证条件。",
+    "arxiv_id": "2603.27238",
+    "doi": null,
+    "arxiv_aliases": [],
+    "title_aliases": [],
+    "added_at": "2026-12-21",
+    "verified_at": "2026-12-21",
+    "links": {
+      "paper": "https://openaccess.thecvf.com/content/CVPR2026/html/Feng_An_Instance-Centric_Panoptic_Occupancy_Prediction_Benchmark_for_Autonomous_Driving_CVPR_2026_paper.html",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "CVF 元数据",
+        "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Feng_An_Instance-Centric_Panoptic_Occupancy_Prediction_Benchmark_for_Autonomous_Driving_CVPR_2026_paper.html"
+      }
+    ],
+    "verification_notes": [
+      "自动收录：已核实公开原文及摘要。",
+      "来源提供了配套链接线索，代码与项目入口待核验。",
+      "中文简介经摘要规则生成。"
+    ],
+    "summary_origin": "rules",
+    "summary_source": "https://openaccess.thecvf.com/content/CVPR2026/html/Feng_An_Instance-Centric_Panoptic_Occupancy_Prediction_Benchmark_for_Autonomous_Driving_CVPR_2026_paper.html",
+    "resource_hints": {
+      "github_repositories": [],
+      "possible_project_links": [
+        "https://mias.group/CarlaOcc"
+      ]
+    }
+  },
+  {
+    "id": "arxiv-2603-02413",
+    "title": "TruckDrive: Long-Range Autonomous Highway Driving Dataset",
+    "authors": [
+      "Ghilotti, Filippo",
+      "Palladin, Edoardo",
+      "Brucker, Samuel",
+      "Sigal, Adam",
+      "Bijelic, Mario",
+      "Heide, Felix"
+    ],
+    "year": 2026,
+    "venue": "CVPR",
+    "category": "datasets-simulation",
+    "tags": [
+      "Dataset",
+      "Benchmark",
+      "End-to-End",
+      "Planning"
+    ],
+    "summary_zh": "论文研究驾驶数据、仿真或评测条件，主要方法是构建数据资源、仿真环境或评测协议。其主要工作是为驾驶研究提供可复用的验证条件。",
+    "arxiv_id": "2603.02413",
+    "doi": null,
+    "arxiv_aliases": [],
+    "title_aliases": [],
+    "added_at": "2026-12-21",
+    "verified_at": "2026-12-21",
+    "links": {
+      "paper": "https://openaccess.thecvf.com/content/CVPR2026/html/Ghilotti_TruckDrive_Long-Range_Autonomous_Highway_Driving_Dataset_CVPR_2026_paper.html",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "CVF 元数据",
+        "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Ghilotti_TruckDrive_Long-Range_Autonomous_Highway_Driving_Dataset_CVPR_2026_paper.html"
+      }
+    ],
+    "verification_notes": [
+      "自动收录：已核实公开原文及摘要。",
+      "中文简介经摘要规则生成。"
+    ],
+    "summary_origin": "rules",
+    "summary_source": "https://openaccess.thecvf.com/content/CVPR2026/html/Ghilotti_TruckDrive_Long-Range_Autonomous_Highway_Driving_Dataset_CVPR_2026_paper.html"
   }
 ]

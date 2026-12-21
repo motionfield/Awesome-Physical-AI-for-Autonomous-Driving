@@ -9284,6 +9284,431 @@
         "possible_project_links": []
       },
       "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "cross_category_uncertain",
+      "first_seen": "2026-12-21",
+      "paper": {
+        "id": "paper-b0d09eedd453",
+        "title": "R$^2$-VLA: From Post-training to Representation Repair for Driving VLAs",
+        "authors": [
+          "Tian Zhang",
+          "Jiachun Shi",
+          "Hongrui Ye",
+          "Yusen Wang",
+          "Zengmao Wang",
+          "Qingping Zheng",
+          "Kaixuan Zhou",
+          "Chen Zhao",
+          "Yu Wu",
+          "Yadong Shao",
+          "Honglin Li",
+          "Rui Huang",
+          "Tao Chen"
+        ],
+        "year": 2026,
+        "venue": "arXiv",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": "2612.30211",
+        "doi": null,
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://arxiv.org/abs/2612.30211",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "arXiv 元数据",
+            "url": "https://arxiv.org/abs/2612.30211"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://arxiv.org/abs/2612.30211",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2026-12-21",
+      "paper": {
+        "id": "paper-43ca7c258ae1",
+        "title": "ARDrive: Adaptive Retrieval-Augmented Generation for Autonomous Driving",
+        "authors": [
+          "Xiaohan Zhang",
+          "Qihao Peng",
+          "Lun Luo",
+          "Wangping Xu",
+          "Mingxia Chen",
+          "Maochun Luo",
+          "Lizhe Liu",
+          "Si-Yuan Cao",
+          "Hui-liang Shen",
+          "Sheng Yang"
+        ],
+        "year": 2026,
+        "venue": "arXiv",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": "2612.29987",
+        "doi": null,
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://arxiv.org/abs/2612.29987",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "arXiv 元数据",
+            "url": "https://arxiv.org/abs/2612.29987"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://arxiv.org/abs/2612.29987",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2026-12-21",
+      "paper": {
+        "id": "paper-6c54a4dff2da",
+        "title": "SkipDreaming: Renderless Closed-Loop Training for End-to-End Driving",
+        "authors": [
+          "Edoardo Palladin",
+          "Parker Ewen",
+          "Dmitriy Rivkin",
+          "Behdad Chalaki",
+          "Mario Bijelic",
+          "Felix Heide"
+        ],
+        "year": 2026,
+        "venue": "arXiv",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": "2612.29704",
+        "doi": null,
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://arxiv.org/abs/2612.29704",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "arXiv 元数据",
+            "url": "https://arxiv.org/abs/2612.29704"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://arxiv.org/abs/2612.29704",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "possible_duplicate_or_related_version",
+      "first_seen": "2026-12-21",
+      "paper": {
+        "id": "paper-a1b1d5c92a4c",
+        "title": "DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies",
+        "authors": [
+          "Shuhong Zheng",
+          "Sushant Veer",
+          "Thomas Tian",
+          "Han Qi",
+          "Yulong Cao",
+          "Chaowei Xiao",
+          "Yan Wang",
+          "Igor Gilitschenski",
+          "Boris Ivanovic",
+          "Marco Pavone",
+          "Xinshuo Weng"
+        ],
+        "year": 2026,
+        "venue": "arXiv",
+        "category": "world-model",
+        "tags": [
+          "Generative World Model",
+          "Video Generation",
+          "Simulation"
+        ],
+        "summary_zh": "论文研究驾驶视频生成与场景演化建模，主要方法是面向驾驶视频的生成式模型。其主要工作是将道路场景的变化表示为可生成或预测的视频。",
+        "arxiv_id": "2612.29367",
+        "doi": "10.48550/arxiv.2612.29367",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://arxiv.org/abs/2612.29367",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "OpenAlex 元数据",
+            "url": "https://openalex.org/W7252917753"
+          },
+          {
+            "label": "arXiv 元数据",
+            "url": "https://arxiv.org/abs/2612.29367"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://openalex.org/W7252917753",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": [
+          "https://zsh2000.github.io/dangerworld/"
+        ]
+      },
+      "duplicate_matches": [
+        {
+          "id": "arxiv-2612-29367",
+          "reason": "arxiv_id",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2026-12-21",
+      "paper": {
+        "id": "paper-d126fa9d25f5",
+        "title": "GMWorld: Geometry-Aware Multimodal Generation for Autonomous Driving",
+        "authors": [
+          "Jinlong Wang",
+          "Yuang Jia",
+          "Junhong Lin",
+          "Linhui Wang",
+          "Siyuan Lu",
+          "Yaoyi Li",
+          "Lin Cheng",
+          "Wei Gao"
+        ],
+        "year": 2026,
+        "venue": "arXiv",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": "2612.28461",
+        "doi": "10.48550/arxiv.2612.28461",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://arxiv.org/abs/2612.28461",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "OpenAlex 元数据",
+            "url": "https://openalex.org/W7252916083"
+          },
+          {
+            "label": "DOI 原文",
+            "url": "https://arxiv.org/abs/2612.28461"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://openalex.org/W7252916083",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2026-12-21",
+      "paper": {
+        "id": "paper-469bbe58eb5e",
+        "title": "A Hybrid Approach for Vehicle State Estimation: Fusion of AI-Driven Perception and Model-Based Methods",
+        "authors": [
+          "Julian Ruggaber"
+        ],
+        "year": 2026,
+        "venue": "elib (German Aerospace Center)",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": null,
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://elib.dlr.de/228983/",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "OpenAlex 元数据",
+            "url": "https://openalex.org/W7238664245"
+          },
+          {
+            "label": "DOI 原文",
+            "url": "https://elib.dlr.de/228983/"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://openalex.org/W7238664245",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "driving_context_uncertain",
+      "first_seen": "2026-12-21",
+      "paper": {
+        "id": "paper-d7f98b055d17",
+        "title": "DSERT-RoLL: Robust Multi-Modal Perception for Diverse Driving Conditions with Stereo Event-RGB-Thermal Cameras, 4D Radar, and Dual-LiDAR",
+        "authors": [
+          "Cho, Hoonhee",
+          "Kang, Jae-Young",
+          "Jeong, Yuhwan",
+          "Yang, Yunseo",
+          "Lee, Wonyoung",
+          "Kim, Youngho",
+          "Yoon, Kuk-Jin"
+        ],
+        "year": 2026,
+        "venue": "CVPR",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": "2604.03685",
+        "doi": null,
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://openaccess.thecvf.com/content/CVPR2026/html/Cho_DSERT-RoLL_Robust_Multi-Modal_Perception_for_Diverse_Driving_Conditions_with_Stereo_CVPR_2026_paper.html",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "CVF 元数据",
+            "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Cho_DSERT-RoLL_Robust_Multi-Modal_Perception_for_Diverse_Driving_Conditions_with_Stereo_CVPR_2026_paper.html"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://openaccess.thecvf.com/content/CVPR2026/html/Cho_DSERT-RoLL_Robust_Multi-Modal_Perception_for_Diverse_Driving_Conditions_with_Stereo_CVPR_2026_paper.html",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "driving_context_uncertain",
+      "first_seen": "2026-12-21",
+      "paper": {
+        "id": "paper-90a80ba26305",
+        "title": "UAVLight: A Benchmark for Illumination-Robust 3D Reconstruction in Unmanned Aerial Vehicle (UAV) Scenes",
+        "authors": [
+          "Du, Kang",
+          "Liao, Xue",
+          "Xia, Junpeng",
+          "Guo, Chaozheng",
+          "Gu, Yi",
+          "Guan, Yirui",
+          "Wang, Duotun",
+          "Huang, Sheng",
+          "Wang, Zeyu"
+        ],
+        "year": 2026,
+        "venue": "CVPR",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": "2511.21565",
+        "doi": null,
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://openaccess.thecvf.com/content/CVPR2026/html/Du_UAVLight_A_Benchmark_for_Illumination-Robust_3D_Reconstruction_in_Unmanned_Aerial_CVPR_2026_paper.html",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "CVF 元数据",
+            "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Du_UAVLight_A_Benchmark_for_Illumination-Robust_3D_Reconstruction_in_Unmanned_Aerial_CVPR_2026_paper.html"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://openaccess.thecvf.com/content/CVPR2026/html/Du_UAVLight_A_Benchmark_for_Illumination-Robust_3D_Reconstruction_in_Unmanned_Aerial_CVPR_2026_paper.html",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
     }
   ]
 }
