@@ -26780,5 +26780,277 @@
     ],
     "summary_origin": "rules",
     "summary_source": "https://openaccess.thecvf.com/content/CVPR2026/html/Ghilotti_TruckDrive_Long-Range_Autonomous_Highway_Driving_Dataset_CVPR_2026_paper.html"
+  },
+  {
+    "id": "arxiv-2612-36025",
+    "title": "Interaction-Aware Diffusion for Safety-Critical Scenario Generation via Latent World Models",
+    "authors": [
+      "Yang, Huiwen",
+      "Zhou, Yu",
+      "Baresi, Luciano",
+      "Chen, Taolue"
+    ],
+    "year": 2026,
+    "venue": "arXiv",
+    "category": "world-model",
+    "tags": [
+      "Latent Dynamics",
+      "Predictive World Model",
+      "End-to-End",
+      "Simulation",
+      "Diffusion"
+    ],
+    "summary_zh": "论文研究驾驶环境演化对预测与决策的影响，主要方法是对驾驶场景及其演化建立世界模型。其主要工作是将行驶场景的动态变化纳入建模过程。",
+    "arxiv_id": "2612.36025",
+    "doi": null,
+    "arxiv_aliases": [],
+    "title_aliases": [],
+    "added_at": "2026-12-23",
+    "verified_at": "2026-12-23",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.36025",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "arXiv 元数据",
+        "url": "https://arxiv.org/abs/2612.36025"
+      }
+    ],
+    "verification_notes": [
+      "自动收录：已核实公开原文及摘要。",
+      "按 arXiv 预印本收录，正式发表信息可另行补核。",
+      "中文简介经摘要规则生成。"
+    ],
+    "summary_origin": "rules",
+    "summary_source": "https://arxiv.org/abs/2612.36025"
+  },
+  {
+    "id": "arxiv-2612-35707",
+    "title": "RT-Glance: Context-Aware Adaptive Reasoning for Driving VLAs",
+    "authors": [
+      "Magar, Bimal Thapa",
+      "Chen, Dawei",
+      "Li, Yingcong",
+      "Zhang, Qingzhao",
+      "Liu, Liangkai"
+    ],
+    "year": 2026,
+    "venue": "arXiv",
+    "category": "driving-paradigms",
+    "tags": [
+      "VLA",
+      "Planning"
+    ],
+    "summary_zh": "论文研究驾驶场景理解如何转化为规划或控制，主要方法是通过视觉语言动作模型连接观测与驾驶动作。其主要工作是在驾驶任务中联合处理多模态信息与动作输出。",
+    "arxiv_id": "2612.35707",
+    "doi": null,
+    "arxiv_aliases": [],
+    "title_aliases": [],
+    "added_at": "2026-12-23",
+    "verified_at": "2026-12-23",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.35707",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "arXiv 元数据",
+        "url": "https://arxiv.org/abs/2612.35707"
+      }
+    ],
+    "verification_notes": [
+      "自动收录：已核实公开原文及摘要。",
+      "按 arXiv 预印本收录，正式发表信息可另行补核。",
+      "中文简介经摘要规则生成。"
+    ],
+    "summary_origin": "rules",
+    "summary_source": "https://arxiv.org/abs/2612.35707"
+  },
+  {
+    "id": "arxiv-2612-35516",
+    "title": "Agentic Nanoindentation",
+    "authors": [
+      "Chawla, Vivek",
+      "Iyer, Prasad",
+      "Ho, Yang",
+      "Wixom, Ryan R.",
+      "Boyce, Brad L."
+    ],
+    "year": 2026,
+    "venue": "arXiv",
+    "category": "driving-paradigms",
+    "tags": [
+      "Reasoning",
+      "Scene Understanding",
+      "LLM"
+    ],
+    "summary_zh": "论文研究驾驶场景理解与决策中的语义推理，主要方法是用语言或视觉语言模型处理驾驶相关信息。其主要工作是把语言理解或推理能力引入驾驶任务。",
+    "arxiv_id": "2612.35516",
+    "doi": null,
+    "arxiv_aliases": [],
+    "title_aliases": [],
+    "added_at": "2026-12-23",
+    "verified_at": "2026-12-23",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.35516",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "arXiv 元数据",
+        "url": "https://arxiv.org/abs/2612.35516"
+      }
+    ],
+    "verification_notes": [
+      "自动收录：已核实公开原文及摘要。",
+      "按 arXiv 预印本收录，正式发表信息可另行补核。",
+      "中文简介经摘要规则生成。"
+    ],
+    "summary_origin": "rules",
+    "summary_source": "https://arxiv.org/abs/2612.35516"
+  },
+  {
+    "id": "arxiv-2612-32028",
+    "title": "PhiDrive: Learning to Drive with Physics-Inspired Risk Potentials",
+    "authors": [
+      "Qiu, Yilong",
+      "Pan, Jianhao",
+      "Wangkun",
+      "Mo",
+      "Wang, Yifan",
+      "Bao, Shuo",
+      "Liben, Yan",
+      "Wang, Xinzhou",
+      "Sun, Fuchun"
+    ],
+    "year": 2026,
+    "venue": "arXiv",
+    "category": "driving-paradigms",
+    "tags": [
+      "VLA",
+      "Planning",
+      "End-to-End",
+      "Decision Making",
+      "Long Tail"
+    ],
+    "summary_zh": "论文研究驾驶场景理解如何转化为规划或控制，主要方法是通过视觉语言动作模型连接观测与驾驶动作。其主要工作是在驾驶任务中联合处理多模态信息与动作输出。",
+    "arxiv_id": "2612.32028",
+    "doi": null,
+    "arxiv_aliases": [],
+    "title_aliases": [],
+    "added_at": "2026-12-23",
+    "verified_at": "2026-12-23",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.32028",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "arXiv 元数据",
+        "url": "https://arxiv.org/abs/2612.32028"
+      }
+    ],
+    "verification_notes": [
+      "自动收录：已核实公开原文及摘要。",
+      "按 arXiv 预印本收录，正式发表信息可另行补核。",
+      "中文简介经摘要规则生成。"
+    ],
+    "summary_origin": "rules",
+    "summary_source": "https://arxiv.org/abs/2612.32028"
+  },
+  {
+    "id": "paper-951bd2c57e47",
+    "title": "Learning-based lane-sequence-guided Frenet trajectory planning for autonomous driving",
+    "authors": [
+      "Sumin Zhang",
+      "Kuo Li",
+      "Rui He",
+      "Guoping You"
+    ],
+    "year": 2026,
+    "venue": "Measurement Science and Technology",
+    "category": "planning-control",
+    "tags": [
+      "Planning",
+      "Decision Making"
+    ],
+    "summary_zh": "论文研究驾驶决策、轨迹规划或车辆控制，主要方法是利用学习或基于模型的方法生成和评估驾驶动作。其主要工作是提高规划或执行能力。",
+    "arxiv_id": null,
+    "doi": "10.1088/1361-6501/aecfa0",
+    "arxiv_aliases": [],
+    "title_aliases": [],
+    "added_at": "2026-12-23",
+    "verified_at": "2026-12-23",
+    "links": {
+      "paper": "https://doi.org/10.1088/1361-6501/aecfa0",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "Crossref 元数据",
+        "url": "https://api.crossref.org/works/10.1088/1361-6501/aecfa0"
+      },
+      {
+        "label": "DOI 原文",
+        "url": "https://doi.org/10.1088/1361-6501/aecfa0"
+      }
+    ],
+    "verification_notes": [
+      "自动收录：已核实公开原文及摘要。",
+      "中文简介经摘要规则生成。"
+    ],
+    "summary_origin": "rules",
+    "summary_source": "https://doi.org/10.1088/1361-6501/aecfa0"
+  },
+  {
+    "id": "paper-c8843d10a986",
+    "title": "InstaDrive: Instance-Aware Driving World Models for Realistic and Consistent Video Generation",
+    "authors": [
+      "Yang, Zhuoran",
+      "Guo, Xi",
+      "Ding, Chenjing",
+      "Wang, Chiyu",
+      "Wu, Wei",
+      "Zhang, Yanyong"
+    ],
+    "year": 2025,
+    "venue": "ICCV",
+    "category": "world-model",
+    "tags": [
+      "Generative World Model",
+      "Video Generation",
+      "Planning",
+      "Multi-View"
+    ],
+    "summary_zh": "论文研究驾驶视频生成与场景演化建模，主要方法是面向驾驶视频的生成式模型。其主要工作是将道路场景的变化表示为可生成或预测的视频。",
+    "arxiv_id": null,
+    "doi": null,
+    "arxiv_aliases": [],
+    "title_aliases": [],
+    "added_at": "2026-12-23",
+    "verified_at": "2026-12-23",
+    "links": {
+      "paper": "https://openaccess.thecvf.com/content/ICCV2025/html/Yang_InstaDrive_Instance-Aware_Driving_World_Models_for_Realistic_and_Consistent_Video_ICCV_2025_paper.html",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "CVF 元数据",
+        "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Yang_InstaDrive_Instance-Aware_Driving_World_Models_for_Realistic_and_Consistent_Video_ICCV_2025_paper.html"
+      }
+    ],
+    "verification_notes": [
+      "自动收录：已核实公开原文及摘要。",
+      "中文简介经摘要规则生成。"
+    ],
+    "summary_origin": "rules",
+    "summary_source": "https://openaccess.thecvf.com/content/ICCV2025/html/Yang_InstaDrive_Instance-Aware_Driving_World_Models_for_Realistic_and_Consistent_Video_ICCV_2025_paper.html"
   }
 ]

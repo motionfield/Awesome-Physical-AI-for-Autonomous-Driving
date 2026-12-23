@@ -2843,59 +2843,6 @@
     {
       "status": "pending",
       "reviewed_by": null,
-      "reason": "publication_limit_reached",
-      "first_seen": "2026-12-07",
-      "paper": {
-        "id": "paper-c8843d10a986",
-        "title": "InstaDrive: Instance-Aware Driving World Models for Realistic and Consistent Video Generation",
-        "authors": [
-          "Yang, Zhuoran",
-          "Guo, Xi",
-          "Ding, Chenjing",
-          "Wang, Chiyu",
-          "Wu, Wei",
-          "Zhang, Yanyong"
-        ],
-        "year": 2025,
-        "venue": "ICCV",
-        "category": "world-model",
-        "tags": [
-          "Generative World Model",
-          "Video Generation",
-          "Planning",
-          "Multi-View"
-        ],
-        "summary_zh": "论文研究驾驶视频生成与场景演化建模，主要方法是面向驾驶视频的生成式模型。其主要工作是将道路场景的变化表示为可生成或预测的视频。",
-        "arxiv_id": null,
-        "doi": null,
-        "arxiv_aliases": [],
-        "title_aliases": [],
-        "added_at": null,
-        "verified_at": null,
-        "links": {
-          "paper": "https://openaccess.thecvf.com/content/ICCV2025/html/Yang_InstaDrive_Instance-Aware_Driving_World_Models_for_Realistic_and_Consistent_Video_ICCV_2025_paper.html",
-          "code": null,
-          "project": null
-        },
-        "sources": [
-          {
-            "label": "CVF 元数据",
-            "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Yang_InstaDrive_Instance-Aware_Driving_World_Models_for_Realistic_and_Consistent_Video_ICCV_2025_paper.html"
-          }
-        ],
-        "verification_notes": []
-      },
-      "abstract_source": "https://openaccess.thecvf.com/content/ICCV2025/html/Yang_InstaDrive_Instance-Aware_Driving_World_Models_for_Realistic_and_Consistent_Video_ICCV_2025_paper.html",
-      "abstract_available": true,
-      "resource_candidates": {
-        "github_repositories": [],
-        "possible_project_links": []
-      },
-      "duplicate_matches": []
-    },
-    {
-      "status": "pending",
-      "reviewed_by": null,
       "reason": "method_or_contribution_uncertain",
       "first_seen": "2026-12-07",
       "paper": {
@@ -9704,6 +9651,436 @@
       },
       "abstract_source": "https://openaccess.thecvf.com/content/CVPR2026/html/Du_UAVLight_A_Benchmark_for_Illumination-Robust_3D_Reconstruction_in_Unmanned_Aerial_CVPR_2026_paper.html",
       "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2026-12-23",
+      "paper": {
+        "id": "paper-9b4323595bc0",
+        "title": "Compact Visual Guidance: Efficient Multimodal Skills for Laboratory Perception",
+        "authors": [
+          "Feifei Chen",
+          "Tong Tong",
+          "Haochen Han",
+          "Weijia Wu",
+          "Alex Jinpeng Wang"
+        ],
+        "year": 2026,
+        "venue": "arXiv",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": "2612.36730",
+        "doi": null,
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://arxiv.org/abs/2612.36730",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "arXiv 元数据",
+            "url": "https://arxiv.org/abs/2612.36730"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://arxiv.org/abs/2612.36730",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2026-12-23",
+      "paper": {
+        "id": "paper-9b4d03596ed1",
+        "title": "Benchmarking Multimodal-Language Models for Autonomous Driving in Real-World Conditions",
+        "authors": [
+          "Daniel Feijoo",
+          "Paula Garrido-Mellado",
+          "Marcelo Sanchez",
+          "Alvaro Garcia",
+          "Marcos V. Conde"
+        ],
+        "year": 2026,
+        "venue": "arXiv",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": "2612.34399",
+        "doi": null,
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://arxiv.org/abs/2612.34399",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "arXiv 元数据",
+            "url": "https://arxiv.org/abs/2612.34399"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://arxiv.org/abs/2612.34399",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": [
+          "https://cidautai.github.io/MEIGA"
+        ]
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2026-12-23",
+      "paper": {
+        "id": "paper-a65e2510fb3b",
+        "title": "Driving-LRM: 4D Large Reconstruction Model for Driving Scenes",
+        "authors": [
+          "Junge Zhang",
+          "Yanqi Jia",
+          "Runze Liao",
+          "Xiangbo Gao",
+          "Zhengzhong Tu",
+          "Jiachen Li"
+        ],
+        "year": 2026,
+        "venue": "arXiv",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": "2612.35513",
+        "doi": null,
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://arxiv.org/abs/2612.35513",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "arXiv 元数据",
+            "url": "https://arxiv.org/abs/2612.35513"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://arxiv.org/abs/2612.35513",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": [
+          "https://driving-lrm.github.io/"
+        ]
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2026-12-23",
+      "paper": {
+        "id": "paper-3f4d64967c2e",
+        "title": "AutoRSI: Recursive Self-Improvement for End-to-End Autonomous Driving",
+        "authors": [
+          "Jiwei Yang",
+          "Zhengxian Chen",
+          "Pengyi Xiao",
+          "Chaosheng Huang",
+          "Jun Li"
+        ],
+        "year": 2026,
+        "venue": "arXiv",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": "2612.34776",
+        "doi": null,
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://arxiv.org/abs/2612.34776",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "arXiv 元数据",
+            "url": "https://arxiv.org/abs/2612.34776"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://arxiv.org/abs/2612.34776",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2026-12-23",
+      "paper": {
+        "id": "paper-7037dc14565f",
+        "title": "Visual Language Model Illusion for Autonomous Driving: Causes and Detection",
+        "authors": [
+          "Xunshuo Zhang"
+        ],
+        "year": 2026,
+        "venue": "Applied and Computational Engineering",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": "10.54254/2755-2721/2027.melb40345",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://doi.org/10.54254/2755-2721/2027.melb40345",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "Crossref 元数据",
+            "url": "https://api.crossref.org/works/10.54254/2755-2721/2027.melb40345"
+          },
+          {
+            "label": "DOI 原文",
+            "url": "https://doi.org/10.54254/2755-2721/2027.melb40345"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://api.crossref.org/works/10.54254/2755-2721/2027.melb40345",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2026-12-23",
+      "paper": {
+        "id": "paper-b0c528796071",
+        "title": "Global Path Planning of Autonomous Driving Based on Point Cloud Map Way Points",
+        "authors": [
+          "Xiaowen Peng",
+          "Yuting Li"
+        ],
+        "year": 2026,
+        "venue": "SAE Technical Paper Series",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": "10.4271/2026-99-3302",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://doi.org/10.4271/2026-99-3302",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "Crossref 元数据",
+            "url": "https://api.crossref.org/works/10.4271/2026-99-3302"
+          },
+          {
+            "label": "DOI 原文",
+            "url": "https://doi.org/10.4271/2026-99-3302"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://api.crossref.org/works/10.4271/2026-99-3302",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2026-12-23",
+      "paper": {
+        "id": "paper-109ed238e690",
+        "title": "Comparative Analysis of Obstacle Detection Performance Between Monocular Vision and Multi-sensor Fusion for Autonomous Driving",
+        "authors": [
+          "Xiao Xu"
+        ],
+        "year": 2026,
+        "venue": "Applied and Computational Engineering",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": "10.54254/2755-2721/2027.se40143",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://doi.org/10.54254/2755-2721/2027.se40143",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "Crossref 元数据",
+            "url": "https://api.crossref.org/works/10.54254/2755-2721/2027.se40143"
+          },
+          {
+            "label": "DOI 原文",
+            "url": "https://doi.org/10.54254/2755-2721/2027.se40143"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://api.crossref.org/works/10.54254/2755-2721/2027.se40143",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "insufficient_abstract",
+      "first_seen": "2026-12-23",
+      "paper": {
+        "id": "paper-e6becd57c9d1",
+        "title": "An efficient modal-based intelligent optimisation method for dynamics parameters of vehicle systems",
+        "authors": [
+          "Zaigang Chen",
+          "Haitao Zhang",
+          "Guojun Yang",
+          "Wanming Zhai"
+        ],
+        "year": 2026,
+        "venue": "Vehicle System Dynamics",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": "10.1080/00423114.2026.2777576",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://doi.org/10.1080/00423114.2026.2777576",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "Crossref 元数据",
+            "url": "https://api.crossref.org/works/10.1080/00423114.2026.2777576"
+          },
+          {
+            "label": "DOI 原文",
+            "url": "https://doi.org/10.1080/00423114.2026.2777576"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": null,
+      "abstract_available": false,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "insufficient_abstract",
+      "first_seen": "2026-12-23",
+      "paper": {
+        "id": "paper-f38fa11727c5",
+        "title": "MODELING AND STABILITY ASSESSMENT OF VEHICLE PATH CONTROL ACCOUNTING FOR DRIVER AND TIRE DYNAMICS",
+        "authors": [],
+        "year": 2026,
+        "venue": "International Journal of Mechatronics and Applied Mechanics",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": "10.17683/ijomam/issue26/v1.21",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://doi.org/10.17683/ijomam/issue26/v1.21",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "Crossref 元数据",
+            "url": "https://api.crossref.org/works/10.17683/ijomam/issue26/v1.21"
+          },
+          {
+            "label": "DOI 原文",
+            "url": "https://doi.org/10.17683/ijomam/issue26/v1.21"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": null,
+      "abstract_available": false,
       "resource_candidates": {
         "github_repositories": [],
         "possible_project_links": []
