@@ -10086,6 +10086,466 @@
         "possible_project_links": []
       },
       "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2026-12-25",
+      "paper": {
+        "id": "paper-f3ff931e0400",
+        "title": "Digital Twin-Based Closed-Loop Control for Autonomous Driving",
+        "authors": [
+          "Zhiwei Huang",
+          "Mohammed A. H. Ali",
+          "Hai Lu Xu",
+          "Yusoff Nukman"
+        ],
+        "year": 2026,
+        "venue": "Intelligent Engineering Systems: Emerging Technologies and Applications",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": "10.47836/pbs.112.06",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://doi.org/10.47836/pbs.112.06",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "Crossref 元数据",
+            "url": "https://api.crossref.org/works/10.47836/pbs.112.06"
+          },
+          {
+            "label": "DOI 原文",
+            "url": "https://doi.org/10.47836/pbs.112.06"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://api.crossref.org/works/10.47836/pbs.112.06",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2026-12-25",
+      "paper": {
+        "id": "paper-abc2e3885b2c",
+        "title": "Applications of world models in autonomous driving",
+        "authors": [
+          "Zhengxian Chen",
+          "Pengyi Xiao",
+          "Boqi Li",
+          "Jiwei Yang",
+          "Lechen Hu",
+          "Wenfeng Guo",
+          "Jiapeng Li",
+          "Qizhang Wu",
+          "Yikai Zhang",
+          "Yanbiao Ma",
+          "Xiaoshuai Hao",
+          "Chaosheng Huang"
+        ],
+        "year": 2026,
+        "venue": "arXiv",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": "2612.40879",
+        "doi": null,
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://arxiv.org/abs/2612.40879",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "arXiv 元数据",
+            "url": "https://arxiv.org/abs/2612.40879"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://arxiv.org/abs/2612.40879",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2026-12-25",
+      "paper": {
+        "id": "paper-c296cae21e9c",
+        "title": "ORIGIN-0: Embracing Action-Centric Physical AI Pretraining",
+        "authors": [
+          "Zikang Zhou",
+          "Chantong Wang",
+          "Hongxin Chen",
+          "Liang Zhong",
+          "Yangxin Wu",
+          "Yiming Wan",
+          "Bin Zhang",
+          "Ruixiang Sun",
+          "Yi Sun",
+          "Kai Liang",
+          "Ruoyu Chen",
+          "Hua Hu",
+          "Xingtai Gui",
+          "Chuangrong Chen",
+          "Jianming Li",
+          "Hao Sun",
+          "Haokun Wang",
+          "Linjunhao Xiao",
+          "Lu Zhang",
+          "Wei Zhang",
+          "Zhaoyuan Zou",
+          "Zichao Guo",
+          "Peiliang Li",
+          "Xiaozhi Chen"
+        ],
+        "year": 2026,
+        "venue": "arXiv",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": "2612.40796",
+        "doi": null,
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://arxiv.org/abs/2612.40796",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "arXiv 元数据",
+            "url": "https://arxiv.org/abs/2612.40796"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://arxiv.org/abs/2612.40796",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2026-12-25",
+      "paper": {
+        "id": "paper-c86f5c9975e6",
+        "title": "How Can Existing Lab Instruments Become Self-Driving? A First Look at KVM-Based Computer-Use Agents",
+        "authors": [
+          "Masatoshi Hanai",
+          "Ryo Ishikawa",
+          "Taichi Kusumi",
+          "Yuta Suzuki",
+          "Masaki Adachi",
+          "Toshihiro Hanawa",
+          "Toyotaro Suzumura"
+        ],
+        "year": 2026,
+        "venue": "arXiv",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": "2612.40874",
+        "doi": null,
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://arxiv.org/abs/2612.40874",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "arXiv 元数据",
+            "url": "https://arxiv.org/abs/2612.40874"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://arxiv.org/abs/2612.40874",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2026-12-25",
+      "paper": {
+        "id": "paper-cd719d44083d",
+        "title": "Polarity-Aware Interactive Routing for VLA-Based Autonomous Driving",
+        "authors": [
+          "Xin Li",
+          "Changmook Kang"
+        ],
+        "year": 2026,
+        "venue": "arXiv",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": "2612.40282",
+        "doi": null,
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://arxiv.org/abs/2612.40282",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "arXiv 元数据",
+            "url": "https://arxiv.org/abs/2612.40282"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://arxiv.org/abs/2612.40282",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2026-12-25",
+      "paper": {
+        "id": "paper-b6df4174acc7",
+        "title": "Driving-OPD: Learning Complementary Driving Experts with Reward Variance-Aware RL and On-Policy Distillation",
+        "authors": [
+          "Zhiqi Xia",
+          "Yihuan Wang",
+          "Jinlong Hu",
+          "Yikang Zhou",
+          "Congliang Li",
+          "Junjie Yao",
+          "Chao Lu",
+          "Huanran Wang",
+          "Zhiyong Cui",
+          "Shunping Ji"
+        ],
+        "year": 2026,
+        "venue": "arXiv",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": "2612.38396",
+        "doi": null,
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://arxiv.org/abs/2612.38396",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "arXiv 元数据",
+            "url": "https://arxiv.org/abs/2612.38396"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://arxiv.org/abs/2612.38396",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2026-12-25",
+      "paper": {
+        "id": "paper-5f8e9ec68948",
+        "title": "VALID: Validation Aware Leaf Influence-weighted Data Mixing for Physical AI Fine-tuning",
+        "authors": [
+          "Anjali Parashar",
+          "Apoorva Sharma",
+          "Heng Yang",
+          "Wenhao Ding",
+          "Zheng Lian",
+          "Chenyu Zhang",
+          "Boris Ivanovic",
+          "Chuchu Fan",
+          "Marco Pavone",
+          "Rachel Luo"
+        ],
+        "year": 2026,
+        "venue": "arXiv",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": "2612.38122",
+        "doi": null,
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://arxiv.org/abs/2612.38122",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "arXiv 元数据",
+            "url": "https://arxiv.org/abs/2612.38122"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://arxiv.org/abs/2612.38122",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "driving_context_uncertain",
+      "first_seen": "2026-12-25",
+      "paper": {
+        "id": "paper-00e9e04ff1ed",
+        "title": "DreamJEPA: Scaling Observation Fidelity from Traffic Maps to Cameras",
+        "authors": [
+          "Mats Ole Kurz",
+          "Raphael Schwinger",
+          "Sven Tomforde"
+        ],
+        "year": 2026,
+        "venue": "arXiv",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": "2612.37926",
+        "doi": null,
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://arxiv.org/abs/2612.37926",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "arXiv 元数据",
+            "url": "https://arxiv.org/abs/2612.37926"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://arxiv.org/abs/2612.37926",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "driving_context_uncertain",
+      "first_seen": "2026-12-25",
+      "paper": {
+        "id": "paper-637a328c00b8",
+        "title": "Operator-aware optimization of multimodal BEV fusion for autonomous driving on Huawei MDC610",
+        "authors": [
+          "Xingliang Zhu",
+          "Qiang Ling"
+        ],
+        "year": 2026,
+        "venue": "International Conference on Computer Vision and Image Computing (CVIC 2026)",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": "10.1117/12.3143754",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://doi.org/10.1117/12.3143754",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "Crossref 元数据",
+            "url": "https://api.crossref.org/works/10.1117/12.3143754"
+          },
+          {
+            "label": "DOI 原文",
+            "url": "https://doi.org/10.1117/12.3143754"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://api.crossref.org/works/10.1117/12.3143754",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
     }
   ]
 }

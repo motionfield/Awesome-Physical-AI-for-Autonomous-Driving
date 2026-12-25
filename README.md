@@ -3,7 +3,7 @@
 自动驾驶与物理 AI 学术资源库
 
 <!-- stats:start -->
-[![GitHub stars](https://img.shields.io/github/stars/13823659884/Awesome-Physical-AI-for-Autonomous-Driving?style=flat-square&logo=github)](https://github.com/13823659884/Awesome-Physical-AI-for-Autonomous-Driving/stargazers) [![Papers and resources: 544](https://img.shields.io/badge/Records-544-blue?style=flat-square)](data/papers.json) ![Last updated: 2026-12-23](https://img.shields.io/badge/Updated-2026--12--23-informational?style=flat-square) [![GitHub Actions status](https://github.com/13823659884/Awesome-Physical-AI-for-Autonomous-Driving/actions/workflows/collect-papers.yml/badge.svg)](https://github.com/13823659884/Awesome-Physical-AI-for-Autonomous-Driving/actions/workflows/collect-papers.yml)
+[![GitHub stars](https://img.shields.io/github/stars/13823659884/Awesome-Physical-AI-for-Autonomous-Driving?style=flat-square&logo=github)](https://github.com/13823659884/Awesome-Physical-AI-for-Autonomous-Driving/stargazers) [![Papers and resources: 545](https://img.shields.io/badge/Records-545-blue?style=flat-square)](data/papers.json) ![Last updated: 2026-12-25](https://img.shields.io/badge/Updated-2026--12--25-informational?style=flat-square) [![GitHub Actions status](https://github.com/13823659884/Awesome-Physical-AI-for-Autonomous-Driving/actions/workflows/collect-papers.yml/badge.svg)](https://github.com/13823659884/Awesome-Physical-AI-for-Autonomous-Driving/actions/workflows/collect-papers.yml)
 <!-- stats:end -->
 
 A curated paper and resource index for vehicle dynamics, physics-informed learning, driving world models, planning, control and closed-loop evaluation. The [structured catalog](data/papers.json) includes authors, Chinese summaries and verification sources.
@@ -25,13 +25,9 @@ A curated paper and resource index for vehicle dynamics, physics-informed learni
 ## 🔥 Latest Updates
 
 <!-- latest:start -->
-**2026-12-23** · 6 entries added.
+**2026-12-25** · 1 entry added.
 
-- [InstaDrive: Instance-Aware Driving World Models for Realistic and Consistent Video Generation](https://openaccess.thecvf.com/content/ICCV2025/html/Yang_InstaDrive_Instance-Aware_Driving_World_Models_for_Realistic_and_Consistent_Video_ICCV_2025_paper.html) · [World Models for Autonomous Driving](#category-world-model)
-- [Learning-based lane-sequence-guided Frenet trajectory planning for autonomous driving](https://doi.org/10.1088/1361-6501/aecfa0) · [Planning, Decision-Making and Control](#category-planning-control)
-- [PhiDrive: Learning to Drive with Physics-Inspired Risk Potentials](https://arxiv.org/abs/2612.32028) · [Autonomous Driving Paradigms](#category-driving-paradigms)
-- [Agentic Nanoindentation](https://arxiv.org/abs/2612.35516) · [Autonomous Driving Paradigms](#category-driving-paradigms)
-- [RT-Glance: Context-Aware Adaptive Reasoning for Driving VLAs](https://arxiv.org/abs/2612.35707) · [Autonomous Driving Paradigms](#category-driving-paradigms)
+- [Inferring counterfactual traffic worlds under heterogeneous driving styles: A diverse interactive world model](https://arxiv.org/abs/2612.40652) · [World Models for Autonomous Driving](#category-world-model)
 <!-- latest:end -->
 
 [Catalog history](https://github.com/13823659884/Awesome-Physical-AI-for-Autonomous-Driving/commits/main/) · [Update runs](https://github.com/13823659884/Awesome-Physical-AI-for-Autonomous-Driving/actions/workflows/collect-papers.yml)
@@ -56,7 +52,7 @@ A curated paper and resource index for vehicle dynamics, physics-informed learni
 - [🧠 Physics-Informed and Hybrid Learning](#category-physics-informed) (8)
   - [Physics-Informed Networks and Neural Dynamics](#topic-physics-informed-physics-informed-models)
   - [Physics–Data Hybrid and Residual Learning](#topic-physics-informed-hybrid-and-residual)
-- [🌍 World Models for Autonomous Driving](#category-world-model) (280)
+- [🌍 World Models for Autonomous Driving](#category-world-model) (281)
   - [Physics-Aware World Models](#topic-world-model-physics-aware)
   - [Model-Based Reinforcement Learning](#topic-world-model-model-based-rl)
   - [World Models for Planning](#topic-world-model-planning-with-world-models)
@@ -391,7 +387,7 @@ Physics-informed learning, differentiable dynamics, neural differential equation
 
 <a name="category-world-model"></a>
 
-## 🌍 World Models for Autonomous Driving · 280
+## 🌍 World Models for Autonomous Driving · 281
 
 Driving-scene prediction and generation in video, occupancy, BEV, 3D/4D geometry and learned latent states.
 
@@ -597,6 +593,7 @@ Driving-scene prediction and generation in video, occupancy, BEV, 3D/4D geometry
 | [**GenOne**: Generate Once, Render Multiple Views for Multi-Camera Driving Video Generation](https://arxiv.org/abs/2611.41524) <!-- paper:arxiv-2611-41524 --> | arXiv 2026 | [![Website](https://img.shields.io/badge/Website-28759b?style=flat-square)](https://lty2226262.github.io/genone/) | 论文对道路场景的视觉演化进行生成或预测，摘要涉及跨视角一致性建模。 |
 | [**GeoWAM**: Visual Geometry World Action Models for Autonomous Driving](https://arxiv.org/abs/2608.23486) <!-- paper:arxiv-2608-23486 --> | arXiv 2026 | — | 论文对道路场景的视觉演化进行生成或预测。 |
 | [**GeoWorldAD**: Geometry World Action Model for Autonomous Driving](https://arxiv.org/abs/2607.17521) <!-- paper:arxiv-2607-17521 --> | arXiv 2026 | — | 论文对道路场景的视觉演化进行生成或预测，摘要涉及层级或多尺度建模。 |
+| [Inferring counterfactual traffic worlds under heterogeneous driving styles: A diverse interactive world model](https://arxiv.org/abs/2612.40652) <!-- paper:arxiv-2612-40652 --> | arXiv 2026 | — | 论文研究驾驶视频生成与场景演化建模，主要方法是面向驾驶视频的生成式模型。 |
 | [Is Energy Guidance All You Need? Training-Free Norm Injection for Driving World Models](https://arxiv.org/abs/2607.10781) <!-- paper:arxiv-2607-10781 --> | arXiv 2026 | — | 论文对道路场景的视觉演化进行生成或预测，摘要涉及反事实场景。 |
 | [Learning Agent-Centric Vision-Language-Action World Models for Autonomous Driving](https://arxiv.org/abs/2611.22880) <!-- paper:arxiv-2611-22880 --> | arXiv 2026 | [![Website](https://img.shields.io/badge/Website-28759b?style=flat-square)](https://agentworld-ad.github.io/) | 论文对道路场景的视觉演化进行生成或预测，摘要涉及视觉语言动作建模、强化学习、潜空间表征。 |
 | [**MAD**: Motion Appearance Decoupling for efficient Driving World Models](https://openaccess.thecvf.com/content/CVPR2026/html/Rahimi_MAD_Motion_Appearance_Decoupling_for_efficient_Driving_World_Models_CVPR_2026_paper.html) <!-- paper:arxiv-2601-09452 --> | CVPR 2026 | [![Website](https://img.shields.io/badge/Website-28759b?style=flat-square)](https://vita-epfl.github.io/MAD-World-Model/) | 论文对道路场景的视觉演化进行生成或预测，摘要涉及扩散模型。 |

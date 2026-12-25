@@ -27052,5 +27052,52 @@
     ],
     "summary_origin": "rules",
     "summary_source": "https://openaccess.thecvf.com/content/ICCV2025/html/Yang_InstaDrive_Instance-Aware_Driving_World_Models_for_Realistic_and_Consistent_Video_ICCV_2025_paper.html"
+  },
+  {
+    "id": "arxiv-2612-40652",
+    "title": "Inferring counterfactual traffic worlds under heterogeneous driving styles: A diverse interactive world model",
+    "authors": [
+      "Li, Jipu",
+      "Tian, Shan",
+      "Diana, Marco",
+      "Li, Ye",
+      "Huang, Helai",
+      "Luo, Zhongbin"
+    ],
+    "year": 2026,
+    "venue": "arXiv",
+    "category": "world-model",
+    "tags": [
+      "Generative World Model",
+      "Video Generation",
+      "Planning",
+      "Simulation",
+      "Diffusion"
+    ],
+    "summary_zh": "论文研究驾驶视频生成与场景演化建模，主要方法是面向驾驶视频的生成式模型。其主要工作是将道路场景的变化表示为可生成或预测的视频。",
+    "arxiv_id": "2612.40652",
+    "doi": null,
+    "arxiv_aliases": [],
+    "title_aliases": [],
+    "added_at": "2026-12-25",
+    "verified_at": "2026-12-25",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.40652",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "arXiv 元数据",
+        "url": "https://arxiv.org/abs/2612.40652"
+      }
+    ],
+    "verification_notes": [
+      "自动收录：已核实公开原文及摘要。",
+      "按 arXiv 预印本收录，正式发表信息可另行补核。",
+      "中文简介经摘要规则生成。"
+    ],
+    "summary_origin": "rules",
+    "summary_source": "https://arxiv.org/abs/2612.40652"
   }
 ]
