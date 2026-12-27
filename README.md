@@ -3,7 +3,7 @@
 自动驾驶与物理 AI 学术资源库
 
 <!-- stats:start -->
-[![GitHub stars](https://img.shields.io/github/stars/13823659884/Awesome-Physical-AI-for-Autonomous-Driving?style=flat-square&logo=github)](https://github.com/13823659884/Awesome-Physical-AI-for-Autonomous-Driving/stargazers) [![Papers and resources: 545](https://img.shields.io/badge/Records-545-blue?style=flat-square)](data/papers.json) ![Last updated: 2026-12-25](https://img.shields.io/badge/Updated-2026--12--25-informational?style=flat-square) [![GitHub Actions status](https://github.com/13823659884/Awesome-Physical-AI-for-Autonomous-Driving/actions/workflows/collect-papers.yml/badge.svg)](https://github.com/13823659884/Awesome-Physical-AI-for-Autonomous-Driving/actions/workflows/collect-papers.yml)
+[![GitHub stars](https://img.shields.io/github/stars/13823659884/Awesome-Physical-AI-for-Autonomous-Driving?style=flat-square&logo=github)](https://github.com/13823659884/Awesome-Physical-AI-for-Autonomous-Driving/stargazers) [![Papers and resources: 546](https://img.shields.io/badge/Records-546-blue?style=flat-square)](data/papers.json) ![Last updated: 2026-12-27](https://img.shields.io/badge/Updated-2026--12--27-informational?style=flat-square) [![GitHub Actions status](https://github.com/13823659884/Awesome-Physical-AI-for-Autonomous-Driving/actions/workflows/collect-papers.yml/badge.svg)](https://github.com/13823659884/Awesome-Physical-AI-for-Autonomous-Driving/actions/workflows/collect-papers.yml)
 <!-- stats:end -->
 
 A curated paper and resource index for vehicle dynamics, physics-informed learning, driving world models, planning, control and closed-loop evaluation. The [structured catalog](data/papers.json) includes authors, Chinese summaries and verification sources.
@@ -25,9 +25,9 @@ A curated paper and resource index for vehicle dynamics, physics-informed learni
 ## 🔥 Latest Updates
 
 <!-- latest:start -->
-**2026-12-25** · 1 entry added.
+**2026-12-27** · 1 entry added.
 
-- [Inferring counterfactual traffic worlds under heterogeneous driving styles: A diverse interactive world model](https://arxiv.org/abs/2612.40652) · [World Models for Autonomous Driving](#category-world-model)
+- [ReTranDrive: A Reinforced Transition-Aware Framework for Vision-Language-Action Autonomous Driving](https://arxiv.org/abs/2612.38559) · [Autonomous Driving Paradigms](#category-driving-paradigms)
 <!-- latest:end -->
 
 [Catalog history](https://github.com/13823659884/Awesome-Physical-AI-for-Autonomous-Driving/commits/main/) · [Update runs](https://github.com/13823659884/Awesome-Physical-AI-for-Autonomous-Driving/actions/workflows/collect-papers.yml)
@@ -42,7 +42,7 @@ A curated paper and resource index for vehicle dynamics, physics-informed learni
 - [📚 Surveys and Foundations](#category-surveys-foundations) (30)
   - [World Models, Physical AI and Embodied AI](#topic-surveys-foundations-world-models-and-physical-ai)
   - [Driving Surveys and Foundations](#topic-surveys-foundations-driving-surveys-and-foundations)
-- [🚗 Autonomous Driving Paradigms](#category-driving-paradigms) (115)
+- [🚗 Autonomous Driving Paradigms](#category-driving-paradigms) (116)
   - [Vision–Language–Action Models](#topic-driving-paradigms-vision-language-action)
   - [Language, Knowledge and Reasoning](#topic-driving-paradigms-language-and-knowledge)
   - [Modular, End-to-End and Hybrid Systems](#topic-driving-paradigms-modular-and-end-to-end)
@@ -148,7 +148,7 @@ Driving systems, embodied and physical AI, world-model surveys and foundational 
 <a name="category-driving-paradigms"></a>
 <a name="category-knowledge-driven"></a>
 
-## 🚗 Autonomous Driving Paradigms · 115
+## 🚗 Autonomous Driving Paradigms · 116
 
 Modular and end-to-end systems, knowledge-driven driving, vision–language–action and hybrid architectures.
 
@@ -176,6 +176,7 @@ Modular and end-to-end systems, knowledge-driven driving, vision–language–ac
 | [**Percept-WAM**: Perception-Enhanced World-Awareness-Action Model for Robust End-to-End Autonomous Driving](https://openaccess.thecvf.com/content/CVPR2026/html/Han_Percept-WAM_Perception-Enhanced_World-Awareness-Action_Model_for_Robust_End-to-End_Autonomous_Driving_CVPR_2026_paper.html) <!-- paper:arxiv-2511-19221 --> | CVPR 2026 | — | 论文研究驾驶场景理解与决策中的语义推理，主要方法是用语言或视觉语言模型处理驾驶相关信息。 |
 | [**PhiDrive**: Learning to Drive with Physics-Inspired Risk Potentials](https://arxiv.org/abs/2612.32028) <!-- paper:arxiv-2612-32028 --> | arXiv 2026 | — | 论文研究驾驶场景理解如何转化为规划或控制，主要方法是通过视觉语言动作模型连接观测与驾驶动作。 |
 | [**Reasoning-VLA**: An Efficient and Spatial-Guided General Vision-Language-Action Reasoning Model for Autonomous Driving](https://proceedings.mlr.press/v306/zhang26ib.html) <!-- paper:paper-bd9464a77644 --> | ICML 2026 | — | 论文研究驾驶场景理解如何转化为规划或控制，主要方法是通过视觉语言动作模型连接观测与驾驶动作。 |
+| [**ReTranDrive**: A Reinforced Transition-Aware Framework for Vision-Language-Action Autonomous Driving](https://arxiv.org/abs/2612.38559) <!-- paper:arxiv-2612-38559 --> | arXiv 2026 | — | 论文研究驾驶场景理解与决策中的语义推理，主要方法是用语言或视觉语言模型处理驾驶相关信息。 |
 | [**RT-Glance**: Context-Aware Adaptive Reasoning for Driving VLAs](https://arxiv.org/abs/2612.35707) <!-- paper:arxiv-2612-35707 --> | arXiv 2026 | — | 论文研究驾驶场景理解如何转化为规划或控制，主要方法是通过视觉语言动作模型连接观测与驾驶动作。 |
 | [**SAMoE-VLA**: A Scene Adaptive Mixture-of-Experts Vision-Language-Action Model for Autonomous Driving](https://arxiv.org/abs/2603.08113) <!-- paper:arxiv-2603-08113 --> | arXiv 2026 | — | 论文研究自动驾驶中的决策、轨迹规划或动作生成，摘要涉及视觉语言动作建模、大语言模型、注意力或 Transformer。 |
 | [Think Densely, Act Sparsely: Latent Expert Cognitive Chains for Vision-Language-Action Autonomous Driving](https://arxiv.org/abs/2610.25734) <!-- paper:arxiv-2610-25734 --> | arXiv 2026 | [![Website](https://img.shields.io/badge/Website-28759b?style=flat-square)](https://wj-cv.github.io/LECDrive/) | 论文研究自动驾驶中的决策、轨迹规划或动作生成，摘要涉及视觉语言动作建模。 |

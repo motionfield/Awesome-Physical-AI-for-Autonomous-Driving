@@ -27099,5 +27099,66 @@
     ],
     "summary_origin": "rules",
     "summary_source": "https://arxiv.org/abs/2612.40652"
+  },
+  {
+    "id": "arxiv-2612-38559",
+    "title": "ReTranDrive: A Reinforced Transition-Aware Framework for Vision-Language-Action Autonomous Driving",
+    "authors": [
+      "Wang, Rongjing",
+      "Song, Ji",
+      "Chen, Hao",
+      "Lin, Yanghui",
+      "Zheng, Liang",
+      "Zhao, Chong",
+      "Tan, Feiyang"
+    ],
+    "year": 2026,
+    "venue": "arXiv",
+    "category": "driving-paradigms",
+    "tags": [
+      "Reasoning",
+      "Scene Understanding",
+      "Planning",
+      "Decision Making",
+      "VLM",
+      "Simulation",
+      "Benchmark"
+    ],
+    "summary_zh": "论文研究驾驶场景理解与决策中的语义推理，主要方法是用语言或视觉语言模型处理驾驶相关信息。其主要工作是把语言理解或推理能力引入驾驶任务。",
+    "arxiv_id": "2612.38559",
+    "doi": "10.48550/arxiv.2612.38559",
+    "arxiv_aliases": [],
+    "title_aliases": [],
+    "added_at": "2026-12-27",
+    "verified_at": "2026-12-27",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.38559",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "OpenAlex 元数据",
+        "url": "https://openalex.org/W7254219047"
+      },
+      {
+        "label": "DOI 原文",
+        "url": "https://arxiv.org/abs/2612.38559"
+      }
+    ],
+    "verification_notes": [
+      "自动收录：已核实公开原文及摘要。",
+      "按 arXiv 预印本收录，正式发表信息可另行补核。",
+      "来源提供了配套链接线索，代码与项目入口待核验。",
+      "中文简介经摘要规则生成。"
+    ],
+    "summary_origin": "rules",
+    "summary_source": "https://arxiv.org/abs/2612.38559",
+    "resource_hints": {
+      "github_repositories": [
+        "https://github.com/AFARI-Research/ReTranDrive"
+      ],
+      "possible_project_links": []
+    }
   }
 ]

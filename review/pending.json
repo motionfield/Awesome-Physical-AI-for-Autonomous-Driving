@@ -10546,6 +10546,253 @@
         "possible_project_links": []
       },
       "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "driving_context_uncertain",
+      "first_seen": "2026-12-27",
+      "paper": {
+        "id": "paper-25134bbfa956",
+        "title": "Stable but Wrong: Revisiting Flow Matching Uncertainty in Autonomous Driving",
+        "authors": [
+          "Zhiguo Zhao"
+        ],
+        "year": 2026,
+        "venue": "arXiv",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": "2612.34088",
+        "doi": "10.48550/arxiv.2612.34088",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://arxiv.org/abs/2612.34088",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "OpenAlex 元数据",
+            "url": "https://openalex.org/W7254008758"
+          },
+          {
+            "label": "DOI 原文",
+            "url": "https://arxiv.org/abs/2612.34088"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://openalex.org/W7254008758",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "primary_source_unverified",
+      "first_seen": "2026-12-27",
+      "paper": {
+        "id": "paper-c79bf3256b32",
+        "title": "Safe Reinforcement Learning for Autonomous Vehicles: A Systematic Review of Methods, Safety Assurance, Applications, and Future Directions",
+        "authors": [
+          "Munikumar N",
+          "R. B. Manjula"
+        ],
+        "year": 2026,
+        "venue": "Research Square",
+        "category": "surveys-foundations",
+        "tags": [
+          "Survey",
+          "Foundations",
+          "Simulation"
+        ],
+        "summary_zh": "论文研究自动驾驶或相关基础方法的研究进展，主要方法是回顾代表性工作与评测体系。其主要工作是梳理主要技术路线与研究问题。",
+        "arxiv_id": null,
+        "doi": "10.21203/rs.3.rs-12083666/v1",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://doi.org/10.21203/rs.3.rs-12083666/v1",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "OpenAlex 元数据",
+            "url": "https://openalex.org/W7252728964"
+          },
+          {
+            "label": "DOI 原文",
+            "url": "https://doi.org/10.21203/rs.3.rs-12083666/v1"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://openalex.org/W7252728964",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2026-12-27",
+      "paper": {
+        "id": "paper-085e5e16bb16",
+        "title": "A Declared World as a Guard for Self-Driving: Language-Model Decisions at Junctions Whose Signal Cannot Be Read",
+        "authors": [
+          "Jean-Jacques Dubray"
+        ],
+        "year": 2026,
+        "venue": null,
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": "10.20944/preprints202612.1600.v1",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://doi.org/10.20944/preprints202612.1600.v1",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "Crossref 元数据",
+            "url": "https://api.crossref.org/works/10.20944/preprints202612.1600.v1"
+          },
+          {
+            "label": "DOI 原文",
+            "url": "https://doi.org/10.20944/preprints202612.1600.v1"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://api.crossref.org/works/10.20944/preprints202612.1600.v1",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2026-12-27",
+      "paper": {
+        "id": "paper-198df42521e7",
+        "title": "Data-driven sensor simulation for developing safe self-driving systems safely",
+        "authors": [
+          "Sivabalan Manivasagam"
+        ],
+        "year": 2026,
+        "venue": "TSpace (University of Toronto)",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": null,
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://hdl.handle.net/1807/155883",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "OpenAlex 元数据",
+            "url": "https://openalex.org/W7252500982"
+          },
+          {
+            "label": "DOI 原文",
+            "url": "https://hdl.handle.net/1807/155883"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://openalex.org/W7252500982",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "driving_context_uncertain",
+      "first_seen": "2026-12-27",
+      "paper": {
+        "id": "paper-3a91cc842a18",
+        "title": "Physics-informed and safe reinforcement learning for power and energy systems: A critical review",
+        "authors": [
+          "Eduardo J. Salazar",
+          "Joshua Eichman",
+          "Mario Martín",
+          "Mauro Jurado",
+          "Ali Agga",
+          "Dimitrios Lagos",
+          "Maite Etxandi-Santolaya",
+          "Khaled Laadjal"
+        ],
+        "year": 2026,
+        "venue": "Renewable and Sustainable Energy Reviews",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": "2612.34338",
+        "doi": "10.1016/j.rser.2026.117787",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://doi.org/10.1016/j.rser.2026.117787",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "OpenAlex 元数据",
+            "url": "https://openalex.org/W7249819385"
+          },
+          {
+            "label": "DOI 原文",
+            "url": "https://doi.org/10.1016/j.rser.2026.117787"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://openalex.org/W7249819385",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
     }
   ]
 }
