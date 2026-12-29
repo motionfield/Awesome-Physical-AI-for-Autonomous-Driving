@@ -3,7 +3,7 @@
 自动驾驶与物理 AI 学术资源库
 
 <!-- stats:start -->
-[![GitHub stars](https://img.shields.io/github/stars/13823659884/Awesome-Physical-AI-for-Autonomous-Driving?style=flat-square&logo=github)](https://github.com/13823659884/Awesome-Physical-AI-for-Autonomous-Driving/stargazers) [![Papers and resources: 546](https://img.shields.io/badge/Records-546-blue?style=flat-square)](data/papers.json) ![Last updated: 2026-12-27](https://img.shields.io/badge/Updated-2026--12--27-informational?style=flat-square) [![GitHub Actions status](https://github.com/13823659884/Awesome-Physical-AI-for-Autonomous-Driving/actions/workflows/collect-papers.yml/badge.svg)](https://github.com/13823659884/Awesome-Physical-AI-for-Autonomous-Driving/actions/workflows/collect-papers.yml)
+[![GitHub stars](https://img.shields.io/github/stars/13823659884/Awesome-Physical-AI-for-Autonomous-Driving?style=flat-square&logo=github)](https://github.com/13823659884/Awesome-Physical-AI-for-Autonomous-Driving/stargazers) [![Papers and resources: 548](https://img.shields.io/badge/Records-548-blue?style=flat-square)](data/papers.json) ![Last updated: 2026-12-29](https://img.shields.io/badge/Updated-2026--12--29-informational?style=flat-square) [![GitHub Actions status](https://github.com/13823659884/Awesome-Physical-AI-for-Autonomous-Driving/actions/workflows/collect-papers.yml/badge.svg)](https://github.com/13823659884/Awesome-Physical-AI-for-Autonomous-Driving/actions/workflows/collect-papers.yml)
 <!-- stats:end -->
 
 A curated paper and resource index for vehicle dynamics, physics-informed learning, driving world models, planning, control and closed-loop evaluation. The [structured catalog](data/papers.json) includes authors, Chinese summaries and verification sources.
@@ -25,9 +25,10 @@ A curated paper and resource index for vehicle dynamics, physics-informed learni
 ## 🔥 Latest Updates
 
 <!-- latest:start -->
-**2026-12-27** · 1 entry added.
+**2026-12-29** · 2 entries added.
 
-- [ReTranDrive: A Reinforced Transition-Aware Framework for Vision-Language-Action Autonomous Driving](https://arxiv.org/abs/2612.38559) · [Autonomous Driving Paradigms](#category-driving-paradigms)
+- [ReSightDrive:Learning from Privileged Futures and Sample Disagreement in World-Action Models](https://arxiv.org/abs/2612.43213) · [Autonomous Driving Paradigms](#category-driving-paradigms)
+- [DriveTime-R1: Enhancing VLMs for Temporal Grounding in Autonomous Driving Scenarios via Reinforcement Learning with Verifiable Rewards](https://arxiv.org/abs/2612.43208) · [Autonomous Driving Paradigms](#category-driving-paradigms)
 <!-- latest:end -->
 
 [Catalog history](https://github.com/13823659884/Awesome-Physical-AI-for-Autonomous-Driving/commits/main/) · [Update runs](https://github.com/13823659884/Awesome-Physical-AI-for-Autonomous-Driving/actions/workflows/collect-papers.yml)
@@ -42,7 +43,7 @@ A curated paper and resource index for vehicle dynamics, physics-informed learni
 - [📚 Surveys and Foundations](#category-surveys-foundations) (30)
   - [World Models, Physical AI and Embodied AI](#topic-surveys-foundations-world-models-and-physical-ai)
   - [Driving Surveys and Foundations](#topic-surveys-foundations-driving-surveys-and-foundations)
-- [🚗 Autonomous Driving Paradigms](#category-driving-paradigms) (116)
+- [🚗 Autonomous Driving Paradigms](#category-driving-paradigms) (118)
   - [Vision–Language–Action Models](#topic-driving-paradigms-vision-language-action)
   - [Language, Knowledge and Reasoning](#topic-driving-paradigms-language-and-knowledge)
   - [Modular, End-to-End and Hybrid Systems](#topic-driving-paradigms-modular-and-end-to-end)
@@ -148,7 +149,7 @@ Driving systems, embodied and physical AI, world-model surveys and foundational 
 <a name="category-driving-paradigms"></a>
 <a name="category-knowledge-driven"></a>
 
-## 🚗 Autonomous Driving Paradigms · 116
+## 🚗 Autonomous Driving Paradigms · 118
 
 Modular and end-to-end systems, knowledge-driven driving, vision–language–action and hybrid architectures.
 
@@ -200,6 +201,7 @@ Modular and end-to-end systems, knowledge-driven driving, vision–language–ac
 | [Agentic Nanoindentation](https://arxiv.org/abs/2612.35516) <!-- paper:arxiv-2612-35516 --> | arXiv 2026 | — | 论文研究驾驶场景理解与决策中的语义推理，主要方法是用语言或视觉语言模型处理驾驶相关信息。 |
 | [**Bench2Drive-VL**: Benchmarks for Closed-Loop Autonomous Driving with Vision-Language Models](https://arxiv.org/abs/2604.01259) <!-- paper:arxiv-2604-01259 --> | arXiv 2026 | — | 论文研究驾驶场景理解与决策中的语义推理，主要方法是用语言或视觉语言模型处理驾驶相关信息。 |
 | [**CoDriveD2T**: A Decision-to-Trajectory Grounding Framework for LLM-Based Cooperative Autonomous Driving](https://arxiv.org/abs/2612.09397) <!-- paper:arxiv-2612-09397 --> | arXiv 2026 | — | 论文研究驾驶场景理解与决策中的语义推理，主要方法是用语言或视觉语言模型处理驾驶相关信息。 |
+| [**DriveTime-R1**: Enhancing VLMs for Temporal Grounding in Autonomous Driving Scenarios via Reinforcement Learning with Verifiable Rewards](https://arxiv.org/abs/2612.43208) <!-- paper:arxiv-2612-43208 --> | arXiv 2026 | — | 论文研究驾驶场景理解与决策中的语义推理，主要方法是用语言或视觉语言模型处理驾驶相关信息。 |
 | [**KnowVal**: A Knowledge-Augmented and Value-Guided Autonomous Driving System](https://openaccess.thecvf.com/content/CVPR2026/html/Xia_KnowVal_A_Knowledge-Augmented_and_Value-Guided_Autonomous_Driving_System_CVPR_2026_paper.html) <!-- paper:knowval --> | CVPR 2026 | — | 把交通法规、防御性驾驶原则和伦理规范组织进知识图谱，按当前驾驶场景检索相关知识。 |
 | [**LWDrive**: Layer-Wise World-Model-Guided Vision-Language Model Planning for Autonomous Driving](https://arxiv.org/abs/2606.29879) <!-- paper:arxiv-2606-29879 --> | arXiv 2026 | — | 论文研究自动驾驶中的决策、轨迹规划或动作生成，摘要涉及视觉语言建模。 |
 | [**SpaceDrive**: Infusing Spatial Awareness into VLM-based Autonomous Driving](https://openaccess.thecvf.com/content/CVPR2026/html/Li_SpaceDrive_Infusing_Spatial_Awareness_into_VLM-based_Autonomous_Driving_CVPR_2026_paper.html) <!-- paper:arxiv-2512-10719 --> | CVPR 2026 | [![GitHub stars](https://img.shields.io/github/stars/zhenghao2519/SpaceDrive?style=flat-square&logo=github&label=Stars)](https://github.com/zhenghao2519/SpaceDrive) | SpaceDrive 用统一的位置编码表示多视角深度、自车历史状态和指令中的三维坐标，使视觉语言模型能联合处理空间与语义信息，并直接回归轨迹坐标。 |
@@ -273,6 +275,7 @@ Modular and end-to-end systems, knowledge-driven driving, vision–language–ac
 | [**Latent-WAM**: Latent World Action Modeling for End-to-End Autonomous Driving](https://arxiv.org/abs/2603.24581) <!-- paper:arxiv-2603-24581 --> | arXiv 2026 | [![GitHub stars](https://img.shields.io/github/stars/yukki555/Latent-WAM?style=flat-square&logo=github&label=Stars)](https://github.com/yukki555/Latent-WAM) | 论文学习驾驶环境的状态及其演化规律，摘要涉及注意力或 Transformer。 |
 | [**ManeuverFlow**: Maneuver Hypothesis Generation with Future Evidence for Trajectory Evaluation and Refinement in End-to-End Autonomous Driving](https://arxiv.org/abs/2610.13409) <!-- paper:arxiv-2610-13409 --> | arXiv 2026 | [![GitHub stars](https://img.shields.io/github/stars/wyh-autonomy/maneuverflow?style=flat-square&logo=github&label=Stars)](https://github.com/wyh-autonomy/maneuverflow) | 论文研究自动驾驶中的决策、轨迹规划或动作生成，摘要涉及高斯溅射。 |
 | [**PlanWAM**: Planning-Shaped Future Representations for End-to-End Autonomous Driving](https://arxiv.org/abs/2610.11382) <!-- paper:arxiv-2610-11382 --> | arXiv 2026 | — | 论文研究自动驾驶中的决策、轨迹规划或动作生成，摘要涉及潜空间表征。 |
+| [**ReSightDrive**: Learning from Privileged Futures and Sample Disagreement in World-Action Models](https://arxiv.org/abs/2612.43213) <!-- paper:arxiv-2612-43213 --> | arXiv 2026 | — | 论文研究自动驾驶系统如何组织感知、预测与决策，主要方法是设计驾驶系统架构，定义驾驶任务之间的连接方式。 |
 | [**RiSE-Drive**: Risk-Sensitive Long-Horizon Candidate Evaluation for End-to-End Autonomous Driving](https://doi.org/10.1145/3767308.3836337) <!-- paper:arxiv-2611-13790 --> | ACM MM 2026 | — | 论文研究自动驾驶中的决策、轨迹规划或动作生成。 |
 | [**RoXDrive**: Closed-Loop Reinforcement Learning for End-to-End Autonomous Driving via Action-Faithful Rollouts](https://arxiv.org/abs/2609.36851) <!-- paper:arxiv-2609-36851 --> | arXiv 2026 | — | 论文对交通参与者及其交互过程进行建模，摘要涉及强化学习。 |
 | [**SimWAM**: A Simple World Action Model for End-to-End Autonomous Driving](https://arxiv.org/abs/2608.07468) <!-- paper:arxiv-2608-07468 --> | arXiv 2026 | [![GitHub stars](https://img.shields.io/github/stars/H-EmbodVis/SimWAM?style=flat-square&logo=github&label=Stars)](https://github.com/H-EmbodVis/SimWAM) | 论文对道路场景的视觉演化进行生成或预测，摘要涉及流匹配、强化学习。 |

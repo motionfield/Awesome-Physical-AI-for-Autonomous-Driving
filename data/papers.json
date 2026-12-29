@@ -27160,5 +27160,95 @@
       ],
       "possible_project_links": []
     }
+  },
+  {
+    "id": "arxiv-2612-43208",
+    "title": "DriveTime-R1: Enhancing VLMs for Temporal Grounding in Autonomous Driving Scenarios via Reinforcement Learning with Verifiable Rewards",
+    "authors": [
+      "Atakishiyev, Shahin",
+      "Babiker, Housam",
+      "Kim, Mi-Young",
+      "Goebel, Randy"
+    ],
+    "year": 2026,
+    "venue": "arXiv",
+    "category": "driving-paradigms",
+    "tags": [
+      "Reasoning",
+      "Scene Understanding",
+      "Planning",
+      "VLM",
+      "Benchmark"
+    ],
+    "summary_zh": "论文研究驾驶场景理解与决策中的语义推理，主要方法是用语言或视觉语言模型处理驾驶相关信息。其主要工作是把语言理解或推理能力引入驾驶任务。",
+    "arxiv_id": "2612.43208",
+    "doi": null,
+    "arxiv_aliases": [],
+    "title_aliases": [],
+    "added_at": "2026-12-29",
+    "verified_at": "2026-12-29",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.43208",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "arXiv 元数据",
+        "url": "https://arxiv.org/abs/2612.43208"
+      }
+    ],
+    "verification_notes": [
+      "自动收录：已核实公开原文及摘要。",
+      "按 arXiv 预印本收录，正式发表信息可另行补核。",
+      "中文简介经摘要规则生成。"
+    ],
+    "summary_origin": "rules",
+    "summary_source": "https://arxiv.org/abs/2612.43208"
+  },
+  {
+    "id": "arxiv-2612-43213",
+    "title": "ReSightDrive:Learning from Privileged Futures and Sample Disagreement in World-Action Models",
+    "authors": [
+      "Su, Yuhao",
+      "Jia, Boyang",
+      "Du, Wanjun",
+      "Pan, Jiawei",
+      "Li, Yang",
+      "Zhang, Shunli"
+    ],
+    "year": 2026,
+    "venue": "arXiv",
+    "category": "driving-paradigms",
+    "tags": [
+      "Driving Architecture",
+      "End-to-End",
+      "Planning"
+    ],
+    "summary_zh": "论文研究自动驾驶系统如何组织感知、预测与决策，主要方法是设计驾驶系统架构，定义驾驶任务之间的连接方式。其主要工作是在同一驾驶系统中组织并评估多个任务。",
+    "arxiv_id": "2612.43213",
+    "doi": null,
+    "arxiv_aliases": [],
+    "title_aliases": [],
+    "added_at": "2026-12-29",
+    "verified_at": "2026-12-29",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.43213",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "arXiv 元数据",
+        "url": "https://arxiv.org/abs/2612.43213"
+      }
+    ],
+    "verification_notes": [
+      "自动收录：已核实公开原文及摘要。",
+      "按 arXiv 预印本收录，正式发表信息可另行补核。",
+      "中文简介经摘要规则生成。"
+    ],
+    "summary_origin": "rules",
+    "summary_source": "https://arxiv.org/abs/2612.43213"
   }
 ]

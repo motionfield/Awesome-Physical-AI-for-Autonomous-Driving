@@ -10793,6 +10793,302 @@
         "possible_project_links": []
       },
       "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2026-12-29",
+      "paper": {
+        "id": "paper-5c07a98d5b70",
+        "title": "Agentic Iterative Training of Driving Controllers on Imperfect Behaviors",
+        "authors": [
+          "Yuang Geng",
+          "Jianan Gu",
+          "Zhongzheng Ren Zhang",
+          "Kang Gao",
+          "Kang Yang",
+          "Ivan Ruchkin"
+        ],
+        "year": 2026,
+        "venue": "arXiv",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": "2612.42925",
+        "doi": null,
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://arxiv.org/abs/2612.42925",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "arXiv 元数据",
+            "url": "https://arxiv.org/abs/2612.42925"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://arxiv.org/abs/2612.42925",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2026-12-29",
+      "paper": {
+        "id": "paper-3f30ff1e4bb9",
+        "title": "MoEAD: Efficient Heterogeneous Behavior Mixture-of-Experts for Real-Time End-to-End Diffusion Driving",
+        "authors": [
+          "Runxi Zhang",
+          "Hengke Chen",
+          "Wenlong Liao",
+          "Hui Xue",
+          "Wenhao Li",
+          "Bo Jin"
+        ],
+        "year": 2026,
+        "venue": "arXiv",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": "2612.43201",
+        "doi": null,
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://arxiv.org/abs/2612.43201",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "arXiv 元数据",
+            "url": "https://arxiv.org/abs/2612.43201"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://arxiv.org/abs/2612.43201",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [
+          "https://github.com/COOWAI/MoEAD"
+        ],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "driving_context_uncertain",
+      "first_seen": "2026-12-29",
+      "paper": {
+        "id": "paper-8b92734750e9",
+        "title": "A Lightweight YOLO-Based Perception Pipeline for Map-Referenced Target Detection and Closed-Loop Approach on an Autonomous Ground Robot",
+        "authors": [
+          "Vasiliki Balaska",
+          "Nikolaos Palassis",
+          "Lefteris Doitsidis"
+        ],
+        "year": 2026,
+        "venue": "Machines",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": "10.3390/machines14121517",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://doi.org/10.3390/machines14121517",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "Crossref 元数据",
+            "url": "https://api.crossref.org/works/10.3390/machines14121517"
+          },
+          {
+            "label": "DOI 原文",
+            "url": "https://doi.org/10.3390/machines14121517"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://api.crossref.org/works/10.3390/machines14121517",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "insufficient_abstract",
+      "first_seen": "2026-12-29",
+      "paper": {
+        "id": "paper-5e4d816f801c",
+        "title": "Moving Horizon Estimation for Identifying Physical Parameters of Deformable Soils in Off-Road Vehicle Longitudinal Dynamics",
+        "authors": [
+          "Luiz Felipe Bassetto de Palma",
+          "Elias Dias Rossi Lopes",
+          "Marcio dos Santos Gomes",
+          "Ricardo Teixeira da Costa Neto"
+        ],
+        "year": 2026,
+        "venue": "SAE Technical Paper Series",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": "10.4271/2026-36-0496",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://doi.org/10.4271/2026-36-0496",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "Crossref 元数据",
+            "url": "https://api.crossref.org/works/10.4271/2026-36-0496"
+          },
+          {
+            "label": "DOI 原文",
+            "url": "https://doi.org/10.4271/2026-36-0496"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://api.crossref.org/works/10.4271/2026-36-0496",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "driving_context_uncertain",
+      "first_seen": "2026-12-29",
+      "paper": {
+        "id": "paper-1143de72cbd6",
+        "title": "Improved BEVFusion-based Vehicle-side Multimodal Perception for Autonomous Driving",
+        "authors": [
+          "Jiaxu Yang",
+          "Zhe Li",
+          "Yingyu Li",
+          "Chengwei Xie",
+          "Tao Li",
+          "Jianping Gao"
+        ],
+        "year": 2026,
+        "venue": "Recent Patents on Mechanical Engineering",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": "10.2174/0122127976540210261127065813",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://doi.org/10.2174/0122127976540210261127065813",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "Crossref 元数据",
+            "url": "https://api.crossref.org/works/10.2174/0122127976540210261127065813"
+          },
+          {
+            "label": "DOI 原文",
+            "url": "https://doi.org/10.2174/0122127976540210261127065813"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://api.crossref.org/works/10.2174/0122127976540210261127065813",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "driving_context_uncertain",
+      "first_seen": "2026-12-29",
+      "paper": {
+        "id": "paper-8e4e9afffd99",
+        "title": "How Speed, Reaction Time, Wet Roads, and Wheel Lock-Up Change Vehicle Stopping Distance: A Physics-Based Model for Bangladeshi Road Conditions",
+        "authors": [
+          "Nishab Ahmed"
+        ],
+        "year": 2026,
+        "venue": null,
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": "10.31224/9064",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://doi.org/10.31224/9064",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "Crossref 元数据",
+            "url": "https://api.crossref.org/works/10.31224/9064"
+          },
+          {
+            "label": "DOI 原文",
+            "url": "https://doi.org/10.31224/9064"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://api.crossref.org/works/10.31224/9064",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
     }
   ]
 }
