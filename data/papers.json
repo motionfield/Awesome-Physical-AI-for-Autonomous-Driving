@@ -27250,5 +27250,311 @@
     ],
     "summary_origin": "rules",
     "summary_source": "https://arxiv.org/abs/2612.43213"
+  },
+  {
+    "id": "arxiv-2612-48247",
+    "title": "CodeDrive: An Agentic Code World Model for Autonomous Driving",
+    "authors": [
+      "Wang, Zengmao",
+      "Gao, Wei",
+      "Sheng, Shuhan",
+      "Zhang, Kaicheng",
+      "Wang, Run",
+      "Zhang, Qian",
+      "Wang, Guoli"
+    ],
+    "year": 2026,
+    "venue": "arXiv",
+    "category": "world-model",
+    "tags": [
+      "Generative World Model",
+      "Video Generation",
+      "LLM",
+      "Simulation"
+    ],
+    "summary_zh": "论文研究驾驶视频生成与场景演化建模，主要方法是面向驾驶视频的生成式模型。其主要工作是将道路场景的变化表示为可生成或预测的视频。",
+    "arxiv_id": "2612.48247",
+    "doi": null,
+    "arxiv_aliases": [],
+    "title_aliases": [],
+    "added_at": "2026-12-31",
+    "verified_at": "2026-12-31",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.48247",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "arXiv 元数据",
+        "url": "https://arxiv.org/abs/2612.48247"
+      }
+    ],
+    "verification_notes": [
+      "自动收录：已核实公开原文及摘要。",
+      "按 arXiv 预印本收录，正式发表信息可另行补核。",
+      "来源提供了配套链接线索，代码与项目入口待核验。",
+      "中文简介经摘要规则生成。"
+    ],
+    "summary_origin": "rules",
+    "summary_source": "https://arxiv.org/abs/2612.48247",
+    "resource_hints": {
+      "github_repositories": [],
+      "possible_project_links": [
+        "https://wzm206.github.io/CodeDrive"
+      ]
+    }
+  },
+  {
+    "id": "arxiv-2612-48192",
+    "title": "GraphWorld: Motion-Attributed Relational Graphs for 4D Occupancy Forecasting",
+    "authors": [
+      "Wang, Guangfa",
+      "Fang, Wenxuan",
+      "Yan, Zhiqiang",
+      "Weng, Jiangwei",
+      "Li, Jun"
+    ],
+    "year": 2026,
+    "venue": "arXiv",
+    "category": "world-model",
+    "tags": [
+      "Occupancy",
+      "Predictive World Model"
+    ],
+    "summary_zh": "论文研究驾驶场景的未来空间状态建模，主要方法是基于时变占据的预测或生成模型。其主要工作是把道路环境的空间结构和动态变化纳入统一表示。",
+    "arxiv_id": "2612.48192",
+    "doi": null,
+    "arxiv_aliases": [],
+    "title_aliases": [],
+    "added_at": "2026-12-31",
+    "verified_at": "2026-12-31",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.48192",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "arXiv 元数据",
+        "url": "https://arxiv.org/abs/2612.48192"
+      }
+    ],
+    "verification_notes": [
+      "自动收录：已核实公开原文及摘要。",
+      "按 arXiv 预印本收录，正式发表信息可另行补核。",
+      "中文简介经摘要规则生成。"
+    ],
+    "summary_origin": "rules",
+    "summary_source": "https://arxiv.org/abs/2612.48192"
+  },
+  {
+    "id": "arxiv-2612-48132",
+    "title": "ESD: Beyond Data and Model Scaling for Embodied Self-Driving",
+    "authors": [
+      "Ren, Zixiang",
+      "Fu, Dongxin",
+      "Yu, Zhengzhi",
+      "Chen, Xiaolei",
+      "Shi, Haifeng",
+      "Guo, Xucheng",
+      "Chai, Jinhao",
+      "Zhang, Runxi",
+      "Huang, Yongbin",
+      "Liao, Wenlong",
+      "Xue, Hui"
+    ],
+    "year": 2026,
+    "venue": "arXiv",
+    "category": "datasets-simulation",
+    "tags": [
+      "Dataset",
+      "Benchmark",
+      "End-to-End",
+      "Planning"
+    ],
+    "summary_zh": "论文研究驾驶数据、仿真或评测条件，主要方法是构建数据资源、仿真环境或评测协议。其主要工作是为驾驶研究提供可复用的验证条件。",
+    "arxiv_id": "2612.48132",
+    "doi": null,
+    "arxiv_aliases": [],
+    "title_aliases": [],
+    "added_at": "2026-12-31",
+    "verified_at": "2026-12-31",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.48132",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "arXiv 元数据",
+        "url": "https://arxiv.org/abs/2612.48132"
+      }
+    ],
+    "verification_notes": [
+      "自动收录：已核实公开原文及摘要。",
+      "按 arXiv 预印本收录，正式发表信息可另行补核。",
+      "来源提供了配套链接线索，代码与项目入口待核验。",
+      "中文简介经摘要规则生成。"
+    ],
+    "summary_origin": "rules",
+    "summary_source": "https://arxiv.org/abs/2612.48132",
+    "resource_hints": {
+      "github_repositories": [
+        "https://github.com/COOWAI/ESD"
+      ],
+      "possible_project_links": [
+        "https://coowai.github.io/ESD/"
+      ]
+    }
+  },
+  {
+    "id": "arxiv-2612-47764",
+    "title": "Fine-grained Safety-Critical Event Generation via a Vision-as-Inverse Graphics pipeline with Verifiable Feedback",
+    "authors": [
+      "Arbaz, Raahim",
+      "Khalid, Walid",
+      "Khalid, Muhammad Ibrahim",
+      "Rafique, Daneyal",
+      "Khalid, Irtaza"
+    ],
+    "year": 2026,
+    "venue": "arXiv",
+    "category": "world-model",
+    "tags": [
+      "Generative World Model",
+      "Video Generation",
+      "Physical AI",
+      "Long Tail",
+      "Diffusion"
+    ],
+    "summary_zh": "论文研究驾驶视频生成与场景演化建模，主要方法是面向驾驶视频的生成式模型。其主要工作是将道路场景的变化表示为可生成或预测的视频。",
+    "arxiv_id": "2612.47764",
+    "doi": null,
+    "arxiv_aliases": [],
+    "title_aliases": [],
+    "added_at": "2026-12-31",
+    "verified_at": "2026-12-31",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.47764",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "arXiv 元数据",
+        "url": "https://arxiv.org/abs/2612.47764"
+      }
+    ],
+    "verification_notes": [
+      "自动收录：已核实公开原文及摘要。",
+      "按 arXiv 预印本收录，正式发表信息可另行补核。",
+      "中文简介经摘要规则生成。"
+    ],
+    "summary_origin": "rules",
+    "summary_source": "https://arxiv.org/abs/2612.47764"
+  },
+  {
+    "id": "arxiv-2612-47804",
+    "title": "StreetWorld: A Photorealistic Closed-Loop Simulator for Benchmarking Autonomous Driving",
+    "authors": [
+      "Fu, Lvchang",
+      "Cao, Hejiakang",
+      "Zhu, Futang",
+      "Zai, Yongchen",
+      "Yang, Zhen",
+      "Xie, Tian",
+      "Bao, Hujun",
+      "Zhou, Xiaowei",
+      "Peng, Sida"
+    ],
+    "year": 2026,
+    "venue": "arXiv",
+    "category": "datasets-simulation",
+    "tags": [
+      "Dataset",
+      "Benchmark",
+      "End-to-End",
+      "Planning",
+      "Simulation"
+    ],
+    "summary_zh": "论文研究驾驶数据、仿真或评测条件，主要方法是构建数据资源、仿真环境或评测协议。其主要工作是为驾驶研究提供可复用的验证条件。",
+    "arxiv_id": "2612.47804",
+    "doi": null,
+    "arxiv_aliases": [],
+    "title_aliases": [],
+    "added_at": "2026-12-31",
+    "verified_at": "2026-12-31",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.47804",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "arXiv 元数据",
+        "url": "https://arxiv.org/abs/2612.47804"
+      }
+    ],
+    "verification_notes": [
+      "自动收录：已核实公开原文及摘要。",
+      "按 arXiv 预印本收录，正式发表信息可另行补核。",
+      "来源提供了配套链接线索，代码与项目入口待核验。",
+      "中文简介经摘要规则生成。"
+    ],
+    "summary_origin": "rules",
+    "summary_source": "https://arxiv.org/abs/2612.47804",
+    "resource_hints": {
+      "github_repositories": [],
+      "possible_project_links": [
+        "https://zju3dv.github.io/StreetWorld/"
+      ]
+    }
+  },
+  {
+    "id": "arxiv-2612-45474",
+    "title": "Towards Open-World Video World Models: A Benchmark for Scene and Object Consistency and Training-Free 3D Guidance",
+    "authors": [
+      "Harsh, Amol",
+      "Lahoud, Jean",
+      "Anwer, Rao Muhammad",
+      "Cholakkal, Hisham",
+      "Balasubramanian, Vineeth N",
+      "Khan, Salman",
+      "Khan, Fahad Shahbaz"
+    ],
+    "year": 2026,
+    "venue": "arXiv",
+    "category": "datasets-simulation",
+    "tags": [
+      "Dataset",
+      "Benchmark",
+      "Simulation"
+    ],
+    "summary_zh": "论文研究驾驶数据、仿真或评测条件，主要方法是构建数据资源、仿真环境或评测协议。其主要工作是为驾驶研究提供可复用的验证条件。",
+    "arxiv_id": "2612.45474",
+    "doi": null,
+    "arxiv_aliases": [],
+    "title_aliases": [],
+    "added_at": "2026-12-31",
+    "verified_at": "2026-12-31",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.45474",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "arXiv 元数据",
+        "url": "https://arxiv.org/abs/2612.45474"
+      }
+    ],
+    "verification_notes": [
+      "自动收录：已核实公开原文及摘要。",
+      "按 arXiv 预印本收录，正式发表信息可另行补核。",
+      "中文简介经摘要规则生成。"
+    ],
+    "summary_origin": "rules",
+    "summary_source": "https://arxiv.org/abs/2612.45474"
   }
 ]

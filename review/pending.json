@@ -11089,6 +11089,625 @@
         "possible_project_links": []
       },
       "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2026-12-31",
+      "paper": {
+        "id": "paper-63f326b354e2",
+        "title": "Nighttime Autonomous Driving Scene Reconstruction with Physically-Based Gaussian Splatting",
+        "authors": [
+          "Tae-Kyeong Kim",
+          "Xingxin Chen",
+          "Guile Wu",
+          "Chengjie Huang",
+          "Dongfeng Bai",
+          "Bingbing Liu"
+        ],
+        "year": 2026,
+        "venue": "CoRR 2026",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": null,
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://openreview.net/forum?id=OKvauA3nob",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "OpenReview 元数据",
+            "url": "https://openreview.net/forum?id=OKvauA3nob"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://openreview.net/forum?id=OKvauA3nob",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2026-12-31",
+      "paper": {
+        "id": "paper-c80978e218c9",
+        "title": "Unleashing the Potential of Diffusion Models for End-to-End Autonomous Driving",
+        "authors": [
+          "Yinan Zheng",
+          "Tianyi Tan",
+          "Bin Huang",
+          "Enguang Liu",
+          "Ruiming Liang",
+          "Jianlin Zhang",
+          "Jianwei Cui",
+          "Guang Chen",
+          "Kun Ma",
+          "Hangjun Ye",
+          "Long Chen",
+          "Ya-Qin Zhang",
+          "Xianyuan Zhan",
+          "Jingjing Liu"
+        ],
+        "year": 2026,
+        "venue": "CoRR 2026",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": null,
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://openreview.net/forum?id=LNNgimrqx4",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "OpenReview 元数据",
+            "url": "https://openreview.net/forum?id=LNNgimrqx4"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://openreview.net/forum?id=LNNgimrqx4",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "primary_source_unverified",
+      "first_seen": "2026-12-31",
+      "paper": {
+        "id": "paper-791f25c744bd",
+        "title": "AppleVLM: End-to-end Autonomous Driving with Advanced Perception and Planning-Enhanced Vision-Language Models",
+        "authors": [
+          "Yuxuan Han",
+          "Kunyuan Wu",
+          "Qianyi Shao",
+          "Renxiang Xiao",
+          "Zilu Wang",
+          "Cansen Jiang",
+          "Yi Xiao",
+          "Liang Hu",
+          "Yunjiang Lou"
+        ],
+        "year": 2026,
+        "venue": "CoRR 2026",
+        "category": "driving-paradigms",
+        "tags": [
+          "Reasoning",
+          "Scene Understanding",
+          "End-to-End",
+          "Planning",
+          "Decision Making",
+          "VLM",
+          "Multi-View"
+        ],
+        "summary_zh": "论文研究驾驶场景理解与决策中的语义推理，主要方法是用语言或视觉语言模型处理驾驶相关信息。其主要工作是把语言理解或推理能力引入驾驶任务。",
+        "arxiv_id": null,
+        "doi": null,
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://openreview.net/forum?id=90qMEtKbKi",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "OpenReview 元数据",
+            "url": "https://openreview.net/forum?id=90qMEtKbKi"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://openreview.net/forum?id=90qMEtKbKi",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "driving_context_uncertain",
+      "first_seen": "2026-12-31",
+      "paper": {
+        "id": "paper-4aba3cef28bd",
+        "title": "LaGym: Optimizing Autonomous Driving through Closed-Loop Interaction with Latent World Models",
+        "authors": [
+          "Chengen Xie",
+          "Haochen Tian",
+          "Yihong Xu",
+          "Alexandre Boulch",
+          "Zhenjie Yang",
+          "Hongyang Li",
+          "Andrei Bursuc"
+        ],
+        "year": 2026,
+        "venue": "arXiv",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": "2612.48061",
+        "doi": null,
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://arxiv.org/abs/2612.48061",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "arXiv 元数据",
+            "url": "https://arxiv.org/abs/2612.48061"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://arxiv.org/abs/2612.48061",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [
+          "https://github.com/ChengenXie/LaGym"
+        ],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "insufficient_abstract",
+      "first_seen": "2026-12-31",
+      "paper": {
+        "id": "paper-98416aa882cd",
+        "title": "Safety-oriented risk reasoning for autonomous-driving corner cases using a multimodal world model",
+        "authors": [
+          "Qianying Zou",
+          "Runlin Li",
+          "Mingxu Yin",
+          "Yuan Liao",
+          "Zhongzhi Zhang",
+          "Chunsheng Li"
+        ],
+        "year": 2026,
+        "venue": "Journal of Transportation Safety &amp; Security",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": "10.1080/19439962.2026.2777404",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://doi.org/10.1080/19439962.2026.2777404",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "Crossref 元数据",
+            "url": "https://api.crossref.org/works/10.1080/19439962.2026.2777404"
+          },
+          {
+            "label": "DOI 原文",
+            "url": "https://doi.org/10.1080/19439962.2026.2777404"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": null,
+      "abstract_available": false,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2026-12-31",
+      "paper": {
+        "id": "paper-63f34ab22edc",
+        "title": "SimpleAD: Exploring Temporal Modeling in Scene-Centric End-to-End Autonomous Driving",
+        "authors": [
+          "Xiaoyu Li",
+          "Jiajia Fu",
+          "Xian Wu",
+          "Jianyun Xu",
+          "Chunyong Hu",
+          "Ruihang Li",
+          "Zhiqiang Jiang",
+          "Sheng Yang",
+          "Lijun Zhao",
+          "Lining Sun"
+        ],
+        "year": 2026,
+        "venue": "arXiv",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": "2612.46121",
+        "doi": null,
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://arxiv.org/abs/2612.46121",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "arXiv 元数据",
+            "url": "https://arxiv.org/abs/2612.46121"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://arxiv.org/abs/2612.46121",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "cross_category_uncertain",
+      "first_seen": "2026-12-31",
+      "paper": {
+        "id": "paper-f38699a040a7",
+        "title": "AlterVLA: A Vision-Language-Action Model with Latent Temporal Change Prediction for Autonomous Driving",
+        "authors": [
+          "Yihuan Wang",
+          "Zhiqi Xia",
+          "Zihe Wang",
+          "Yuqi Fan",
+          "Junjie Yao",
+          "Congliang Li",
+          "Chao Lu",
+          "Huanran Wang",
+          "Haiyang Yu",
+          "Zhiyong Cui"
+        ],
+        "year": 2026,
+        "venue": "arXiv",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": "2612.46243",
+        "doi": null,
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://arxiv.org/abs/2612.46243",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "arXiv 元数据",
+            "url": "https://arxiv.org/abs/2612.46243"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://arxiv.org/abs/2612.46243",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "driving_context_uncertain",
+      "first_seen": "2026-12-31",
+      "paper": {
+        "id": "paper-97fcba9fd91a",
+        "title": "VLA-DriveEval: An Intention- and Interaction-Aware Evaluation Framework for Vision-Language-Action Agents in Low-Speed Autonomous Driving",
+        "authors": [
+          "Fengyuan Zhang",
+          "Shan Huang"
+        ],
+        "year": 2026,
+        "venue": "Frontiers in Computing and Intelligent Systems",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": "10.54097/cafd5445",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://doi.org/10.54097/cafd5445",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "Crossref 元数据",
+            "url": "https://api.crossref.org/works/10.54097/cafd5445"
+          },
+          {
+            "label": "DOI 原文",
+            "url": "https://doi.org/10.54097/cafd5445"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://api.crossref.org/works/10.54097/cafd5445",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "driving_context_uncertain",
+      "first_seen": "2026-12-31",
+      "paper": {
+        "id": "paper-0f73073934bc",
+        "title": "Multi-criteria optimization of autonomous vehicle operation with energy-constrained trajectory planning",
+        "authors": [
+          "Paweł Hyla",
+          "Janusz Szpytko"
+        ],
+        "year": 2026,
+        "venue": "Journal of Konbin",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": "10.5604/01.3001.0056.2033",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://doi.org/10.5604/01.3001.0056.2033",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "Crossref 元数据",
+            "url": "https://api.crossref.org/works/10.5604/01.3001.0056.2033"
+          },
+          {
+            "label": "DOI 原文",
+            "url": "https://doi.org/10.5604/01.3001.0056.2033"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://api.crossref.org/works/10.5604/01.3001.0056.2033",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2026-12-31",
+      "paper": {
+        "id": "paper-5a7b3817e003",
+        "title": "A Quantitative Survey of Motion Forecasting in Autonomous Driving",
+        "authors": [
+          "Mario Resino",
+          "Abdulla Al-Kaff",
+          "Fernando García"
+        ],
+        "year": 2026,
+        "venue": "Symmetry",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": "10.3390/sym0004721722",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://doi.org/10.3390/sym0004721722",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "Crossref 元数据",
+            "url": "https://api.crossref.org/works/10.3390/sym0004721722"
+          },
+          {
+            "label": "DOI 原文",
+            "url": "https://doi.org/10.3390/sym0004721722"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://api.crossref.org/works/10.3390/sym0004721722",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2026-12-31",
+      "paper": {
+        "id": "paper-bad5e2a16204",
+        "title": "Small Object Detection for Autonomous Driving: Challenges, Methods and Future Directions",
+        "authors": [
+          "Yuwei Chen",
+          "Chaoyu Dai",
+          "Yixin Yang",
+          "Mingxin Zhong",
+          "Jinjiao Zhu",
+          "Xincheng Cao",
+          "Feng Long"
+        ],
+        "year": 2026,
+        "venue": "Expert Systems",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": "10.1111/exsy.70545",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://doi.org/10.1111/exsy.70545",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "OpenAlex 元数据",
+            "url": "https://openalex.org/W7254810159"
+          },
+          {
+            "label": "DOI 原文",
+            "url": "https://doi.org/10.1111/exsy.70545"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://openalex.org/W7254810159",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2026-12-31",
+      "paper": {
+        "id": "paper-ae5c1632ba2d",
+        "title": "Open Perception Error Models for Connected and Autonomous Driving",
+        "authors": [
+          "Luca Lusvarghi",
+          "Miguel Sepulcre",
+          "Javier Gozálvez",
+          "Sergio Alacid Riquelme",
+          "Jaime Torres Gisbert"
+        ],
+        "year": 2026,
+        "venue": "arXiv",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": "2612.23484",
+        "doi": "10.48550/arxiv.2612.23484",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://arxiv.org/abs/2612.23484",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "OpenAlex 元数据",
+            "url": "https://openalex.org/W7252496605"
+          },
+          {
+            "label": "DOI 原文",
+            "url": "https://arxiv.org/abs/2612.23484"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://openalex.org/W7252496605",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
     }
   ]
 }
