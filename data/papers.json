@@ -27556,5 +27556,58 @@
     ],
     "summary_origin": "rules",
     "summary_source": "https://arxiv.org/abs/2612.45474"
+  },
+  {
+    "id": "arxiv-2612-46525",
+    "title": "OmniNWM-fast: Real-Time Interactive 4D World Modeling for Autonomous Driving",
+    "authors": [
+      "Li, Bohan",
+      "Liu, Hongsi",
+      "Han, Shu",
+      "Peng, Baorui",
+      "Zhu, Hu",
+      "Bao, Yanqi",
+      "Ma, Chao",
+      "Jin, Xin",
+      "Zhao, Hao",
+      "Yang, Xiaokang",
+      "Zeng, Wenjun"
+    ],
+    "year": 2026,
+    "venue": "arXiv",
+    "category": "world-model",
+    "tags": [
+      "Latent Dynamics",
+      "Predictive World Model"
+    ],
+    "summary_zh": "论文研究驾驶环境演化对预测与决策的影响，主要方法是对驾驶场景及其演化建立世界模型。其主要工作是将行驶场景的动态变化纳入建模过程。其中，作者通过蒸馏得到可自回归生成的驾驶视频模型。",
+    "arxiv_id": "2612.46525",
+    "doi": "10.48550/arxiv.2612.46525",
+    "arxiv_aliases": [],
+    "title_aliases": [],
+    "added_at": "2027-01-02",
+    "verified_at": "2027-01-02",
+    "links": {
+      "paper": "https://arxiv.org/abs/2612.46525",
+      "code": null,
+      "project": null
+    },
+    "sources": [
+      {
+        "label": "OpenAlex 元数据",
+        "url": "https://openalex.org/W7255206372"
+      },
+      {
+        "label": "DOI 原文",
+        "url": "https://arxiv.org/abs/2612.46525"
+      }
+    ],
+    "verification_notes": [
+      "自动收录：已核实公开原文及摘要。",
+      "按 arXiv 预印本收录，正式发表信息可另行补核。",
+      "中文简介经摘要规则生成。"
+    ],
+    "summary_origin": "rules",
+    "summary_source": "https://arxiv.org/abs/2612.46525"
   }
 ]

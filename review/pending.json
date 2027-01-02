@@ -11708,6 +11708,849 @@
         "possible_project_links": []
       },
       "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2027-01-02",
+      "paper": {
+        "id": "paper-31c2e183296f",
+        "title": "Research on Decision-Making and Planning Methods for Autonomous Vehicles Considering Surrounding-Vehicle Trajectory Prediction",
+        "authors": [
+          "Siyu Wang",
+          "Wei Yang",
+          "Fuyao Liu",
+          "Chengming Cao",
+          "Yi Han"
+        ],
+        "year": 2027,
+        "venue": "Computers, Materials & Continua",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": "10.32604/cmc.2026.089237",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://doi.org/10.32604/cmc.2026.089237",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "OpenAlex 元数据",
+            "url": "https://openalex.org/W7218670183"
+          },
+          {
+            "label": "DOI 原文",
+            "url": "https://doi.org/10.32604/cmc.2026.089237"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://openalex.org/W7218670183",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "insufficient_abstract",
+      "first_seen": "2027-01-02",
+      "paper": {
+        "id": "paper-8a5fea51b2c8",
+        "title": "ProgressiveDrive: Reconciling fidelity and consistency in world models for autonomous driving",
+        "authors": [
+          "Dongfang Zhang",
+          "Yuan Zou",
+          "Guodong Du",
+          "Wei Sun",
+          "Ping Lu",
+          "Xudong Zhang",
+          "Jun Zhang"
+        ],
+        "year": 2027,
+        "venue": "Expert Systems with Applications",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": "10.1016/j.eswa.2026.133554",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://doi.org/10.1016/j.eswa.2026.133554",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "Crossref 元数据",
+            "url": "https://api.crossref.org/works/10.1016/j.eswa.2026.133554"
+          },
+          {
+            "label": "DOI 原文",
+            "url": "https://doi.org/10.1016/j.eswa.2026.133554"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": null,
+      "abstract_available": false,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "insufficient_abstract",
+      "first_seen": "2027-01-02",
+      "paper": {
+        "id": "paper-69af3879fa08",
+        "title": "SSCR-AD: A semantic-prior-guided spatiotemporal consistent reasoning framework for end-to-end autonomous driving",
+        "authors": [
+          "Xingye Li",
+          "Jin Liu",
+          "Junsheng Xiao",
+          "Lai Wei",
+          "Lei Zhang"
+        ],
+        "year": 2027,
+        "venue": "Knowledge-Based Systems",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": "10.1016/j.knosys.2026.117284",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://doi.org/10.1016/j.knosys.2026.117284",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "Crossref 元数据",
+            "url": "https://api.crossref.org/works/10.1016/j.knosys.2026.117284"
+          },
+          {
+            "label": "DOI 原文",
+            "url": "https://doi.org/10.1016/j.knosys.2026.117284"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": null,
+      "abstract_available": false,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "insufficient_abstract",
+      "first_seen": "2027-01-02",
+      "paper": {
+        "id": "paper-eacb61048532",
+        "title": "A low-rank consensus method for vision language model hallucination mitigation in autonomous driving",
+        "authors": [
+          "Keke Long",
+          "Jiacheng Guo",
+          "Tianyun Zhang",
+          "Hongkai Yu",
+          "Xiaopeng Li"
+        ],
+        "year": 2027,
+        "venue": "Transportation Research Part C: Emerging Technologies",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": "10.1016/j.trc.2026.106092",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://doi.org/10.1016/j.trc.2026.106092",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "Crossref 元数据",
+            "url": "https://api.crossref.org/works/10.1016/j.trc.2026.106092"
+          },
+          {
+            "label": "DOI 原文",
+            "url": "https://doi.org/10.1016/j.trc.2026.106092"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": null,
+      "abstract_available": false,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "insufficient_abstract",
+      "first_seen": "2027-01-02",
+      "paper": {
+        "id": "paper-4471fcffde26",
+        "title": "Neuro-symbolic decision-making and planning for autonomous driving via knowledge-driven reachable set",
+        "authors": [
+          "Shijie Wu",
+          "Chao Lu",
+          "Ze Song",
+          "Boyuan Cai",
+          "Sizhe Fan",
+          "Jianwei Gong"
+        ],
+        "year": 2027,
+        "venue": "Transportation Research Part C: Emerging Technologies",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": "10.1016/j.trc.2026.106046",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://doi.org/10.1016/j.trc.2026.106046",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "Crossref 元数据",
+            "url": "https://api.crossref.org/works/10.1016/j.trc.2026.106046"
+          },
+          {
+            "label": "DOI 原文",
+            "url": "https://doi.org/10.1016/j.trc.2026.106046"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": null,
+      "abstract_available": false,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "insufficient_abstract",
+      "first_seen": "2027-01-02",
+      "paper": {
+        "id": "paper-ca5906494b99",
+        "title": "Distributed-drive electric vehicle anti-slip control with reinforcement-learning gain tuning and swarm-optimized neural tire–road friction estimation",
+        "authors": [
+          "Wenbin Yu",
+          "Bin Huang",
+          "Chunlai Zhao",
+          "Zhuang Wu",
+          "Shuai Zhao",
+          "Guochao Zhang",
+          "Honglin Li"
+        ],
+        "year": 2027,
+        "venue": "Control Engineering Practice",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": "10.1016/j.conengprac.2026.107242",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://doi.org/10.1016/j.conengprac.2026.107242",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "Crossref 元数据",
+            "url": "https://api.crossref.org/works/10.1016/j.conengprac.2026.107242"
+          },
+          {
+            "label": "DOI 原文",
+            "url": "https://doi.org/10.1016/j.conengprac.2026.107242"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": null,
+      "abstract_available": false,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "insufficient_abstract",
+      "first_seen": "2027-01-02",
+      "paper": {
+        "id": "paper-4581124263fc",
+        "title": "Adaptive deep Koopman operator for vehicle dynamics modeling: A physics-informed and tire-force-driven approach",
+        "authors": [
+          "Wenjie Wang",
+          "Hao Chen",
+          "Ran Shu",
+          "Solyeon Kwon",
+          "Kyoungseok Han",
+          "Hongyu Shu"
+        ],
+        "year": 2027,
+        "venue": "Expert Systems with Applications",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": "10.1016/j.eswa.2026.134228",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://doi.org/10.1016/j.eswa.2026.134228",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "Crossref 元数据",
+            "url": "https://api.crossref.org/works/10.1016/j.eswa.2026.134228"
+          },
+          {
+            "label": "DOI 原文",
+            "url": "https://doi.org/10.1016/j.eswa.2026.134228"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": null,
+      "abstract_available": false,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "insufficient_abstract",
+      "first_seen": "2027-01-02",
+      "paper": {
+        "id": "paper-229d822cf3d5",
+        "title": "I2R-AD: Imitation Learning-Assisted Closed-Loop Reinforcement Learning for End-to-End Autonomous Driving",
+        "authors": [
+          "Zhishuai Yin",
+          "Zhigui Lin",
+          "Junyuan Zeng",
+          "Renze Hu",
+          "Yu Tian",
+          "Yinghan Zhou"
+        ],
+        "year": 2027,
+        "venue": "IEEE Robotics and Automation Letters",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": "10.1109/lra.2026.3752303",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://doi.org/10.1109/lra.2026.3752303",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "Crossref 元数据",
+            "url": "https://api.crossref.org/works/10.1109/lra.2026.3752303"
+          },
+          {
+            "label": "DOI 原文",
+            "url": "https://doi.org/10.1109/lra.2026.3752303"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": null,
+      "abstract_available": false,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "insufficient_abstract",
+      "first_seen": "2027-01-02",
+      "paper": {
+        "id": "paper-f7e08b0adc56",
+        "title": "RAD-VLM: Risk-Aware Dual-Stream Vision-Language Model for Efficient Autonomous Driving Reasoning",
+        "authors": [
+          "Jun Zhang",
+          "Bangquan Xie",
+          "Bin Zhu",
+          "Eksan Firkat",
+          "Hankiz Yilahun",
+          "Askar Hamdulla"
+        ],
+        "year": 2027,
+        "venue": "Communications in Computer and Information Science",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": "10.1007/978-981-92-6872-6_4",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://doi.org/10.1007/978-981-92-6872-6_4",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "Crossref 元数据",
+            "url": "https://api.crossref.org/works/10.1007/978-981-92-6872-6_4"
+          },
+          {
+            "label": "DOI 原文",
+            "url": "https://doi.org/10.1007/978-981-92-6872-6_4"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": null,
+      "abstract_available": false,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "insufficient_abstract",
+      "first_seen": "2027-01-02",
+      "paper": {
+        "id": "paper-799e96bd435b",
+        "title": "SDSG: A Photorealistic Closed-Loop Simulation Framework for Autonomous Driving via 3D Gaussian Splatting and Physics-Consistent Traffic Flow Modeling",
+        "authors": [
+          "Lei Chen",
+          "Qirui Hou",
+          "Guo Yang",
+          "Ping Wu",
+          "Jianxun Cui"
+        ],
+        "year": 2027,
+        "venue": "IEEE Open Journal of Intelligent Transportation Systems",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": "10.1109/ojits.2026.3762488",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://doi.org/10.1109/ojits.2026.3762488",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "Crossref 元数据",
+            "url": "https://api.crossref.org/works/10.1109/ojits.2026.3762488"
+          },
+          {
+            "label": "DOI 原文",
+            "url": "https://doi.org/10.1109/ojits.2026.3762488"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": null,
+      "abstract_available": false,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2027-01-02",
+      "paper": {
+        "id": "paper-e183d7513447",
+        "title": "PolarFlow: World-Guided Reinforcement Learning via Attraction and Repulsion for One-Step Driving Policies",
+        "authors": [
+          "Yuhao Wei",
+          "Ze Xu",
+          "Delin Ouyang",
+          "Chen Yang",
+          "Rende Cheng",
+          "Yingchen Wang",
+          "Jie Li",
+          "Gang He",
+          "Zhanhua Zhang",
+          "Guofa Li"
+        ],
+        "year": 2026,
+        "venue": "arXiv",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": "2612.50734",
+        "doi": null,
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://arxiv.org/abs/2612.50734",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "arXiv 元数据",
+            "url": "https://arxiv.org/abs/2612.50734"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://arxiv.org/abs/2612.50734",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [
+          "https://github.com/wyh-autonomy/PolarFlow"
+        ],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2027-01-02",
+      "paper": {
+        "id": "paper-e665bd5cfb52",
+        "title": "Real-Time Minimal Risk Maneuver Planning for Autonomous Driving on Embedded Hardware",
+        "authors": [
+          "Korbinian Moller",
+          "Lucas Jürgens",
+          "Marvin Seegert",
+          "Johannes Betz"
+        ],
+        "year": 2026,
+        "venue": "arXiv",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": "2612.50522",
+        "doi": null,
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://arxiv.org/abs/2612.50522",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "arXiv 元数据",
+            "url": "https://arxiv.org/abs/2612.50522"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://arxiv.org/abs/2612.50522",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2027-01-02",
+      "paper": {
+        "id": "paper-66978fe6c771",
+        "title": "CoRSI-WM: Uncertainty-Gated Co-Evolutionary Recursive Self-Improvement for Autonomous Driving World Models (Code, Data, and Preprint)",
+        "authors": [
+          "Jianxun Cui",
+          "Ping Wu",
+          "Xiaoji Zhou",
+          "Qirui Hou",
+          "Ying A",
+          "Jinlong Cui",
+          "Yuxuan Wu",
+          "Mingxuan Mu"
+        ],
+        "year": 2026,
+        "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": "10.5281/zenodo.25838479",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://doi.org/10.5281/zenodo.25838479",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "OpenAlex 元数据",
+            "url": "https://openalex.org/W7255414088"
+          },
+          {
+            "label": "DOI 原文",
+            "url": "https://doi.org/10.5281/zenodo.25838479"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://openalex.org/W7255414088",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "method_or_contribution_uncertain",
+      "first_seen": "2027-01-02",
+      "paper": {
+        "id": "paper-bbb274ed7fdc",
+        "title": "SAFE-AD: Socially aware field-enhanced reinforcement learning for autonomous driving in interactive traffic",
+        "authors": [
+          "Zian Wang",
+          "Wenjie Huang",
+          "Zejian Deng",
+          "Yiming Shu",
+          "Jiahui Xu",
+          "Yong Wang",
+          "Shen Li",
+          "Dongpu Cao",
+          "Chen Sun"
+        ],
+        "year": 2026,
+        "venue": "Communications in Transportation Research",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": "10.26599/commtr.2026.9640067",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://doi.org/10.26599/commtr.2026.9640067",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "OpenAlex 元数据",
+            "url": "https://openalex.org/W7225408884"
+          },
+          {
+            "label": "DOI 原文",
+            "url": "https://doi.org/10.26599/commtr.2026.9640067"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://openalex.org/W7225408884",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "possible_duplicate_or_related_version",
+      "first_seen": "2027-01-02",
+      "paper": {
+        "id": "paper-bb82b9d00d9b",
+        "title": "CodeDrive: An Agentic Code World Model for Autonomous Driving",
+        "authors": [
+          "Zengmao Wang",
+          "Wei Gao",
+          "Shuhan Sheng",
+          "Kaicheng Zhang",
+          "Run Wang",
+          "Qian Zhang",
+          "Guoli Wang"
+        ],
+        "year": 2026,
+        "venue": "arXiv",
+        "category": "world-model",
+        "tags": [
+          "Generative World Model",
+          "Video Generation",
+          "LLM",
+          "Simulation"
+        ],
+        "summary_zh": "论文研究驾驶视频生成与场景演化建模，主要方法是面向驾驶视频的生成式模型。其主要工作是将道路场景的变化表示为可生成或预测的视频。",
+        "arxiv_id": "2612.48247",
+        "doi": "10.48550/arxiv.2612.48247",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://arxiv.org/abs/2612.48247",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "OpenAlex 元数据",
+            "url": "https://openalex.org/W7255421282"
+          },
+          {
+            "label": "arXiv 元数据",
+            "url": "https://arxiv.org/abs/2612.48247"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://openalex.org/W7255421282",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": [
+          "https://wzm206.github.io/CodeDrive"
+        ]
+      },
+      "duplicate_matches": [
+        {
+          "id": "arxiv-2612-48247",
+          "reason": "arxiv_id",
+          "exact": true
+        }
+      ]
+    },
+    {
+      "status": "pending",
+      "reviewed_by": null,
+      "reason": "driving_context_uncertain",
+      "first_seen": "2027-01-02",
+      "paper": {
+        "id": "paper-b9c871ae73ec",
+        "title": "Failure-Oriented Adversarial Reinforcement Learning for Testing and Hardening Autonomous Driving Policies",
+        "authors": [
+          "Peiyi Ding",
+          "Lu Hou",
+          "Yao Chen",
+          "Wei Huang"
+        ],
+        "year": 2026,
+        "venue": "Applied Sciences",
+        "category": null,
+        "tags": [],
+        "summary_zh": null,
+        "arxiv_id": null,
+        "doi": "10.3390/app0004753230",
+        "arxiv_aliases": [],
+        "title_aliases": [],
+        "added_at": null,
+        "verified_at": null,
+        "links": {
+          "paper": "https://doi.org/10.3390/app0004753230",
+          "code": null,
+          "project": null
+        },
+        "sources": [
+          {
+            "label": "OpenAlex 元数据",
+            "url": "https://openalex.org/W7255226214"
+          },
+          {
+            "label": "DOI 原文",
+            "url": "https://doi.org/10.3390/app0004753230"
+          }
+        ],
+        "verification_notes": []
+      },
+      "abstract_source": "https://openalex.org/W7255226214",
+      "abstract_available": true,
+      "resource_candidates": {
+        "github_repositories": [],
+        "possible_project_links": []
+      },
+      "duplicate_matches": []
     }
   ]
 }

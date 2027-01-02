@@ -3,7 +3,7 @@
 自动驾驶与物理 AI 学术资源库
 
 <!-- stats:start -->
-[![GitHub stars](https://img.shields.io/github/stars/13823659884/Awesome-Physical-AI-for-Autonomous-Driving?style=flat-square&logo=github)](https://github.com/13823659884/Awesome-Physical-AI-for-Autonomous-Driving/stargazers) [![Papers and resources: 554](https://img.shields.io/badge/Records-554-blue?style=flat-square)](data/papers.json) ![Last updated: 2026-12-31](https://img.shields.io/badge/Updated-2026--12--31-informational?style=flat-square) [![GitHub Actions status](https://github.com/13823659884/Awesome-Physical-AI-for-Autonomous-Driving/actions/workflows/collect-papers.yml/badge.svg)](https://github.com/13823659884/Awesome-Physical-AI-for-Autonomous-Driving/actions/workflows/collect-papers.yml)
+[![GitHub stars](https://img.shields.io/github/stars/13823659884/Awesome-Physical-AI-for-Autonomous-Driving?style=flat-square&logo=github)](https://github.com/13823659884/Awesome-Physical-AI-for-Autonomous-Driving/stargazers) [![Papers and resources: 555](https://img.shields.io/badge/Records-555-blue?style=flat-square)](data/papers.json) ![Last updated: 2027-01-02](https://img.shields.io/badge/Updated-2027--01--02-informational?style=flat-square) [![GitHub Actions status](https://github.com/13823659884/Awesome-Physical-AI-for-Autonomous-Driving/actions/workflows/collect-papers.yml/badge.svg)](https://github.com/13823659884/Awesome-Physical-AI-for-Autonomous-Driving/actions/workflows/collect-papers.yml)
 <!-- stats:end -->
 
 A curated paper and resource index for vehicle dynamics, physics-informed learning, driving world models, planning, control and closed-loop evaluation. The [structured catalog](data/papers.json) includes authors, Chinese summaries and verification sources.
@@ -25,13 +25,9 @@ A curated paper and resource index for vehicle dynamics, physics-informed learni
 ## 🔥 Latest Updates
 
 <!-- latest:start -->
-**2026-12-31** · 6 entries added.
+**2027-01-02** · 1 entry added.
 
-- [Towards Open-World Video World Models: A Benchmark for Scene and Object Consistency and Training-Free 3D Guidance](https://arxiv.org/abs/2612.45474) · [Datasets, Simulation and Benchmarks](#category-datasets-simulation)
-- [Fine-grained Safety-Critical Event Generation via a Vision-as-Inverse Graphics pipeline with Verifiable Feedback](https://arxiv.org/abs/2612.47764) · [World Models for Autonomous Driving](#category-world-model)
-- [StreetWorld: A Photorealistic Closed-Loop Simulator for Benchmarking Autonomous Driving](https://arxiv.org/abs/2612.47804) · [Datasets, Simulation and Benchmarks](#category-datasets-simulation)
-- [ESD: Beyond Data and Model Scaling for Embodied Self-Driving](https://arxiv.org/abs/2612.48132) · [Datasets, Simulation and Benchmarks](#category-datasets-simulation)
-- [GraphWorld: Motion-Attributed Relational Graphs for 4D Occupancy Forecasting](https://arxiv.org/abs/2612.48192) · [World Models for Autonomous Driving](#category-world-model)
+- [OmniNWM-fast: Real-Time Interactive 4D World Modeling for Autonomous Driving](https://arxiv.org/abs/2612.46525) · [World Models for Autonomous Driving](#category-world-model)
 <!-- latest:end -->
 
 [Catalog history](https://github.com/13823659884/Awesome-Physical-AI-for-Autonomous-Driving/commits/main/) · [Update runs](https://github.com/13823659884/Awesome-Physical-AI-for-Autonomous-Driving/actions/workflows/collect-papers.yml)
@@ -56,7 +52,7 @@ A curated paper and resource index for vehicle dynamics, physics-informed learni
 - [🧠 Physics-Informed and Hybrid Learning](#category-physics-informed) (8)
   - [Physics-Informed Networks and Neural Dynamics](#topic-physics-informed-physics-informed-models)
   - [Physics–Data Hybrid and Residual Learning](#topic-physics-informed-hybrid-and-residual)
-- [🌍 World Models for Autonomous Driving](#category-world-model) (284)
+- [🌍 World Models for Autonomous Driving](#category-world-model) (285)
   - [Physics-Aware World Models](#topic-world-model-physics-aware)
   - [Model-Based Reinforcement Learning](#topic-world-model-model-based-rl)
   - [World Models for Planning](#topic-world-model-planning-with-world-models)
@@ -394,7 +390,7 @@ Physics-informed learning, differentiable dynamics, neural differential equation
 
 <a name="category-world-model"></a>
 
-## 🌍 World Models for Autonomous Driving · 284
+## 🌍 World Models for Autonomous Driving · 285
 
 Driving-scene prediction and generation in video, occupancy, BEV, 3D/4D geometry and learned latent states.
 
@@ -542,6 +538,7 @@ Driving-scene prediction and generation in video, occupancy, BEV, 3D/4D geometry
 | [Interpreting Driving World Models with Spatial Block-Sparse Features](https://arxiv.org/abs/2611.41523) <!-- paper:arxiv-2611-41523 --> | arXiv 2026 | — | 论文重建驾驶场景并支持视角变化下的渲染。 |
 | [**LiSTAR**: Ray-Centric World Models for 4D LiDAR Sequences in Autonomous Driving](https://eccv.ecva.net/virtual/2026/poster/5672) <!-- paper:arxiv-2511-16049 --> | ECCV 2026 | [![GitHub stars](https://img.shields.io/github/stars/ocean-luna/LiSTAR?style=flat-square&logo=github&label=Stars)](https://github.com/ocean-luna/LiSTAR) | 论文建模驾驶场景的三维传感观测，摘要涉及点云表示。 |
 | [**MagicDrive3D**: Controllable 3D Generation for Any-View Rendering in Street Scenes](https://openaccess.thecvf.com/content/WACV2026/html/Gao_MagicDrive3D_Controllable_3D_Generation_for_Any-View_Rendering_in_Street_Scenes_WACV_2026_paper.html) <!-- paper:arxiv-2405-14475 --> | WACV 2026 | [![Website](https://img.shields.io/badge/Website-28759b?style=flat-square)](https://flymin.github.io/magicdrive3d) | 论文重建驾驶场景并支持视角变化下的渲染，摘要涉及高斯溅射。 |
+| [**OmniNWM-fast**: Real-Time Interactive 4D World Modeling for Autonomous Driving](https://arxiv.org/abs/2612.46525) <!-- paper:arxiv-2612-46525 --> | arXiv 2026 | — | 论文研究驾驶环境演化对预测与决策的影响，主要方法是对驾驶场景及其演化建立世界模型。 |
 | [One Latent World for Heterogeneous LiDARs: A Scan Pattern Agnostic 4D World Model via Direct Ray Decoding](https://arxiv.org/abs/2611.30007) <!-- paper:arxiv-2611-30007 --> | arXiv 2026 | [![Website](https://img.shields.io/badge/Website-28759b?style=flat-square)](https://minwoo0611.github.io/OneLatentWorld) | 论文学习驾驶环境的状态及其演化规律，摘要涉及扩散 Transformer、点云表示、注意力或 Transformer。 |
 | [**PanDWM**: Panoramic 4D Driving World Models](https://arxiv.org/abs/2611.19857) <!-- paper:arxiv-2611-19857 --> | arXiv 2026 | [![Website](https://img.shields.io/badge/Website-28759b?style=flat-square)](https://aigeeksgroup.github.io/PanDWM/) | 论文对道路场景的视觉演化进行生成或预测。 |
 | [**RadarGen**: Automotive Radar Point Cloud Generation from Cameras](https://eccv.ecva.net/virtual/2026/poster/4188) <!-- paper:arxiv-2512-17897 --> | ECCV 2026 | [![Website](https://img.shields.io/badge/Website-28759b?style=flat-square)](https://radargen.github.io/) | 论文建模驾驶场景的三维传感观测，摘要涉及扩散模型、点云表示。 |
